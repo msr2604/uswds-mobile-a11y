@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>USWDS file input fixture</title>
+<link rel="stylesheet" href="https://unpkg.com/@uswds/uswds@3.14.0/dist/css/uswds.min.css">
+</head>
+<body>
+<main class="grid-container">
+<h1>Fixture start: file input</h1>
+<h2>USWDS file input</h2>
+<div class="usa-form-group">
+  <label class="usa-label" for="fi">Upload a document</label>
+  <span class="usa-hint" id="fi-hint">PDF or image</span>
+  <input id="fi" class="usa-file-input" type="file" name="fi" aria-describedby="fi-hint" accept=".pdf,image/*">
+</div>
+<h2>Native</h2>
+<label for="n-fi">Upload a document</label> <input id="n-fi" type="file">
+<p id="end">Fixture end</p>
+</main>
+<script src="https://unpkg.com/@uswds/uswds@3.14.0/dist/js/uswds.min.js"></script>
+</body>
+</html>

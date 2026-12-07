@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>USWDS radio buttons fixture</title>
+<link rel="stylesheet" href="https://unpkg.com/@uswds/uswds@3.14.0/dist/css/uswds.min.css">
+</head>
+<body>
+<main class="grid-container">
+<h1>Fixture start: radio buttons</h1>
+<h2>USWDS radio buttons</h2>
+<fieldset class="usa-fieldset">
+  <legend class="usa-legend">Preferred contact</legend>
+  <div class="usa-radio"><input class="usa-radio__input" id="r-email" type="radio" name="contact" value="email" checked><label class="usa-radio__label" for="r-email">Email</label></div>
+  <div class="usa-radio"><input class="usa-radio__input" id="r-phone" type="radio" name="contact" value="phone"><label class="usa-radio__label" for="r-phone">Phone</label></div>
+  <div class="usa-radio"><input class="usa-radio__input usa-radio__input--tile" id="r-mail" type="radio" name="contact" value="mail"><label class="usa-radio__label" for="r-mail">Mail<span class="usa-checkbox__label-description">Takes 5 to 7 days.</span></label></div>
+</fieldset>
+<fieldset>
+  <legend>Native contact</legend>
+  <input id="n-email" type="radio" name="n" checked> <label for="n-email">Email</label><br>
+  <input id="n-phone" type="radio" name="n"> <label for="n-phone">Phone</label>
+</fieldset>
+<p id="end">Fixture end</p>
+</main>
+<script src="https://unpkg.com/@uswds/uswds@3.14.0/dist/js/uswds.min.js"></script>
+</body>
+</html>

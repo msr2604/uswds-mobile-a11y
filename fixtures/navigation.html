@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>USWDS navigation fixture</title>
+<link rel="stylesheet" href="https://unpkg.com/@uswds/uswds@3.14.0/dist/css/uswds.min.css">
+</head>
+<body>
+<p>Fixture start</p>
+<div class="usa-overlay"></div>
+<header class="usa-header usa-header--basic">
+  <div class="usa-nav-container">
+    <div class="usa-navbar">
+      <div class="usa-logo"><em class="usa-logo__text"><a href="#" title="Project title">Project title</a></em></div>
+      <button type="button" class="usa-menu-btn">Menu</button>
+    </div>
+    <nav aria-label="Primary navigation" class="usa-nav">
+      <button type="button" class="usa-nav__close"><img src="https://unpkg.com/@uswds/uswds@3.14.0/dist/img/usa-icons/close.svg" role="img" alt="Close"></button>
+      <ul class="usa-nav__primary usa-accordion">
+        <li class="usa-nav__primary-item">
+          <button type="button" class="usa-accordion__button usa-nav__link" aria-expanded="false" aria-controls="nav-1"><span>Services</span></button>
+          <ul id="nav-1" class="usa-nav__submenu" hidden>
+            <li class="usa-nav__submenu-item"><a href="#"><span>Apply for benefits</span></a></li>
+            <li class="usa-nav__submenu-item"><a href="#"><span>Check status</span></a></li>
+          </ul>
+        </li>
+        <li class="usa-nav__primary-item"><a href="#" class="usa-nav-link usa-current" aria-current="page"><span>About</span></a></li>
+        <li class="usa-nav__primary-item"><a href="#" class="usa-nav-link"><span>Contact</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main class="grid-container">
+<h1>Page content</h1>
+<p id="end">Fixture end</p>
+</main>
+<script src="https://unpkg.com/@uswds/uswds@3.14.0/dist/js/uswds.min.js"></script>
+</body>
+</html>

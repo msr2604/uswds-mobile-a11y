@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>USWDS combo box fixture</title>
+<link rel="stylesheet" href="https://unpkg.com/@uswds/uswds@3.14.0/dist/css/uswds.min.css">
+</head>
+<body>
+<main class="grid-container">
+<h1>Fixture start: combo box</h1>
+<h2>USWDS combo box</h2>
+<form class="usa-form">
+  <label class="usa-label" for="fruit">Select a fruit</label>
+  <div class="usa-combo-box">
+    <select class="usa-select" name="fruit" id="fruit">
+      <option value>Select a fruit</option>
+      <option value="apple">Apple</option>
+      <option value="apricot">Apricot</option>
+      <option value="banana">Banana</option>
+      <option value="blackberry">Blackberry</option>
+      <option value="cherry">Cherry</option>
+      <option value="pear">Pear</option>
+    </select>
+  </div>
+</form>
+<h2>Native datalist</h2>
+<label for="n-fruit">Select a fruit</label>
+<input id="n-fruit" list="n-fruits">
+<datalist id="n-fruits"><option value="Apple"><option value="Apricot"><option value="Banana"><option value="Pear"></datalist>
+<p id="end">Fixture end</p>
+</main>
+<script src="https://unpkg.com/@uswds/uswds@3.14.0/dist/js/uswds.min.js"></script>
+</body>
+</html>

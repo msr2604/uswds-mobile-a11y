@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>USWDS character count fixture</title>
+<link rel="stylesheet" href="https://unpkg.com/@uswds/uswds@3.14.0/dist/css/uswds.min.css">
+</head>
+<body>
+<main class="grid-container">
+<h1>Fixture start: character count</h1>
+<h2>USWDS character count</h2>
+<div class="usa-form-group usa-character-count">
+  <div class="usa-form-group">
+    <label class="usa-label" for="cc-input">Short answer</label>
+    <span id="cc-hint" class="usa-hint">Up to 25 characters</span>
+    <input class="usa-input usa-character-count__field" id="cc-input" maxlength="25" name="cc" aria-describedby="cc-hint" value="Washington">
+  </div>
+  <span id="cc-input-info" class="usa-character-count__message usa-sr-only">You can enter up to 25 characters</span>
+</div>
+<h2>Native</h2>
+<label for="n-cc">Short answer</label> <input id="n-cc" maxlength="25" value="Washington">
+<p id="end">Fixture end</p>
+</main>
+<script src="https://unpkg.com/@uswds/uswds@3.14.0/dist/js/uswds.min.js"></script>
+</body>
+</html>

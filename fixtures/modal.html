@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>USWDS modal fixture</title>
+<link rel="stylesheet" href="https://unpkg.com/@uswds/uswds@3.14.0/dist/css/uswds.min.css">
+</head>
+<body>
+<main class="grid-container">
+<h1>Fixture start: modal</h1>
+<h2>USWDS modal</h2>
+<a href="#m1" class="usa-button" aria-controls="m1" data-open-modal>Open modal</a>
+<div class="usa-modal" id="m1" aria-labelledby="m1-heading" aria-describedby="m1-desc">
+  <div class="usa-modal__content">
+    <div class="usa-modal__main">
+      <h2 class="usa-modal__heading" id="m1-heading">Are you sure you want to continue?</h2>
+      <div class="usa-prose"><p id="m1-desc">You have unsaved changes that will be lost.</p></div>
+      <div class="usa-modal__footer">
+        <ul class="usa-button-group">
+          <li class="usa-button-group__item"><button type="button" class="usa-button" data-close-modal>Continue without saving</button></li>
+          <li class="usa-button-group__item"><button type="button" class="usa-button usa-button--unstyled padding-105 text-center" data-close-modal>Go back</button></li>
+        </ul>
+      </div>
+    </div>
+    <button type="button" class="usa-button usa-modal__close" aria-label="Close this window" data-close-modal>
+      <img class="usa-icon" src="https://unpkg.com/@uswds/uswds@3.14.0/dist/img/usa-icons/close.svg" alt="" aria-hidden="true">
+    </button>
+  </div>
+</div>
+<h2>Native dialog</h2>
+<button type="button" onclick="document.getElementById('n-dialog').showModal()">Open dialog</button>
+<dialog id="n-dialog" aria-labelledby="n-dialog-h">
+  <h2 id="n-dialog-h">Are you sure you want to continue?</h2>
+  <p>You have unsaved changes that will be lost.</p>
+  <form method="dialog"><button>Go back</button></form>
+</dialog>
+<p id="end">Fixture end</p>
+</main>
+<script src="https://unpkg.com/@uswds/uswds@3.14.0/dist/js/uswds.min.js"></script>
+</body>
+</html>

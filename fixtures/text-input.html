@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>USWDS text input fixture</title>
+<link rel="stylesheet" href="https://unpkg.com/@uswds/uswds@3.14.0/dist/css/uswds.min.css">
+</head>
+<body>
+<main class="grid-container">
+<h1>Fixture start: text input</h1>
+<h2>USWDS text inputs</h2>
+<form class="usa-form">
+  <label class="usa-label" for="ti-name">Full name</label>
+  <input class="usa-input" id="ti-name" name="name" autocomplete="name">
+  <label class="usa-label" for="ti-zip">ZIP code <abbr title="required" class="usa-hint usa-hint--required">*</abbr></label>
+  <span class="usa-hint" id="ti-zip-hint">5 digits</span>
+  <input class="usa-input usa-input--medium" id="ti-zip" name="zip" required aria-describedby="ti-zip-hint" inputmode="numeric">
+  <div class="usa-form-group usa-form-group--error">
+    <label class="usa-label usa-label--error" for="ti-email">Email</label>
+    <span class="usa-error-message" id="ti-email-error" role="alert">Enter an email address like name@example.com</span>
+    <input class="usa-input usa-input--error" id="ti-email" name="email" type="email" aria-describedby="ti-email-error" aria-invalid="true" value="name@">
+  </div>
+</form>
+<h2>Native</h2>
+<label for="n-name">Full name</label> <input id="n-name">
+<p id="end">Fixture end</p>
+</main>
+<script src="https://unpkg.com/@uswds/uswds@3.14.0/dist/js/uswds.min.js"></script>
+</body>
+</html>

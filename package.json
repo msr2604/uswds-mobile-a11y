@@ -1,0 +1,19 @@
+{
+  "name": "uswds-mobile-a11y",
+  "version": "0.0.0",
+  "private": true,
+  "description": "What TalkBack and VoiceOver say on USWDS components on mobile, recorded with mweb-talkover",
+  "type": "module",
+  "author": "Mayuresh Raut",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "serve": "python3 -m http.server 8771 --directory fixtures",
+    "walk": "node scripts/walk.mjs"
+  },
+  "dependencies": {
+    "mweb-talkover": "github:msr2604/mweb-talkover"
+  }
+}
