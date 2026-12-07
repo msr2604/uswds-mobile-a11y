@@ -1,0 +1,60 @@
+{
+  "title": "TalkBack · USWDS 3.14.0 combo box (before)",
+  "captions": [
+    {
+      "start": 1.201,
+      "text": "Fixture start: combo box. heading 1",
+      "end": 2.779
+    },
+    {
+      "start": 2.779,
+      "text": "USWDS combo box. heading 2",
+      "end": 4.351
+    },
+    {
+      "start": 4.351,
+      "text": "Select a fruit",
+      "end": 5.924
+    },
+    {
+      "start": 5.924,
+      "text": "Select a fruit. collapsed. Edit box · (hint) Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+      "end": 7.495
+    },
+    {
+      "start": 7.495,
+      "text": "(nothing)",
+      "end": 9.07
+    },
+    {
+      "start": 9.07,
+      "text": "(nothing)",
+      "end": 10.64
+    },
+    {
+      "start": 10.64,
+      "text": "Toggle the dropdown list. Button · (hint) Double-tap to activate",
+      "end": 12.249
+    },
+    {
+      "start": 12.249,
+      "text": "Native HTML. heading 2",
+      "end": 13.822
+    },
+    {
+      "start": 13.822,
+      "text": "Select a fruit",
+      "end": 15.397
+    },
+    {
+      "start": 15.397,
+      "text": "Select a fruit. Edit box · (hint) Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+      "end": 16.968
+    },
+    {
+      "start": 16.968,
+      "text": "Fixture end",
+      "end": 20.042
+    }
+  ]
+}

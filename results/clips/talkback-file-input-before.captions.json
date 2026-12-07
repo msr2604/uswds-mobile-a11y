@@ -1,0 +1,80 @@
+{
+  "title": "TalkBack · USWDS 3.14.0 file input (before)",
+  "captions": [
+    {
+      "start": 1.201,
+      "text": "Fixture start: file input. heading 1",
+      "end": 2.77
+    },
+    {
+      "start": 2.77,
+      "text": "USWDS file input. heading 2",
+      "end": 4.343
+    },
+    {
+      "start": 4.343,
+      "text": "Input accepts a single file. heading 3",
+      "end": 5.911
+    },
+    {
+      "start": 5.911,
+      "text": "Input accepts a single file",
+      "end": 7.481
+    },
+    {
+      "start": 7.481,
+      "text": "No file selected.",
+      "end": 9.048
+    },
+    {
+      "start": 9.048,
+      "text": "Choose from folder: No file chosen. Button · (hint) Double-tap to activate",
+      "end": 10.617
+    },
+    {
+      "start": 10.617,
+      "text": "Input accepts only specific file types. heading 3",
+      "end": 12.187
+    },
+    {
+      "start": 12.187,
+      "text": "Input accepts only specific file types",
+      "end": 13.757
+    },
+    {
+      "start": 13.757,
+      "text": "Select PDF or TXT files",
+      "end": 15.33
+    },
+    {
+      "start": 15.33,
+      "text": "No files selected.",
+      "end": 16.904
+    },
+    {
+      "start": 16.904,
+      "text": "Select PDF or TXT files. Choose from folder: No file chosen. Button · (hint) Double-tap to activate",
+      "end": 18.478
+    },
+    {
+      "start": 18.478,
+      "text": "Native HTML. heading 2",
+      "end": 20.051
+    },
+    {
+      "start": 20.051,
+      "text": "Input accepts a single file",
+      "end": 21.626
+    },
+    {
+      "start": 21.626,
+      "text": "Input accepts a single file: No file chosen. No file chosen. Button · (hint) Double-tap to activate",
+      "end": 23.2
+    },
+    {
+      "start": 23.2,
+      "text": "Fixture end",
+      "end": 26.278
+    }
+  ]
+}

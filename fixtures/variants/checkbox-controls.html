@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkbox controls</title>
+<link rel="stylesheet" href="../vendor/uswds-3.14.0/css/uswds.min.css">
+<style>
+  /* B: plain checkbox hidden the way USWDS hides it (off screen), no USWDS classes */
+  .offscreen { position: absolute; left: -999em; }
+  /* C: USWDS checkbox, but the real input sits over the drawn box instead of off screen */
+  .usa-checkbox.overlay { position: relative; }
+  .usa-checkbox.overlay .usa-checkbox__input { left: 0; top: 0.75rem; width: 1.25rem; height: 1.25rem; margin: 0; opacity: 0; z-index: 1; }
+</style>
+</head>
+<body>
+<main class="grid-container">
+<h1>Fixture start: checkbox controls</h1>
+<h2>A. USWDS as shipped</h2>
+<div class="usa-checkbox"><input class="usa-checkbox__input" id="a1" type="checkbox"><label class="usa-checkbox__label" for="a1">Apple</label></div>
+<h2>B. Plain, input off screen</h2>
+<div><input class="offscreen" id="b1" type="checkbox"><label for="b1">Apple</label></div>
+<h2>C. USWDS, input over the box</h2>
+<div class="usa-checkbox overlay"><input class="usa-checkbox__input" id="c1" type="checkbox"><label class="usa-checkbox__label" for="c1">Apple</label></div>
+<p id="end">Fixture end</p>
+</main>
+</body>
+</html>

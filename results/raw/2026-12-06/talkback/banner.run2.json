@@ -1,0 +1,75 @@
+{
+  "page": "banner",
+  "run": 2,
+  "url": "http://10.0.2.2:8771/banner.html?run=2-1796627556280",
+  "started": "2026-12-07T07:12:36.280Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chrome 145.0.7632.218",
+    "talkover:device": "emulator-5554"
+  },
+  "ended": "end-marker",
+  "steps": [
+    {
+      "action": "open",
+      "said": [
+        {
+          "data": "Web View"
+        },
+        {
+          "data": "USWDS banner fixture. Webview"
+        },
+        {
+          "data": "Chrome: USWDS banner fixture"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Fixture start: banner. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "USWDS banner. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": ".gov domains. heading 3"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "collapsed. Here’s how you know. Button. In Official website of the United States government"
+        },
+        {
+          "data": "Double-tap to activate. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Fixture end. Out of Official website of the United States government"
+        }
+      ]
+    }
+  ]
+}

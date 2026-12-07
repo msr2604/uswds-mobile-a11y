@@ -1,0 +1,57 @@
+{
+  "page": "banner",
+  "run": 1,
+  "url": "http://127.0.0.1:8771/banner.html?run=1-1796625076554",
+  "started": "2026-12-07T06:31:16.554Z",
+  "caps": {
+    "atName": "VoiceOver",
+    "atVersion": "27.2",
+    "platformName": "ios",
+    "talkover:platformVersion": "27.2",
+    "talkover:browser": "Safari",
+    "talkover:device": "sr-pilot-iphone"
+  },
+  "ended": "end-marker",
+  "steps": [
+    {
+      "action": "open",
+      "said": [
+        {
+          "data": "Safari Fixture start: banner Heading level 1 main, Landmark"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "USWDS banner Heading level 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": ".gov domains Heading level 3"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Here’s how you know Button Official website of the United States"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Fixture end end, main"
+        }
+      ]
+    }
+  ]
+}

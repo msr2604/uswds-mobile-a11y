@@ -1,0 +1,171 @@
+{
+  "page": "accordion",
+  "run": 3,
+  "url": "http://10.0.2.2:8771/accordion.html?run=3-1796627779259",
+  "started": "2026-12-07T07:16:19.259Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chrome 145.0.7632.218",
+    "talkover:device": "emulator-5554"
+  },
+  "ended": "end-marker",
+  "steps": [
+    {
+      "action": "open",
+      "said": [
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "USWDS accordion fixture. Webview"
+        },
+        {
+          "data": "Chrome: USWDS accordion fixture"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Fixture start: accordion. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "USWDS accordion. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Borderless. heading 3"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "fully expanded. First Amendment. Button"
+        },
+        {
+          "data": "Double-tap to activate. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the Government for a redress of grievances."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "collapsed. Second Amendment. Button"
+        },
+        {
+          "data": "Double-tap to activate. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "collapsed. Third Amendment. Button"
+        },
+        {
+          "data": "Double-tap to activate. Actions available, swipe up or swipe down and double-tap to activate. ",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "collapsed. Fourth Amendment. Button"
+        },
+        {
+          "data": "Double-tap to activate. Actions available, swipe up or swipe down and double-tap to activate. ",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "collapsed. Fifth Amendment. Button"
+        },
+        {
+          "data": "Double-tap to activate. Actions available, swipe up or swipe down and double-tap to activate. ",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Native HTML. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "fully expanded. First Amendment. disclosure triangle"
+        },
+        {
+          "data": "Double-tap to activate. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Congress shall make no law respecting an establishment of religion."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "collapsed. Second Amendment. disclosure triangle"
+        },
+        {
+          "data": "Double-tap to activate. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ]
+}

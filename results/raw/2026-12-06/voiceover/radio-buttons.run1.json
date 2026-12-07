@@ -1,0 +1,185 @@
+{
+  "page": "radio-buttons",
+  "run": 1,
+  "url": "http://127.0.0.1:8771/radio-buttons.html?run=1-1796625743290",
+  "started": "2026-12-07T06:42:23.290Z",
+  "caps": {
+    "atName": "VoiceOver",
+    "atVersion": "27.2",
+    "platformName": "ios",
+    "talkover:platformVersion": "27.2",
+    "talkover:browser": "Safari",
+    "talkover:device": "sr-pilot-iphone"
+  },
+  "ended": "end-marker",
+  "steps": [
+    {
+      "action": "open",
+      "said": [
+        {
+          "data": "Safari Fixture start: radio buttons Heading level 1 main, Landma"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "USWDS radio buttons Heading level 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Default Heading level 3"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Select one historical figure Form start"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Sojourner Truth Radio button checked 1 of 4"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Frederick Douglass Radio button unchecked 2 of 4"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Booker T. Washington Radio button unchecked 3 of 4"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "George Washington Carver dimmed Radio button unchecked 4 of 4"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Tile Heading level 3"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Select one historical figure Form start"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Sojourner Truth Radio button checked 1 of 4"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Frederick Douglass This is optional text that can be used to des"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Frederick Douglass"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "This is optional text that can be used to describe the label in "
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Booker T. Washington Radio button unchecked 3 of 4"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "George Washington Carver dimmed Radio button unchecked 4 of 4"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Native HTML Heading level 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Select one historical figure Form start"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Sojourner Truth Radio button checked 1 of 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Frederick Douglass Radio button unchecked 2 of 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Fixture end end, main"
+        }
+      ]
+    }
+  ]
+}

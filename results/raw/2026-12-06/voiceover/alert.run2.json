@@ -1,0 +1,225 @@
+{
+  "page": "alert",
+  "run": 2,
+  "url": "http://127.0.0.1:8771/alert.html?run=2-1796625226994",
+  "started": "2026-12-07T06:33:46.994Z",
+  "caps": {
+    "atName": "VoiceOver",
+    "atVersion": "27.2",
+    "platformName": "ios",
+    "talkover:platformVersion": "27.2",
+    "talkover:browser": "Safari",
+    "talkover:device": "sr-pilot-iphone"
+  },
+  "ended": "end-marker",
+  "steps": [
+    {
+      "action": "open",
+      "said": [
+        {
+          "data": "Safari Fixture start: alert Heading level 1 main, Landmark"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "USWDS alert Heading level 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Standard alerts Heading level 3"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Informative status Heading level 4"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Lorem ipsum dolor sit amet,"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "consectetur adipiscing Link"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "elit, sed do eiusmod."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Warning status Heading level 4"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Lorem ipsum dolor sit amet,"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "consectetur adipiscing Link"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "elit, sed do eiusmod."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Success status Heading level 4"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Lorem ipsum dolor sit amet,"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "consectetur adipiscing Link"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "elit, sed do eiusmod."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Error status Heading level 4"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Lorem ipsum dolor sit amet,"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "consectetur adipiscing Link"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "elit, sed do eiusmod."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Emergency status Heading level 4"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Lorem ipsum dolor sit amet,"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "consectetur adipiscing Link"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "elit, sed do eiusmod."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Native HTML Heading level 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Informative status Lorem ipsum dolor sit amet."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Fixture end end, main"
+        }
+      ]
+    }
+  ]
+}

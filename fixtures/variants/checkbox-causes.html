@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<!-- Checkbox "extra stop" causes: the USWDS 3.14.0 default checkbox with one CSS property changed per section.
+     A is as shipped. B-G change one thing each, to see which one makes TalkBack stop twice. H-J are candidate fixes that keep the label as wide as its text. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>USWDS checkbox causes</title>
+<link rel="stylesheet" href="../vendor/uswds-3.14.0/css/uswds.min.css">
+<style>
+  /* B: label is a block instead of inline-block */
+  #s-b .usa-checkbox__label { display: block; }
+  /* C: no drawn box (::before removed) */
+  #s-c .usa-checkbox__label::before { content: none; }
+  /* D: label has no top margin, so the hidden input lines up with the label */
+  #s-d .usa-checkbox__label { margin-top: 0; }
+  /* E: label is not position: relative */
+  #s-e .usa-checkbox__label { position: static; }
+  /* F: no left padding on the label */
+  #s-f .usa-checkbox__label { padding-left: 0; }
+  /* Candidate fixes that keep the label only as wide as its text (USWDS #6111 / PR #6192) */
+  #s-h .usa-checkbox__label { display: block; width: fit-content; }
+  #s-i .usa-checkbox__label { display: table; }
+  #s-j .usa-checkbox__label { display: flex; width: fit-content; }
+</style>
+</head>
+<body>
+<main class="grid-container">
+<h1>Fixture start: checkbox causes</h1>
+<section id="s-a"><h2>A. As shipped</h2>
+<div class="usa-checkbox"><input class="usa-checkbox__input" id="a1" type="checkbox"><label class="usa-checkbox__label" for="a1">Apple</label></div></section>
+<section id="s-b"><h2>B. Label display block</h2>
+<div class="usa-checkbox"><input class="usa-checkbox__input" id="b1" type="checkbox"><label class="usa-checkbox__label" for="b1">Banana</label></div></section>
+<section id="s-c"><h2>C. No drawn box</h2>
+<div class="usa-checkbox"><input class="usa-checkbox__input" id="c1" type="checkbox"><label class="usa-checkbox__label" for="c1">Cherry</label></div></section>
+<section id="s-d"><h2>D. No label top margin</h2>
+<div class="usa-checkbox"><input class="usa-checkbox__input" id="d1" type="checkbox"><label class="usa-checkbox__label" for="d1">Date</label></div></section>
+<section id="s-e"><h2>E. Label not positioned</h2>
+<div class="usa-checkbox"><input class="usa-checkbox__input" id="e1" type="checkbox"><label class="usa-checkbox__label" for="e1">Elderberry</label></div></section>
+<section id="s-f"><h2>F. No label padding</h2>
+<div class="usa-checkbox"><input class="usa-checkbox__input" id="f1" type="checkbox"><label class="usa-checkbox__label" for="f1">Fig</label></div></section>
+<section id="s-g"><h2>G. Tile</h2>
+<div class="usa-checkbox"><input class="usa-checkbox__input usa-checkbox__input--tile" id="g1" type="checkbox"><label class="usa-checkbox__label" for="g1">Grape</label></div></section>
+<section id="s-h"><h2>H. Block, fit content</h2>
+<div class="usa-checkbox"><input class="usa-checkbox__input" id="h1" type="checkbox"><label class="usa-checkbox__label" for="h1">Honeydew</label></div></section>
+<section id="s-i"><h2>I. Table</h2>
+<div class="usa-checkbox"><input class="usa-checkbox__input" id="i1" type="checkbox"><label class="usa-checkbox__label" for="i1">Imbe</label></div></section>
+<section id="s-j"><h2>J. Flex, fit content</h2>
+<div class="usa-checkbox"><input class="usa-checkbox__input" id="j1" type="checkbox"><label class="usa-checkbox__label" for="j1">Jackfruit</label></div></section>
+<p id="end">Fixture end</p>
+</main>
+<script src="../vendor/uswds-3.14.0/js/uswds.min.js"></script>
+</body>
+</html>

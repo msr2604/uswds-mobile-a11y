@@ -1,0 +1,80 @@
+{
+  "title": "TalkBack · file input with fix (after)",
+  "captions": [
+    {
+      "start": 1.201,
+      "text": "Fixture start: file input. heading 1",
+      "end": 2.778
+    },
+    {
+      "start": 2.778,
+      "text": "USWDS file input. heading 2",
+      "end": 4.352
+    },
+    {
+      "start": 4.352,
+      "text": "Input accepts a single file. heading 3",
+      "end": 5.924
+    },
+    {
+      "start": 5.924,
+      "text": "Input accepts a single file",
+      "end": 7.497
+    },
+    {
+      "start": 7.497,
+      "text": "No file selected.",
+      "end": 9.07
+    },
+    {
+      "start": 9.07,
+      "text": "Input accepts a single file: No file chosen Choose from folder. No file chosen. Button · (hint) Double-tap to activate",
+      "end": 10.643
+    },
+    {
+      "start": 10.643,
+      "text": "Input accepts only specific file types. heading 3",
+      "end": 12.212
+    },
+    {
+      "start": 12.212,
+      "text": "Input accepts only specific file types",
+      "end": 13.785
+    },
+    {
+      "start": 13.785,
+      "text": "Select PDF or TXT files",
+      "end": 15.356
+    },
+    {
+      "start": 15.356,
+      "text": "No files selected.",
+      "end": 16.93
+    },
+    {
+      "start": 16.93,
+      "text": "Input accepts only specific file types: No file chosen Select PDF or TXT files Choose from folder. No file chosen. Button · (hint) Double-tap to activate",
+      "end": 18.506
+    },
+    {
+      "start": 18.506,
+      "text": "Native HTML. heading 2",
+      "end": 20.077
+    },
+    {
+      "start": 20.077,
+      "text": "Input accepts a single file",
+      "end": 21.649
+    },
+    {
+      "start": 21.649,
+      "text": "Input accepts a single file: No file chosen. No file chosen. Button · (hint) Double-tap to activate",
+      "end": 23.221
+    },
+    {
+      "start": 23.221,
+      "text": "Fixture end",
+      "end": 26.298
+    }
+  ]
+}

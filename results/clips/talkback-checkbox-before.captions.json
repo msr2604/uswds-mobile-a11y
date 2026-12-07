@@ -1,0 +1,125 @@
+{
+  "title": "TalkBack · USWDS 3.14.0 checkbox (before)",
+  "captions": [
+    {
+      "start": 1.201,
+      "text": "Fixture start: checkbox. heading 1",
+      "end": 2.774
+    },
+    {
+      "start": 2.774,
+      "text": "USWDS checkbox. heading 2",
+      "end": 4.342
+    },
+    {
+      "start": 4.342,
+      "text": "Default. heading 3",
+      "end": 5.911
+    },
+    {
+      "start": 5.911,
+      "text": "Select any historical figure",
+      "end": 7.483
+    },
+    {
+      "start": 7.483,
+      "text": "checked. Sojourner Truth. Check box · (hint) Double-tap to toggle",
+      "end": 9.057
+    },
+    {
+      "start": 9.057,
+      "text": "Sojourner Truth",
+      "end": 10.63
+    },
+    {
+      "start": 10.63,
+      "text": "Frederick Douglass. Check box · (hint) Double-tap to toggle",
+      "end": 12.205
+    },
+    {
+      "start": 12.205,
+      "text": "Frederick Douglass",
+      "end": 13.775
+    },
+    {
+      "start": 13.775,
+      "text": "Booker T. Washington. Check box · (hint) Double-tap to toggle",
+      "end": 15.348
+    },
+    {
+      "start": 15.348,
+      "text": "Booker T. Washington",
+      "end": 16.924
+    },
+    {
+      "start": 16.924,
+      "text": "George Washington Carver. Check box. disabled",
+      "end": 18.498
+    },
+    {
+      "start": 18.498,
+      "text": "George Washington Carver",
+      "end": 20.069
+    },
+    {
+      "start": 20.069,
+      "text": "Tile. heading 3",
+      "end": 21.644
+    },
+    {
+      "start": 21.644,
+      "text": "Select any historical figure",
+      "end": 23.216
+    },
+    {
+      "start": 23.216,
+      "text": "checked. Sojourner Truth This is optional text that can be used to describe the label in more detail.. Check box · (hint) Double-tap to toggle",
+      "end": 24.791
+    },
+    {
+      "start": 24.791,
+      "text": "Sojourner TruthThis is optional text that can be used to describe the label in more detail.",
+      "end": 26.364
+    },
+    {
+      "start": 26.364,
+      "text": "Frederick Douglass. Check box · (hint) Double-tap to toggle",
+      "end": 27.937
+    },
+    {
+      "start": 27.937,
+      "text": "Booker T. Washington. Check box · (hint) Double-tap to toggle",
+      "end": 29.512
+    },
+    {
+      "start": 29.512,
+      "text": "George Washington Carver. Check box. disabled",
+      "end": 31.085
+    },
+    {
+      "start": 31.085,
+      "text": "Native HTML. heading 2",
+      "end": 32.659
+    },
+    {
+      "start": 32.659,
+      "text": "Select any historical figure",
+      "end": 34.232
+    },
+    {
+      "start": 34.232,
+      "text": "checked. Sojourner Truth. Check box · (hint) Double-tap to toggle",
+      "end": 35.806
+    },
+    {
+      "start": 35.806,
+      "text": "Frederick Douglass. Check box · (hint) Double-tap to toggle",
+      "end": 37.38
+    },
+    {
+      "start": 37.38,
+      "text": "Fixture end",
+      "end": 40.455
+    }
+  ]
+}

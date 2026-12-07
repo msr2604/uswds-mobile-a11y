@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Combo box controls</title>
+<link rel="stylesheet" href="../vendor/uswds-3.14.0/css/uswds.min.css">
+</head>
+<body>
+<main class="grid-container">
+<h1>Fixture start: combo box controls</h1>
+<h2>A. As shipped</h2>
+<label class="usa-label" for="a">Fruit A</label><div class="usa-combo-box"><select class="usa-select" id="a"><option value>Select</option><option>Apple</option></select></div>
+<h2>B. Separator hidden</h2>
+<label class="usa-label" for="b">Fruit B</label><div class="usa-combo-box" data-fix="separator"><select class="usa-select" id="b"><option value>Select</option><option>Apple</option></select></div>
+<h2>C. Wrappers not focusable</h2>
+<label class="usa-label" for="c">Fruit C</label><div class="usa-combo-box" data-fix="wrappers"><select class="usa-select" id="c"><option value>Select</option><option>Apple</option></select></div>
+<h2>D. Both</h2>
+<label class="usa-label" for="d">Fruit D</label><div class="usa-combo-box" data-fix="separator wrappers"><select class="usa-select" id="d"><option value>Select</option><option>Apple</option></select></div>
+<p id="end">Fixture end</p>
+</main>
+<script src="../vendor/uswds-3.14.0/js/uswds.min.js"></script>
+<script>
+  // Each variant changes one thing after USWDS builds the combo box.
+  window.addEventListener('load', () => { for (const box of document.querySelectorAll('[data-fix]')) {
+    const fix = box.dataset.fix;
+    if (fix.includes('separator')) box.querySelector('.usa-combo-box__input-button-separator').setAttribute('aria-hidden', 'true');
+    if (fix.includes('wrappers')) box.querySelectorAll('[class$="__wrapper"]').forEach((w) => w.removeAttribute('tabindex'));
+  } });
+</script>
+</body>
+</html>

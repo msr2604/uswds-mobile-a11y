@@ -1,0 +1,85 @@
+{
+  "title": "TalkBack · character count with fix (after)",
+  "captions": [
+    {
+      "start": 1.201,
+      "text": "Fixture start: character count prefilled. heading 1",
+      "end": 2.776
+    },
+    {
+      "start": 2.776,
+      "text": "USWDS character count prefilled. heading 2",
+      "end": 4.353
+    },
+    {
+      "start": 4.353,
+      "text": "Text input",
+      "end": 5.928
+    },
+    {
+      "start": 5.928,
+      "text": "This is an input with a character counter.",
+      "end": 7.499
+    },
+    {
+      "start": 7.499,
+      "text": "Washington. Edit box · (hint) Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+      "end": 9.072
+    },
+    {
+      "start": 9.072,
+      "text": "You can enter up to 25 characters",
+      "end": 10.644
+    },
+    {
+      "start": 10.644,
+      "text": "15 characters left",
+      "end": 12.221
+    },
+    {
+      "start": 12.221,
+      "text": "Textarea",
+      "end": 13.8
+    },
+    {
+      "start": 13.8,
+      "text": "This is a textarea with a character counter.",
+      "end": 15.377
+    },
+    {
+      "start": 15.377,
+      "text": "Lorem ipsum dolor sit amet. Edit box · (hint) Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+      "end": 16.951
+    },
+    {
+      "start": 16.951,
+      "text": "You can enter up to 50 characters",
+      "end": 18.524
+    },
+    {
+      "start": 18.524,
+      "text": "24 characters left",
+      "end": 20.098
+    },
+    {
+      "start": 20.098,
+      "text": "Native HTML. heading 2",
+      "end": 21.676
+    },
+    {
+      "start": 21.676,
+      "text": "Text input",
+      "end": 23.248
+    },
+    {
+      "start": 23.248,
+      "text": "Text input. Edit box · (hint) Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+      "end": 24.821
+    },
+    {
+      "start": 24.821,
+      "text": "Fixture end",
+      "end": 27.893
+    }
+  ]
+}

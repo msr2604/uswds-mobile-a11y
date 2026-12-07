@@ -1,0 +1,357 @@
+{
+  "page": "alert",
+  "run": 1,
+  "url": "http://10.0.2.2:8771/alert.html?run=1-1796627205190",
+  "started": "2026-12-07T07:06:45.190Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chrome 145.0.7632.218",
+    "talkover:device": "emulator-5554"
+  },
+  "ended": "end-marker",
+  "steps": [
+    {
+      "action": "open",
+      "said": [
+        {
+          "data": "USWDS alert fixture. Webview"
+        },
+        {
+          "data": "Error status"
+        },
+        {
+          "data": "consectetur adipiscing"
+        },
+        {
+          "data": "Emergency status"
+        },
+        {
+          "data": "consectetur adipiscing"
+        },
+        {
+          "data": "Error status"
+        },
+        {
+          "data": "Lorem ipsum dolor sit amet, "
+        },
+        {
+          "data": "consectetur adipiscing"
+        },
+        {
+          "data": " elit, sed do eiusmod."
+        },
+        {
+          "data": "Emergency status"
+        },
+        {
+          "data": "Lorem ipsum dolor sit amet, "
+        },
+        {
+          "data": "consectetur adipiscing"
+        },
+        {
+          "data": " elit, sed do eiusmod."
+        },
+        {
+          "data": "Informative status"
+        },
+        {
+          "data": " Lorem ipsum dolor sit amet."
+        },
+        {
+          "data": "Chrome: USWDS alert fixture"
+        },
+        {
+          "data": "USWDS alert fixture. Webview"
+        },
+        {
+          "data": "Error status"
+        },
+        {
+          "data": "consectetur adipiscing"
+        },
+        {
+          "data": "Emergency status"
+        },
+        {
+          "data": "consectetur adipiscing"
+        },
+        {
+          "data": "Error status"
+        },
+        {
+          "data": "Lorem ipsum dolor sit amet, "
+        },
+        {
+          "data": "consectetur adipiscing"
+        },
+        {
+          "data": " elit, sed do eiusmod."
+        },
+        {
+          "data": "Emergency status"
+        },
+        {
+          "data": "Lorem ipsum dolor sit amet, "
+        },
+        {
+          "data": "consectetur adipiscing"
+        },
+        {
+          "data": " elit, sed do eiusmod."
+        },
+        {
+          "data": "Informative status"
+        },
+        {
+          "data": " Lorem ipsum dolor sit amet."
+        },
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "Chrome: USWDS alert fixture"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Fixture start: alert. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "USWDS alert. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Standard alerts. heading 3"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Informative status. heading 4"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Lorem ipsum dolor sit amet, "
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "consectetur adipiscing. link"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": " elit, sed do eiusmod."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Warning status. heading 4"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Lorem ipsum dolor sit amet, "
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "consectetur adipiscing. link"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": " elit, sed do eiusmod."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Success status. heading 4"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Lorem ipsum dolor sit amet, "
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "consectetur adipiscing. link"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": " elit, sed do eiusmod."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Error status. heading 4"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Lorem ipsum dolor sit amet, "
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "consectetur adipiscing. link"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": " elit, sed do eiusmod."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Emergency status. heading 4"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Lorem ipsum dolor sit amet, "
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "consectetur adipiscing. link"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": " elit, sed do eiusmod."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Native HTML. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Informative status"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": " Lorem ipsum dolor sit amet."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ]
+}
