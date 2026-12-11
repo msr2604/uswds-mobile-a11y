@@ -1,0 +1,73 @@
+{
+  "title": "TalkBack · tooltip causes",
+  "url": "http://10.0.2.2:58296/variants/tooltip-causes.html?talkover=1796967553957",
+  "ended": "end-marker",
+  "captions": [
+    {
+      "start": 1.2,
+      "text": "Fixture start: tooltip causes. heading 1",
+      "end": 2.801
+    },
+    {
+      "start": 2.801,
+      "text": "A. USWDS tooltip, as shipped. heading 2",
+      "end": 4.403
+    },
+    {
+      "start": 4.403,
+      "text": "Top. Show A. Button · (hint) Double-tap to activate",
+      "end": 6.004
+    },
+    {
+      "start": 6.004,
+      "text": "B. Plain button, aria-describedby to visible text. heading 2",
+      "end": 7.605
+    },
+    {
+      "start": 7.605,
+      "text": "Top. Show B. Button · (hint) Double-tap to activate",
+      "end": 9.206
+    },
+    {
+      "start": 9.206,
+      "text": "Top",
+      "end": 10.807
+    },
+    {
+      "start": 10.807,
+      "text": "C. Plain button, aria-describedby to a hidden role=tooltip. heading 2",
+      "end": 12.409
+    },
+    {
+      "start": 12.409,
+      "text": "Top. Show C. Button · (hint) Double-tap to activate",
+      "end": 14.011
+    },
+    {
+      "start": 14.011,
+      "text": "D. Plain button, aria-description. heading 2",
+      "end": 15.612
+    },
+    {
+      "start": 15.612,
+      "text": "Top. Show D. Button · (hint) Double-tap to activate",
+      "end": 17.213
+    },
+    {
+      "start": 17.213,
+      "text": "E. Plain button, title. heading 2",
+      "end": 18.814
+    },
+    {
+      "start": 18.814,
+      "text": "Show E. Button. Top · (hint) Double-tap to activate",
+      "end": 20.415
+    },
+    {
+      "start": 20.415,
+      "text": "Fixture end",
+      "end": 23.516
+    }
+  ],
+  "shift": -0.93
+}

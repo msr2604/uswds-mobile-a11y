@@ -1,0 +1,68 @@
+{
+  "title": "VoiceOver · tooltip causes",
+  "url": "http://127.0.0.1:62413/variants/tooltip-causes.html?talkover=1796969021643",
+  "ended": "end-marker",
+  "captions": [
+    {
+      "start": 1.202,
+      "text": "A. USWDS tooltip, as shipped Heading level 2",
+      "end": 2.805
+    },
+    {
+      "start": 2.805,
+      "text": "Show A description Top Button",
+      "end": 4.407
+    },
+    {
+      "start": 4.407,
+      "text": "B. Plain button, aria-describedby to visible text Heading level …",
+      "end": 6.009
+    },
+    {
+      "start": 6.009,
+      "text": "Show B description Top Button",
+      "end": 7.611
+    },
+    {
+      "start": 7.611,
+      "text": "Top",
+      "end": 9.213
+    },
+    {
+      "start": 9.213,
+      "text": "C. Plain button, aria-describedby to a hidden role=tooltip Headi…",
+      "end": 10.816
+    },
+    {
+      "start": 10.816,
+      "text": "Show C description Top Button",
+      "end": 12.417
+    },
+    {
+      "start": 12.417,
+      "text": "D. Plain button, aria-description Heading level 2",
+      "end": 14.019
+    },
+    {
+      "start": 14.019,
+      "text": "Show D description Top Button",
+      "end": 15.621
+    },
+    {
+      "start": 15.621,
+      "text": "E. Plain button, title Heading level 2",
+      "end": 17.222
+    },
+    {
+      "start": 17.222,
+      "text": "Show E Button Top",
+      "end": 18.823
+    },
+    {
+      "start": 18.823,
+      "text": "Fixture end end, main",
+      "end": 21.93
+    }
+  ],
+  "shift": -0.05
+}

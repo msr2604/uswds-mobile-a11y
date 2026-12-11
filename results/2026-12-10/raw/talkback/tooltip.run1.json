@@ -1,0 +1,143 @@
+{
+  "page": "tooltip",
+  "run": 1,
+  "started": "2026-12-11T05:35:43.546Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chrome 145.0.7632.218",
+    "talkover:device": "emulator-5554",
+    "talkover:deviceId": "emulator-5554"
+  },
+  "url": "http://10.0.2.2:57414/tooltip.html?talkover=1796967343546",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "Web View"
+        },
+        {
+          "data": "USWDS tooltip fixture. Webview"
+        },
+        {
+          "data": "Chrome: USWDS tooltip fixture"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 12579,
+      "said": [
+        {
+          "data": "Fixture start: tooltip. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 14152,
+      "said": [
+        {
+          "data": "USWDS tooltip. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15724,
+      "said": [
+        {
+          "data": "Standard tooltip. heading 3"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 17298,
+      "said": [
+        {
+          "data": "Top. Show on top. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18868,
+      "said": [
+        {
+          "data": "Right. Show on right. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 20443,
+      "said": [
+        {
+          "data": "Left. Show on left. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 22011,
+      "said": [
+        {
+          "data": "Bottom. Show on bottom. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 23693,
+      "said": [
+        {
+          "data": "Native HTML. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 25262,
+      "said": [
+        {
+          "data": "Show on top. Button. Top"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 26832,
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

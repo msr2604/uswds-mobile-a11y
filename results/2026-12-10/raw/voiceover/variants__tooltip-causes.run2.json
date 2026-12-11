@@ -1,0 +1,138 @@
+{
+  "page": "variants/tooltip-causes",
+  "run": 2,
+  "started": "2026-12-11T06:01:15.955Z",
+  "caps": {
+    "atName": "VoiceOver",
+    "atVersion": "27.2",
+    "platformName": "ios",
+    "talkover:platformVersion": "27.2",
+    "talkover:browser": "Safari",
+    "talkover:device": "sr-pilot-iphone",
+    "talkover:deviceId": "3BB7D048-4D6C-4138-A8CA-ABABC39115DA"
+  },
+  "url": "http://127.0.0.1:61987/variants/tooltip-causes.html?talkover=1796968875955",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "Safari Fixture start: tooltip causes Heading level 1 main, Landm",
+          "truncated": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18612,
+      "said": [
+        {
+          "data": "A. USWDS tooltip, as shipped Heading level 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 19164,
+      "said": [
+        {
+          "data": "Show A description Top Button"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 19792,
+      "said": [
+        {
+          "data": "B. Plain button, aria-describedby to visible text Heading level ",
+          "truncated": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 20311,
+      "said": [
+        {
+          "data": "Show B description Top Button"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 20859,
+      "said": [
+        {
+          "data": "Top"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 21390,
+      "said": [
+        {
+          "data": "C. Plain button, aria-describedby to a hidden role=tooltip Headi",
+          "truncated": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 21904,
+      "said": [
+        {
+          "data": "Show C description Top Button"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 22419,
+      "said": [
+        {
+          "data": "D. Plain button, aria-description Heading level 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 23040,
+      "said": [
+        {
+          "data": "Show D description Top Button"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 23664,
+      "said": [
+        {
+          "data": "E. Plain button, title Heading level 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 24187,
+      "said": [
+        {
+          "data": "Show E Button Top"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 24707,
+      "said": [
+        {
+          "data": "Fixture end end, main"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

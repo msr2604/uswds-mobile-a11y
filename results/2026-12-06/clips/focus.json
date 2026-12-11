@@ -1,0 +1,17 @@
+{
+  "note": "The steps of each clip that show the finding. 'npm run focus' cuts them into <clip>.focus.gif.",
+  "clips": {
+    "talkback-file-input-before": [4, 6],
+    "talkback-file-input-after": [4, 6],
+    "voiceover-file-input-before": [3, 5],
+    "voiceover-file-input-after": [3, 5],
+    "talkback-character-count-before": [5, 7],
+    "talkback-character-count-after": [5, 7],
+    "voiceover-character-count-before": [4, 6],
+    "voiceover-character-count-after": [4, 6],
+    "talkback-checkbox-before": [4, 8],
+    "talkback-checkbox-after": [4, 7],
+    "talkback-combo-box-before": [4, 7],
+    "talkback-combo-box-after": [4, 5]
+  }
+}

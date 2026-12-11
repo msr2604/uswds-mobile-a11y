@@ -1,0 +1,134 @@
+{
+  "page": "variants/combo-box-controls",
+  "run": 3,
+  "url": "http://127.0.0.1:8771/variants/combo-box-controls.html?run=3-1796626611323",
+  "started": "2026-12-07T06:56:51.323Z",
+  "caps": {
+    "atName": "VoiceOver",
+    "atVersion": "27.2",
+    "platformName": "ios",
+    "talkover:platformVersion": "27.2",
+    "talkover:browser": "Safari",
+    "talkover:device": "sr-pilot-iphone"
+  },
+  "ended": "end-marker",
+  "steps": [
+    {
+      "action": "open",
+      "said": [
+        {
+          "data": "Safari Fixture start: combo box controls Heading level 1 main, L",
+          "truncated": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "A. As shipped Heading level 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Fruit A Text field Combo box List box pop up Collapsed Double ta",
+          "truncated": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Toggle the dropdown list Button"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "B. Separator hidden Heading level 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Fruit B Text field Combo box List box pop up Collapsed Double ta",
+          "truncated": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Toggle the dropdown list Button"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "C. Wrappers not focusable Heading level 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Fruit C Text field Combo box List box pop up Collapsed Double ta",
+          "truncated": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Toggle the dropdown list Button"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "D. Both Heading level 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Fruit D Text field Combo box List box pop up Collapsed Double ta",
+          "truncated": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Toggle the dropdown list Button"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "said": [
+        {
+          "data": "Fixture end end, main"
+        }
+      ]
+    }
+  ]
+}

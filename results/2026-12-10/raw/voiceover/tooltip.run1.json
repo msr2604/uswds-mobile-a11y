@@ -1,0 +1,108 @@
+{
+  "page": "tooltip",
+  "run": 1,
+  "started": "2026-12-11T06:00:51.761Z",
+  "caps": {
+    "atName": "VoiceOver",
+    "atVersion": "27.2",
+    "platformName": "ios",
+    "talkover:platformVersion": "27.2",
+    "talkover:browser": "Safari",
+    "talkover:device": "sr-pilot-iphone",
+    "talkover:deviceId": "3BB7D048-4D6C-4138-A8CA-ABABC39115DA"
+  },
+  "url": "http://127.0.0.1:61987/tooltip.html?talkover=1796968851761",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "Safari Fixture start: tooltip Heading level 1 main, Landmark"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 19503,
+      "said": [
+        {
+          "data": "USWDS tooltip Heading level 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 20044,
+      "said": [
+        {
+          "data": "Standard tooltip Heading level 3"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 20568,
+      "said": [
+        {
+          "data": "Show on top description Top Button"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 21090,
+      "said": [
+        {
+          "data": "Show on right description Right Button"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 21605,
+      "said": [
+        {
+          "data": "Show on left description Left Button"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 22120,
+      "said": [
+        {
+          "data": "Show on bottom description Bottom Button"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 22637,
+      "said": [
+        {
+          "data": "Native HTML Heading level 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 23157,
+      "said": [
+        {
+          "data": "Show on top Button Top"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 23675,
+      "said": [
+        {
+          "data": "Fixture end end, main"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

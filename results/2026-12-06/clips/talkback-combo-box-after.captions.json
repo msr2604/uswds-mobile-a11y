@@ -1,0 +1,51 @@
+{
+  "title": "TalkBack · combo box with fix (after)",
+  "captions": [
+    {
+      "start": 1.201,
+      "text": "Fixture start: combo box. heading 1",
+      "end": 2.771
+    },
+    {
+      "start": 2.771,
+      "text": "USWDS combo box. heading 2",
+      "end": 4.345
+    },
+    {
+      "start": 4.345,
+      "text": "Select a fruit",
+      "end": 5.917
+    },
+    {
+      "start": 5.917,
+      "text": "Select a fruit. collapsed. Edit box · (hint) Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+      "end": 7.494
+    },
+    {
+      "start": 7.494,
+      "text": "Toggle the dropdown list. Button · (hint) Double-tap to activate",
+      "end": 9.065
+    },
+    {
+      "start": 9.065,
+      "text": "Native HTML. heading 2",
+      "end": 10.637
+    },
+    {
+      "start": 10.637,
+      "text": "Select a fruit",
+      "end": 12.208
+    },
+    {
+      "start": 12.208,
+      "text": "Select a fruit. Edit box · (hint) Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+      "end": 13.782
+    },
+    {
+      "start": 13.782,
+      "text": "Fixture end",
+      "end": 16.853
+    }
+  ],
+  "shift": -1.12
+}

@@ -2,11 +2,11 @@
 
 Each page puts one **official USWDS example**, copied exactly, next to a plain HTML version with the same labels. Pages start with "Fixture start" and end with "Fixture end", so a walk knows where to stop. `index.html` links to all of them.
 
-**Don't edit the pages by hand.** They are generated:
+**Don't edit the pages by hand.** They are generated from [`catalog/`](../catalog/):
 
 ```bash
-node scripts/fetch-official-examples.mjs   # download the examples from designsystem.digital.gov → fixtures/source/
-node scripts/build-fixtures.mjs            # build the pages from them
+npm run fetch    # download the examples from designsystem.digital.gov → catalog/official-examples.json
+npm run build    # build the pages from them
 ```
 
 Every page says at the top which example and variants it uses, from which URL, and on which date.
@@ -33,12 +33,15 @@ Every page says at the top which example and variants it uses, from which URL, a
 Two more folders:
 
 - `fixed/`: a page with one **candidate fix** applied, so before and after differ only by the fix. Also generated.
-- `variants/`: small hand-made **control pages** that change one thing at a time, to find a bug's root cause.
+- `variants/`: small hand-made **cause pages** that change one thing at a time, to find out why something happens.
 
-Serve them, then open them from the emulator at `http://10.0.2.2:8771/` or from the simulator at `http://127.0.0.1:8771/`:
+| Cause page | What it tests |
+|---|---|
+| `variants/checkbox-causes.html` | One CSS property of the checkbox label changed per section, plus candidate fixes |
+| `variants/checkbox-controls.html` | An earlier test: is the off-screen input the cause of the double stop? (It is not.) |
+| `variants/combo-box-controls.html` | The combo box with the separator hidden, the wrappers not focusable, and both |
+| `variants/tooltip-causes.html` | A USWDS tooltip next to plain buttons that get the same text in other ways |
 
-```bash
-python3 -m http.server 8771 --directory fixtures
-```
+To hear a page, see [run it yourself](../docs/run-it-yourself.md). To add one, see [add a page](../docs/add-a-page.md).
 
 USWDS 3.14.0's CSS, JavaScript and the images and fonts the CSS uses are kept in `vendor/uswds-3.14.0/`, so runs need no network and always use the same files. The [U.S. Web Design System](https://github.com/uswds/uswds) is in the public domain in the U.S.; its fonts and some parts have their own open licenses (see `vendor/uswds-3.14.0/LICENSE.md`).

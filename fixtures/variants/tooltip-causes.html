@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<!-- Hand-made cause page: which way of attaching "Top" to a button makes TalkBack read it before the button's name? -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tooltip causes</title>
+<link rel="stylesheet" href="../vendor/uswds-3.14.0/css/uswds.min.css">
+</head>
+<body>
+<main class="grid-container">
+<h1>Fixture start: tooltip causes</h1>
+<h2>A. USWDS tooltip, as shipped</h2>
+<p><button type="button" class="usa-button usa-tooltip" data-position="top" title="Top">Show A</button></p>
+<h2>B. Plain button, aria-describedby to visible text</h2>
+<p><button type="button" aria-describedby="b-desc">Show B</button> <span id="b-desc">Top</span></p>
+<h2>C. Plain button, aria-describedby to a hidden role=tooltip</h2>
+<p><button type="button" aria-describedby="c-desc">Show C</button> <span id="c-desc" role="tooltip" aria-hidden="true" hidden>Top</span></p>
+<h2>D. Plain button, aria-description</h2>
+<p><button type="button" aria-description="Top">Show D</button></p>
+<h2>E. Plain button, title</h2>
+<p><button type="button" title="Top">Show E</button></p>
+<p id="end">Fixture end</p>
+</main>
+<script src="../vendor/uswds-3.14.0/js/uswds.min.js"></script>
+</body>
+</html>

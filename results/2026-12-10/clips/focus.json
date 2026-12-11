@@ -1,0 +1,7 @@
+{
+  "note": "The steps of each clip that show the finding. 'npm run focus' cuts them into <clip>.focus.gif.",
+  "clips": {
+    "talkback-tooltip-causes": [2, 5],
+    "voiceover-tooltip-causes": [1, 4]
+  }
+}

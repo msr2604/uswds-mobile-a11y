@@ -1,0 +1,86 @@
+{
+  "title": "TalkBack · character count, fields already filled (before)",
+  "captions": [
+    {
+      "start": 1.2,
+      "text": "Fixture start: character count prefilled. heading 1",
+      "end": 2.774
+    },
+    {
+      "start": 2.774,
+      "text": "USWDS character count prefilled. heading 2",
+      "end": 4.351
+    },
+    {
+      "start": 4.351,
+      "text": "Text input",
+      "end": 5.929
+    },
+    {
+      "start": 5.929,
+      "text": "This is an input with a character counter.",
+      "end": 7.507
+    },
+    {
+      "start": 7.507,
+      "text": "Washington. Edit box · (hint) Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+      "end": 9.086
+    },
+    {
+      "start": 9.086,
+      "text": "You can enter up to 25 characters",
+      "end": 10.656
+    },
+    {
+      "start": 10.656,
+      "text": "25 characters allowed",
+      "end": 12.229
+    },
+    {
+      "start": 12.229,
+      "text": "Textarea",
+      "end": 13.803
+    },
+    {
+      "start": 13.803,
+      "text": "This is a textarea with a character counter.",
+      "end": 15.375
+    },
+    {
+      "start": 15.375,
+      "text": "Lorem ipsum dolor sit amet. Edit box · (hint) Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+      "end": 16.945
+    },
+    {
+      "start": 16.945,
+      "text": "You can enter up to 50 characters",
+      "end": 18.519
+    },
+    {
+      "start": 18.519,
+      "text": "50 characters allowed",
+      "end": 20.091
+    },
+    {
+      "start": 20.091,
+      "text": "Native HTML. heading 2",
+      "end": 21.666
+    },
+    {
+      "start": 21.666,
+      "text": "Text input",
+      "end": 23.244
+    },
+    {
+      "start": 23.244,
+      "text": "Text input. Edit box · (hint) Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+      "end": 24.816
+    },
+    {
+      "start": 24.816,
+      "text": "Fixture end",
+      "end": 27.888
+    }
+  ],
+  "shift": -1.13
+}
