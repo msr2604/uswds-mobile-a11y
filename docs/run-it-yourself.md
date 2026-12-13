@@ -14,9 +14,10 @@ Then follow mweb-talkover's short [setup guide](https://github.com/msr2604/mweb-
 git clone https://github.com/msr2604/uswds-mobile-a11y.git
 cd uswds-mobile-a11y
 npm install
+npx talkover build-ios --udid <udid>   # only for VoiceOver, once
 ```
 
-Start your emulator, or boot your simulator. Use one phone at a time.
+Start your emulator, or boot your simulator. Use one phone at a time. With several of either running, pick one with `--serial emulator-5584` or `--udid <udid>`.
 
 ## 2. The commands
 
