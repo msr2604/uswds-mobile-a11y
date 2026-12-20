@@ -4,7 +4,7 @@ Changes to the results and findings, newest first. Code-only changes are in the 
 
 ## 1.0.0 (2026-12-20)
 
-First citable release (Zenodo DOI). Everything below, from the 2026-12-06 run on, is in it.
+First citable release: [10.5281/zenodo.25444709](https://doi.org/10.5281/zenodo.25444709). Everything below, from the 2026-12-06 run on, is in it.
 
 **License:** results, findings and docs are now under CC BY 4.0 ([LICENSE-DATA](LICENSE-DATA)); code stays MIT.
 

@@ -8,6 +8,14 @@ abstract: >-
   transcript, cause pages, candidate fixes, video clips and six written findings.
 type: dataset
 version: 1.0.0
+doi: 10.5281/zenodo.25444708
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25444708
+    description: All versions (always points to the latest)
+  - type: doi
+    value: 10.5281/zenodo.25444709
+    description: Version 1.0.0
 authors:
   - given-names: Mayuresh
     family-names: Raut

@@ -4,6 +4,7 @@
 ![USWDS 3.14.0](https://img.shields.io/badge/USWDS-3.14.0-1a4480)
 ![TalkBack 17.0](https://img.shields.io/badge/TalkBack-17.0-3ddc84)
 ![VoiceOver iOS 27.2](https://img.shields.io/badge/VoiceOver-iOS%2027.2-555)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25444708.svg)](https://doi.org/10.5281/zenodo.25444708)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE-DATA)
 
@@ -70,7 +71,9 @@ The screen readers are driven by [mweb-talkover](https://github.com/msr2604/mweb
 
 ## Cite
 
-Raut, M. (2026). *uswds-mobile-a11y: TalkBack and VoiceOver transcripts of USWDS 3.14.0 components.* https://github.com/msr2604/uswds-mobile-a11y. See [CITATION.cff](CITATION.cff); GitHub's "Cite this repository" button uses it.
+Raut, M. (2026). *uswds-mobile-a11y: TalkBack and VoiceOver transcripts of USWDS 3.14.0 components* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25444708
+
+That DOI always points to the latest version; version 1.0.0 is [10.5281/zenodo.25444709](https://doi.org/10.5281/zenodo.25444709). See [CITATION.cff](CITATION.cff); GitHub's "Cite this repository" button uses it.
 
 ## License
 
