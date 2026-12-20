@@ -1,8 +1,10 @@
-# 5 · Combo box has two silent stops 🔇
+# 5 · Combo box has a silent stop 🔇
 
-**Between the text field and its "Toggle the dropdown list" button, TalkBack stops twice and says nothing.**
+**Between the text field and its "Toggle the dropdown list" button, TalkBack stops and says nothing.**
 
-A screen reader user swipes, hears silence, swipes again, hears silence again. It sounds like the page is broken.
+A screen reader user swipes and hears silence. It sounds like the page is broken.
+
+> 🔄 **Update (2026-12-19):** on Chrome 145 there were **two** silent stops. On a newer browser (Chromium 162) there is **one**: the browser fixed half of it. The fix below still removes the last one. Details: [rerun](../results/2026-12-19-chromium162/README.md).
 
 | 🤖 TalkBack: before | 🤖 TalkBack: after |
 |:---:|:---:|
@@ -12,12 +14,12 @@ A screen reader user swipes, hears silence, swipes again, hears silence again. I
 
 ## What is said (TalkBack)
 
-| Official page | With the fix |
-|---|---|
-| "Select a fruit. collapsed. Edit box" | "Select a fruit. collapsed. Edit box" |
-| *(nothing)* | "Toggle the dropdown list. Button" |
-| *(nothing)* | |
-| "Toggle the dropdown list. Button" | |
+| Official page, Chrome 145 | Official page, Chromium 162 | With the fix (both) |
+|---|---|---|
+| "Select a fruit. collapsed. Edit box" | "collapsed. Select a fruit. Edit box" | "Select a fruit. collapsed. Edit box" |
+| *(nothing)* | *(nothing)* | "Toggle the dropdown list. Button" |
+| *(nothing)* | "Toggle the dropdown list. Button" | |
+| "Toggle the dropdown list. Button" | | |
 
 VoiceOver is not affected.
 
@@ -34,11 +36,11 @@ USWDS wraps the two small buttons in `<span>`s that have `tabindex="-1"` (`packa
 
 A [cause page](../fixtures/variants/combo-box-controls.html) tested the two suspects:
 
-| Change | Silent stops |
-|---|:---:|
-| Nothing (as shipped) | 2 ❌ |
-| Hide the separator between the buttons | 2 ❌ |
-| **Remove `tabindex` from the wrappers** | **0 ✅** |
+| Change | Silent stops, Chrome 145 | Silent stops, Chromium 162 |
+|---|:---:|:---:|
+| Nothing (as shipped) | 2 ❌ | 1 ❌ |
+| Hide the separator between the buttons | 2 ❌ | 1 ❌ |
+| **Remove `tabindex` from the wrappers** | **0 ✅** | **0 ✅** |
 
 ## Candidate fix
 

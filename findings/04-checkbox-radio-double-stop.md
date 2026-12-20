@@ -1,6 +1,8 @@
-# 4 · Checkboxes and radio buttons are read twice ☑️☑️
+# 4 · Checkboxes are read twice ☑️☑️
 
 **On TalkBack every option takes two swipes: "Sojourner Truth, check box", then "Sojourner Truth" again.**
+
+> 🔄 **Update (2026-12-19):** rerun on a newer browser (Chromium 162). **Checkboxes are still read twice. Radio buttons are now read once**: the browser fixed them, with no change to USWDS. Details: [rerun](../results/2026-12-19-chromium162/README.md).
 
 A list of 4 options needs 8 swipes. And on the first of each pair, no focus box is visible at all (the real input is off screen), so a sighted TalkBack user can't see where they are. A plain HTML checkbox takes one swipe.
 
@@ -19,7 +21,9 @@ A list of 4 options needs 8 swipes. And on the first of each pair, no focus box 
 | "Frederick Douglass. Check box" | | |
 | "Frederick Douglass" ← extra stop | | |
 
-Radio buttons behave the same. VoiceOver is not affected: it stops once.
+VoiceOver is not affected: it stops once.
+
+Radio buttons were read twice too on Chrome 145. On Chromium 162 they stop once per option, without the fix. So the radio part was a browser bug, fixed in newer Chromium. The checkbox part is not.
 
 ## Why
 
@@ -56,7 +60,7 @@ A block that is only as wide as its text:
 }
 ```
 
-- TalkBack stops once per option (checked on both screen readers, 3 runs each).
+- TalkBack stops once per option (checked on both screen readers, 3 runs each, and again on Chromium 162).
 - The layout is the same to the pixel, so the empty space is still not clickable and **[#6111](https://github.com/uswds/uswds/issues/6111) stays fixed**.
 
 ## Try it

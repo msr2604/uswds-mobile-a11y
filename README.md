@@ -19,8 +19,8 @@ We ran the real screen readers over the official USWDS 3.14.0 examples, wrote do
 | [1](findings/01-file-input-name.md) | File input | Called "Choose from folder" instead of its label | ❌ | ❌ |
 | [2](findings/02-character-count-prefilled.md) | Character count | A field with saved text says "25 characters allowed" | ❌ | ❌ |
 | [3](findings/03-character-count-shared-timer.md) | Character count | Two counters share one timer; one message goes stale | ❌ | ❌ |
-| [4](findings/04-checkbox-radio-double-stop.md) | Checkbox, radio | Every option is read twice (new in 3.12.0) | ❌ | ✅ |
-| [5](findings/05-combo-box-silent-stops.md) | Combo box | Two silent stops before the toggle button | ❌ | ✅ |
+| [4](findings/04-checkbox-radio-double-stop.md) | Checkbox | Every option is read twice (new in 3.12.0). Radio buttons too on Chrome 145; newer Chromium fixed those | ❌ | ✅ |
+| [5](findings/05-combo-box-silent-stops.md) | Combo box | A silent stop before the toggle button (two on Chrome 145) | ❌ | ✅ |
 | [6](findings/06-tooltip-order.md) | Tooltip | The tooltip text is read before the button's name | ❌ | ✅ |
 
 👉 Start with the [findings](findings/). The full transcripts of all 15 components are in the [results](results/).

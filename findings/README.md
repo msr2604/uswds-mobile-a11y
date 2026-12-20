@@ -7,8 +7,8 @@ What TalkBack (Android, Chrome) and VoiceOver (iOS, Safari) say on USWDS 3.14.0 
 | [1](01-file-input-name.md) | File input | Called "Choose from folder" instead of its label | ❌ | ❌ | ✅ both |
 | [2](02-character-count-prefilled.md) | Character count | A field with saved text says "25 characters allowed" | ❌ | ❌ | ✅ both |
 | [3](03-character-count-shared-timer.md) | Character count | Two counters share one timer; the first one's message goes stale | ❌ | ❌ | in the browser |
-| [4](04-checkbox-radio-double-stop.md) | Checkbox, radio | Every option is read twice (new in 3.12.0) | ❌ | ✅ fine | ✅ both |
-| [5](05-combo-box-silent-stops.md) | Combo box | Two silent stops before the toggle button | ❌ | ✅ fine | ✅ both |
+| [4](04-checkbox-radio-double-stop.md) | Checkbox | Every option is read twice (new in 3.12.0). Radio buttons too on Chrome 145; newer Chromium fixed those | ❌ | ✅ fine | ✅ both |
+| [5](05-combo-box-silent-stops.md) | Combo box | A silent stop before the toggle button (two on Chrome 145) | ❌ | ✅ fine | ✅ both |
 | [6](06-tooltip-order.md) | Tooltip | The tooltip text is read before the button's name | ❌ | ✅ fine | none yet: TalkBack's order |
 
 Also: [was it already reported?](already-reported.md)
