@@ -6,7 +6,7 @@ Each page was opened and walked with "next" (swipe right) from the top. A line e
 
 ## TalkBack 17.0.0.889642762 · Chrome 145.0.7632.218 · android 17
 
-All runs identical on **2 of 2** pages.
+Read to the end, with all runs identical, on **2 of 2** pages.
 
 | Page | Runs that agree | Steps | How the walk ended |
 |---|---|---|---|
@@ -48,16 +48,17 @@ Fixture end
 
 ## VoiceOver 27.2 · Safari · ios 27.2
 
-All runs identical on **2 of 2** pages.
+Read to the end, with all runs identical, on **2 of 2** pages.
 
 | Page | Runs that agree | Steps | How the walk ended |
 |---|---|---|---|
-| tooltip | 3/3 | 9 | end-marker |
-| variants/tooltip-causes | 3/3 | 12 | end-marker |
+| tooltip | 3/3 | 10 | end-marker |
+| variants/tooltip-causes | 3/3 | 13 | end-marker |
 
 ### tooltip
 
 ```
+Safari Fixture start: tooltip Heading level 1 main, Landmark
 USWDS tooltip Heading level 2
 Standard tooltip Heading level 3
 Show on top description Top Button
@@ -72,6 +73,7 @@ Fixture end end, main
 ### variants/tooltip-causes
 
 ```
+Safari Fixture start: tooltip causes Heading level 1 main, Landm…
 A. USWDS tooltip, as shipped Heading level 2
 Show A description Top Button
 B. Plain button, aria-describedby to visible text Heading level …

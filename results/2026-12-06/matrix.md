@@ -6,7 +6,7 @@ Each page was opened and walked with "next" (swipe right) from the top. A line e
 
 ## TalkBack 17.0.0.889642762 · Chrome 145.0.7632.218 · android 17
 
-All runs identical on **23 of 24** pages.
+Read to the end, with all runs identical, on **23 of 24** pages.
 
 | Page | Runs that agree | Steps | How the walk ended |
 |---|---|---|---|
@@ -515,37 +515,38 @@ Fixture end
 
 ## VoiceOver 27.2 · Safari · ios 27.2
 
-All runs identical on **23 of 23** pages.
+Read to the end, with all runs identical, on **23 of 23** pages.
 
 | Page | Runs that agree | Steps | How the walk ended |
 |---|---|---|---|
-| accordion | 3/3 | 13 | end-marker |
-| alert | 3/3 | 25 | end-marker |
-| banner | 3/3 | 4 | end-marker |
-| button | 3/3 | 13 | end-marker |
-| character-count | 3/3 | 14 | end-marker |
-| character-count-prefilled | 3/3 | 14 | end-marker |
-| checkbox | 3/3 | 20 | end-marker |
-| combo-box | 3/3 | 6 | end-marker |
-| date-picker | 3/3 | 8 | end-marker |
-| file-input | 3/3 | 13 | end-marker |
-| fixed/character-count-prefilled | 3/3 | 14 | end-marker |
-| fixed/checkbox | 3/3 | 20 | end-marker |
-| fixed/combo-box | 3/3 | 6 | end-marker |
-| fixed/file-input | 3/3 | 13 | end-marker |
-| fixed/radio-buttons | 3/3 | 20 | end-marker |
-| modal | 3/3 | 7 | end-marker |
-| navigation | 3/3 | 4 | end-marker |
-| radio-buttons | 3/3 | 20 | end-marker |
-| select | 3/3 | 5 | end-marker |
-| text-input | 3/3 | 6 | end-marker |
-| tooltip | 3/3 | 9 | end-marker |
-| variants/checkbox-controls | 3/3 | 7 | end-marker |
-| variants/combo-box-controls | 3/3 | 13 | end-marker |
+| accordion | 3/3 | 14 | end-marker |
+| alert | 3/3 | 26 | end-marker |
+| banner | 3/3 | 5 | end-marker |
+| button | 3/3 | 14 | end-marker |
+| character-count | 3/3 | 15 | end-marker |
+| character-count-prefilled | 3/3 | 15 | end-marker |
+| checkbox | 3/3 | 21 | end-marker |
+| combo-box | 3/3 | 7 | end-marker |
+| date-picker | 3/3 | 9 | end-marker |
+| file-input | 3/3 | 14 | end-marker |
+| fixed/character-count-prefilled | 3/3 | 15 | end-marker |
+| fixed/checkbox | 3/3 | 21 | end-marker |
+| fixed/combo-box | 3/3 | 7 | end-marker |
+| fixed/file-input | 3/3 | 14 | end-marker |
+| fixed/radio-buttons | 3/3 | 21 | end-marker |
+| modal | 3/3 | 8 | end-marker |
+| navigation | 3/3 | 5 | end-marker |
+| radio-buttons | 3/3 | 21 | end-marker |
+| select | 3/3 | 6 | end-marker |
+| text-input | 3/3 | 7 | end-marker |
+| tooltip | 3/3 | 10 | end-marker |
+| variants/checkbox-controls | 3/3 | 8 | end-marker |
+| variants/combo-box-controls | 3/3 | 14 | end-marker |
 
 ### accordion
 
 ```
+Safari Fixture start: accordion Heading level 1 main, Landmark
 USWDS accordion Heading level 2
 Borderless Heading level 3
 First Amendment Button Heading level 4 Expanded Double-tap to co…
@@ -564,6 +565,7 @@ Fixture end end, main
 ### alert
 
 ```
+Safari Fixture start: alert Heading level 1 main, Landmark
 USWDS alert Heading level 2
 Standard alerts Heading level 3
 Informative status Heading level 4
@@ -594,6 +596,7 @@ Fixture end end, main
 ### banner
 
 ```
+Safari Fixture start: banner Heading level 1 main, Landmark
 USWDS banner Heading level 2
 .gov domains Heading level 3
 Here’s how you know Button Official website of the United States…
@@ -603,6 +606,7 @@ Fixture end end, main
 ### button
 
 ```
+Safari Fixture start: button Heading level 1 main, Landmark
 USWDS button Heading level 2
 Default Heading level 3
 Default Button
@@ -621,6 +625,7 @@ Fixture end end, main
 ### character-count
 
 ```
+Safari Fixture start: character count Heading level 1 main, Land…
 USWDS character count Heading level 2
 Text input
 This is an input with a character counter.
@@ -640,6 +645,7 @@ Fixture end end, main
 ### character-count-prefilled
 
 ```
+Safari Fixture start: character count prefilled Heading level 1 …
 USWDS character count prefilled Heading level 2
 Text input
 This is an input with a character counter.
@@ -659,6 +665,7 @@ Fixture end end, main
 ### checkbox
 
 ```
+Safari Fixture start: checkbox Heading level 1 main, Landmark
 USWDS checkbox Heading level 2
 Default Heading level 3
 Select any historical figure Form start
@@ -684,6 +691,7 @@ Fixture end end, main
 ### combo-box
 
 ```
+Safari Fixture start: combo box Heading level 1 main, Landmark
 USWDS combo box Heading level 2
 Select a fruit Text field Combo box List box pop up Collapsed Do…
 Toggle the dropdown list Button
@@ -695,6 +703,7 @@ Fixture end end, main
 ### date-picker
 
 ```
+Safari Fixture start: date picker Heading level 1 main, Landmark…
 USWDS date picker Heading level 2
 Appointment date
 mm/dd/yyyy
@@ -708,6 +717,7 @@ Fixture end end, main
 ### file-input
 
 ```
+Safari Fixture start: file input Heading level 1 main, Landmark
 USWDS file input Heading level 2
 Input accepts a single file Heading level 3
 Input accepts a single file
@@ -726,6 +736,7 @@ Fixture end end, main
 ### fixed/character-count-prefilled
 
 ```
+Safari Fixture start: character count prefilled Heading level 1 …
 USWDS character count prefilled Heading level 2
 Text input
 This is an input with a character counter.
@@ -745,6 +756,7 @@ Fixture end end, main
 ### fixed/checkbox
 
 ```
+Safari Fixture start: checkbox Heading level 1 main, Landmark
 USWDS checkbox Heading level 2
 Default Heading level 3
 Select any historical figure Form start
@@ -770,6 +782,7 @@ Fixture end end, main
 ### fixed/combo-box
 
 ```
+Safari Fixture start: combo box Heading level 1 main, Landmark
 USWDS combo box Heading level 2
 Select a fruit Text field Combo box List box pop up Collapsed Do…
 Toggle the dropdown list Button
@@ -781,6 +794,7 @@ Fixture end end, main
 ### fixed/file-input
 
 ```
+Safari Fixture start: file input Heading level 1 main, Landmark
 USWDS file input Heading level 2
 Input accepts a single file Heading level 3
 Input accepts a single file
@@ -799,6 +813,7 @@ Fixture end end, main
 ### fixed/radio-buttons
 
 ```
+Safari Fixture start: radio buttons Heading level 1 main, Landma…
 USWDS radio buttons Heading level 2
 Default Heading level 3
 Select one historical figure Form start
@@ -824,6 +839,7 @@ Fixture end end, main
 ### modal
 
 ```
+Safari Fixture start: modal Heading level 1 main, Landmark
 USWDS modal Heading level 2
 Open default modal Button
 Open large modal Button
@@ -836,6 +852,7 @@ Fixture end end, main
 ### navigation
 
 ```
+Safari Fixture start: navigation Heading level 1 main, Landmark
 USWDS navigation Heading level 2
 <Project title> Link
 MENU Button
@@ -845,6 +862,7 @@ Fixture end end, main
 ### radio-buttons
 
 ```
+Safari Fixture start: radio buttons Heading level 1 main, Landma…
 USWDS radio buttons Heading level 2
 Default Heading level 3
 Select one historical figure Form start
@@ -870,6 +888,7 @@ Fixture end end, main
 ### select
 
 ```
+Safari Fixture start: select Heading level 1 main, Landmark
 USWDS select Heading level 2
 Dropdown label - Select - Pop up button Collapsed Double tap to …
 Native HTML Heading level 2
@@ -880,6 +899,7 @@ Fixture end end, main
 ### text-input
 
 ```
+Safari Fixture start: text input Heading level 1 main, Landmark
 USWDS text input Heading level 2
 Text input label Text field Double tap to edit.
 Text area label Multi-line text field Double tap to edit.
@@ -891,6 +911,7 @@ Fixture end end, main
 ### tooltip
 
 ```
+Safari Fixture start: tooltip Heading level 1 main, Landmark
 USWDS tooltip Heading level 2
 Standard tooltip Heading level 3
 Show on top description Top Button
@@ -905,6 +926,7 @@ Fixture end end, main
 ### variants/checkbox-controls
 
 ```
+Safari Fixture start: checkbox controls Heading level 1 main, La…
 A. USWDS as shipped Heading level 2
 Apple Checkbox unchecked Double tap to toggle setting.
 B. Plain, input off screen Heading level 2
@@ -917,6 +939,7 @@ Fixture end end, main
 ### variants/combo-box-controls
 
 ```
+Safari Fixture start: combo box controls Heading level 1 main, L…
 A. As shipped Heading level 2
 Fruit A Text field Combo box List box pop up Collapsed Double ta…
 Toggle the dropdown list Button
