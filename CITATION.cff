@@ -13,7 +13,9 @@ authors:
     affiliation: Independent Researcher
     orcid: "https://orcid.org/0009-0009-4209-4029"
 date-released: "2026-12-20"
-license: MIT
+license:
+  - CC-BY-4.0
+  - MIT
 repository-code: "https://github.com/msr2604/uswds-mobile-a11y"
 keywords:
   - accessibility

@@ -28,4 +28,4 @@ What the results mean is written up in [findings/](../findings/).
 
 ## Reuse
 
-The transcripts, videos and GIFs are free to reuse under the repository's [license](../LICENSE). Please cite the repository ([CITATION.cff](../CITATION.cff)).
+The transcripts, videos and GIFs are under [CC BY 4.0](../LICENSE-DATA): reuse them freely, with credit. Please cite the repository ([CITATION.cff](../CITATION.cff)).

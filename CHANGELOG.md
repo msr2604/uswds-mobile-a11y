@@ -2,7 +2,9 @@
 
 Changes to the results and findings, newest first. Code-only changes are in the git history.
 
-## Unreleased (2026-12-20)
+## 2026-12-20
+
+**License:** results, findings and docs are now under CC BY 4.0 ([LICENSE-DATA](LICENSE-DATA)); code stays MIT.
 
 **Findings**
 

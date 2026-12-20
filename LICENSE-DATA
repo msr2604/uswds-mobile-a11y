@@ -1,0 +1,14 @@
+Data and writing: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Mayuresh Raut
+
+This license covers everything in results/ and findings/, and the docs/ pages:
+the saved transcripts (raw/*.json, matrix.md), videos, GIFs, captions and the
+written findings. You may share and adapt them for any purpose, if you give
+credit (see CITATION.cff), link to the license, and say if you made changes.
+
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Code (catalog/, build/, run/, test/) and the generated test pages in fixtures/
+are under the MIT License in LICENSE. USWDS files in fixtures/vendor/ keep their
+own terms (fixtures/vendor/README.md).

@@ -4,7 +4,8 @@
 ![USWDS 3.14.0](https://img.shields.io/badge/USWDS-3.14.0-1a4480)
 ![TalkBack 17.0](https://img.shields.io/badge/TalkBack-17.0-3ddc84)
 ![VoiceOver iOS 27.2](https://img.shields.io/badge/VoiceOver-iOS%2027.2-555)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-blue)](LICENSE)
+[![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](LICENSE-DATA)
 
 **What do the phone screen readers TalkBack and VoiceOver say on [USWDS](https://designsystem.digital.gov/) components?**
 
@@ -73,6 +74,6 @@ Raut, M. (2026). *uswds-mobile-a11y: TalkBack and VoiceOver transcripts of USWDS
 
 ## License
 
-MIT for the code, pages, results and write-ups. The [U.S. Web Design System](https://github.com/uswds/uswds) files in `fixtures/vendor/` keep their own terms: public domain in the U.S., with openly licensed fonts and parts ([details](fixtures/vendor/README.md)).
+Code and test pages: [MIT](LICENSE). Results, findings and docs: [CC BY 4.0](LICENSE-DATA), so please credit the repository when you reuse them. The [U.S. Web Design System](https://github.com/uswds/uswds) files in `fixtures/vendor/` keep their own terms: public domain in the U.S., with openly licensed fonts and parts ([details](fixtures/vendor/README.md)).
 
 <sub>Not affiliated with or endorsed by USWDS, GSA, Google or Apple. TalkBack, Android and Chrome are trademarks of Google LLC. VoiceOver, iOS and Safari are trademarks of Apple Inc.</sub>
