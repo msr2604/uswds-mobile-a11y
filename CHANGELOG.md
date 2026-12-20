@@ -4,6 +4,8 @@ Changes to the results and findings, newest first. Code-only changes are in the 
 
 ## 1.1.0 (2026-12-20)
 
+[10.5281/zenodo.25458732](https://doi.org/10.5281/zenodo.25458732)
+
 - New [related work](docs/related-work.md) page: six checked papers and four tools, and what is new here.
 - TalkBack rerun on Chromium 159.0.8154.0, a build from the stable Chrome 159 branch: [results](results/2026-12-20-chromium159/README.md). Same words as Chromium 162 on 24 of 25 pages, so the browser changes in findings 4, 5 and 6 reached stable Chrome.
 - 5: Desktop check of the combo box fix ([check](checks/2026-12-20-combo-box-desktop/README.md)). Removing the wrapper `tabindex` alone erases typed text in one Safari case; also keeping focus in the input when the buttons are pressed works.

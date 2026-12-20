@@ -72,9 +72,9 @@ The screen readers are driven by [mweb-talkover](https://github.com/msr2604/mweb
 
 ## Cite
 
-Raut, M. (2026). *uswds-mobile-a11y: TalkBack and VoiceOver transcripts of USWDS 3.14.0 components* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25444708
+Raut, M. (2026). *uswds-mobile-a11y: TalkBack and VoiceOver transcripts of USWDS 3.14.0 components* (Version 1.1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25444708
 
-That DOI always points to the latest version; version 1.0.0 is [10.5281/zenodo.25444709](https://doi.org/10.5281/zenodo.25444709). See [CITATION.cff](CITATION.cff); GitHub's "Cite this repository" button uses it.
+That DOI always points to the latest version; version 1.1.0 is [10.5281/zenodo.25458732](https://doi.org/10.5281/zenodo.25458732) and 1.0.0 is [10.5281/zenodo.25444709](https://doi.org/10.5281/zenodo.25444709). See [CITATION.cff](CITATION.cff); GitHub's "Cite this repository" button uses it.
 
 ## License
 
