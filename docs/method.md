@@ -41,8 +41,8 @@ flowchart LR
 
 | | Android, first run | Android, rerun | iOS |
 |---|---|---|---|
-| Screen reader | TalkBack 17.0.0.889642762 | same | VoiceOver |
-| Browser | Chrome 145.0.7632.218 (system image) | Chromium 162.0.8229.0 (snapshot 1778593) | Safari |
+| Screen reader | TalkBack 17.0.0.889642762 | same | VoiceOver (part of iOS 27.2; no separate version) |
+| Browser | Chrome 145.0.7632.218 (system image) | Chromium 162.0.8229.0 (snapshot 1778593) | Safari (part of iOS 27.2) |
 | OS | Android 17 emulator (arm64) | same | iOS 27.2 Simulator |
 | Runs | 2026-12-06, 2026-12-10 | 2026-12-19 | 2026-12-06, 2026-12-10 |
 | Repeatable | 23 of 24 pages, 2 of 2 | 25 of 25 | 23 of 23, 2 of 2 |
@@ -55,9 +55,11 @@ The one page that was not repeatable (file input, 2026-12-06): one run started o
 - **Emulator and simulator, not real phones.** No device check yet.
 - **Browser versions.** Chrome 145 is older than stable Chrome (159 in December 2026), and Chromium 162 is a development snapshot. Stable Chrome was not tested. Chrome in the system image updates itself, so a new setup may get a different Chrome.
 - **One TalkBack and one VoiceOver version.** Locale (English, US), speech rate and verbosity were left at their defaults and are not recorded per walk.
-- **Repeats are not independent.** The 3 runs share one boot and one browser profile. Agreement in 3 of 3 runs shows the result is stable, not that it is universal.
+- **Repeats are not independent.** The 3 repeats share one boot and one browser profile. Agreement in 3 of 3 repeats shows the result is stable, not that it is universal.
 - **Default state, swipe only.** Components were not opened, typed into or put in an error state. No touch exploration, rotor, keyboard or Switch Access. **Fixes were never activated**, only swiped past; VoiceOver cannot activate with this tool.
 - **Two fix pages change more than one thing:** the character count stand-in (counts the value and writes the hidden status) and the file input (removes the label and adds a description). Each finding says so.
+- **The browser was not a clean install.** Chrome 145 kept its tabs and state between walks; the walk whose toolbar steps were set aside (above) shows "See 94 tabs" and "Update available". mweb-talkover closes other tabs since 0.3.0.
+- **VoiceOver walks have one step fewer.** VoiceOver is already on the "Fixture start" heading when the page opens, so its first swipe goes to the next item. Steps are compared within a reader, never across.
 - **Folder dates are local time (US Pacific); timestamps in the JSON are UTC.**
 
 ## Related work

@@ -39,7 +39,7 @@ Inside `run/`:
 | [`runs.mjs`](../run/runs.mjs) | Paths, run-folder names, building `matrix.md`. No phone, so tests import it |
 | [`phone.mjs`](../run/phone.mjs) | Command-line checks, and `withPhone()`: the only place that starts servers. Always cleans up, also on Ctrl-C |
 | [`provenance.mjs`](../run/provenance.mjs) | Writes `run.json`: which tool versions made a run |
-| `walk` · `matrix` · `report` · `clip` · `focus` | One command each. Exit 0 = success, 1 = a walk failed or stopped early, 2 = bad command line |
+| `walk` · `matrix` · `report` · `clip` · `focus` · `compare` | One command each. Exit 0 = success, 1 = a walk failed or stopped early, 2 = bad command line |
 
 Tests keep these borders ([`test/boundaries.test.mjs`](../test/boundaries.test.mjs)), check that every `run/` script parses and imports only names that exist, check that `npm run build` reproduces `fixtures/` exactly, and check the saved results ([data](data.md)).
 

@@ -6,9 +6,9 @@ What TalkBack (Android, Chrome) and VoiceOver (iOS, Safari) say on USWDS 3.14.0 
 |---|---|---|:---:|:---:|---|---|
 | [1](01-file-input-name.md) | File input | Named "Choose from folder" instead of its label | ❌ affected | ❌ affected | Tried on start; 3 more places to change | Known (harness) |
 | [2](02-character-count-prefilled.md) | Character count | A prefilled field says "25 characters allowed" | ❌ affected | ❌ affected | Stand-in tried; source fix proposed, not built | Known (harness notes) |
-| [3](03-character-count-shared-timer.md) | Character count | Two fields share one screen-reader timer | not tested by ear | not tested by ear | Proposed, not built | Known (harness notes) |
+| [3](03-character-count-shared-timer.md) | Character count | Two fields share one screen-reader timer | not walked | not walked | Proposed, not built | Known (harness notes) |
 | [4](04-checkbox-radio-double-stop.md) | Checkbox | Each default option takes two stops | ❌ affected | ✅ not affected | Cause proven; the CSS hides the focus outline | New |
-| [5](05-combo-box-silent-stops.md) | Combo box | A silent stop before the toggle (two on Chrome 145) | ❌ affected | ✅ not affected | Works by ear; needs a desktop Safari check | New |
+| [5](05-combo-box-silent-stops.md) | Combo box | A silent stop before the toggle (two on Chrome 145) | ❌ affected | ✅ not affected | Walked on both browsers; needs a desktop Safari check | New |
 | [6](06-tooltip-order.md) | Tooltip | Tooltip heard before the name: the browser's order, not USWDS | observation | ✅ not affected | None needed in USWDS | Not a USWDS bug |
 
 Findings 4 and 5 shrank on the newer browser. Extra TalkBack stops per page, counted from the [saved walks](../results/):
@@ -43,7 +43,7 @@ The captions in the clips are the screen reader's own words, recorded by the too
 - **Tile with a description.** TalkBack stops twice, VoiceOver three times; the label and description run together ("Sojourner TruthThis is optional text…"). Related to [#6525](https://github.com/uswds/uswds/issues/6525).
 - **File input talks on page load.** TalkBack says "No file selected. No files selected." when the page opens, on both browsers.
 - **VoiceOver reads some labels twice**: on the character count and date picker, once alone and once with the description.
-- **One odd run.** In 1 of 3 TalkBack runs of the file input page on Chrome 145, focus started on Chrome's toolbar. Its toolbar steps were set aside; none happened on Chromium 162.
+- **One odd repeat.** In 1 of 3 TalkBack repeats of the file input page on Chrome 145, focus started on Chrome's toolbar. Its toolbar steps were set aside; none happened on Chromium 162.
 
 ## Limits
 

@@ -17,6 +17,7 @@
     "report": "node run/report.mjs",
     "clip": "node run/clip.mjs",
     "focus": "node run/focus.mjs",
+    "compare": "node run/compare.mjs",
     "test": "node --test \"test/*.test.mjs\""
   },
   "dependencies": {

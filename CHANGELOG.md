@@ -10,7 +10,7 @@ Changes to the results and findings, newest first. Code-only changes are in the 
 
 - 1: The fix now adds the hint to the description instead of replacing it; Chromium 162 quotes added. Marked as a known harness issue (`FI-LABEL-RELATION-MISSING`).
 - 2: The proposed source fix counts the value before the live region is turned on, so nothing is announced on page load. Marked as known in the harness notes.
-- 3: Marked "not tested by ear" (found from the source) and already known in the harness notes; severity low.
+- 3: Marked "not walked" (found from the source) and already known in the harness notes; severity low.
 - 4: Narrowed to checkboxes. The radio double stop was gone on Chromium 162. The CSS change is now a candidate direction, not a fix, because it hides TalkBack's focus outline.
 - 5: Two silent stops on Chrome 145, one on Chromium 162. The fix needs a desktop Safari check.
 - 6: Now an observation about the browser's order, not a USWDS problem.
@@ -18,6 +18,7 @@ Changes to the results and findings, newest first. Code-only changes are in the 
 
 **Data and tools**
 
+- `npm run compare` makes `compare-with-earlier.txt` (was hand-run, now checked by a test). Docs links to headings are checked too.
 - `run.json` records the tool versions of each new run. Run folders can carry a label (`2026-12-19-chromium162`).
 - Tests check every saved walk, every `matrix.md`, the vendored USWDS checksums, and that `npm run build` reproduces `fixtures/`.
 - New docs: [method and limits](docs/method.md) (rewritten), [data and terms](docs/data.md), Chromium rerun steps.

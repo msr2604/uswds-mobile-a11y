@@ -6,7 +6,7 @@
 |---|---|
 | Component | Tooltip, USWDS 3.14.0, compared with plain buttons |
 | Readers | TalkBack 17.0 (Chrome 145 and Chromium 162). VoiceOver reads the name first |
-| Evidence | 3 runs each, 2026-12-10 and 2026-12-19. [Cause page](../fixtures/variants/tooltip-causes.html) |
+| Evidence | 3 repeats each: tooltip page 2026-12-06, 2026-12-10 and 2026-12-19; cause page 2026-12-10 and 2026-12-19. [Cause page](../fixtures/variants/tooltip-causes.html) |
 | Where it comes from | Chrome's Android accessibility code, most likely (see below) |
 | Severity | Low: nothing is missing, only the order |
 | Upstream | Not reported. If reported, it belongs with Chromium, not USWDS |

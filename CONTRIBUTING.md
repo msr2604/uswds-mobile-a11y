@@ -14,7 +14,7 @@ Open an issue with:
 
 1. `npm ci`, then make the change. Pages come from `catalog/`; do not edit `fixtures/*.html` by hand ([add a page](docs/add-a-page.md)).
 2. `npm run build && npm test`. Tests need no phone.
-3. New walks go in a new run folder (`--date YYYY-MM-DD-label`). Saved results are never edited by hand; `npm test` checks that `matrix.md` matches `raw/`.
+3. New walks go in a new run folder (`--date YYYY-MM-DD-label`). Saved walks are not edited (one documented exception: [data and terms](docs/data.md)); `npm test` checks that `matrix.md` and `compare-with-earlier.txt` match `raw/`.
 4. In a finding, quote only what is in `results/`, link source lines at a tagged USWDS version, and state what was not tested.
 
 Folder rules: `catalog/` imports nothing, `build/` only `catalog/`, `run/` only `catalog/` and mweb-talkover's `/client` and `/tools`. A test enforces them.

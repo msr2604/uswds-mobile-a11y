@@ -5,7 +5,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { COMPLETE } from 'mweb-talkover/tools';
 import { allPages } from '../catalog/index.mjs';
-import { RESULTS_DIR, READERS, listRuns, buildMatrix } from '../run/runs.mjs';
+import { RESULTS_DIR, READERS, listRuns, buildMatrix, compareRuns, COMPARE_FILE } from '../run/runs.mjs';
 
 const runs = await listRuns();
 const readers = new Set(Object.values(READERS));
@@ -60,5 +60,12 @@ test('every clip has its video, GIF and captions; focus GIFs exist', async () =>
     if (!files.has('focus.json')) continue;
     const { clips } = JSON.parse(await fs.readFile(path.join(dir, 'focus.json'), 'utf8'));
     for (const clip of Object.keys(clips)) assert.ok(files.has(`${clip}.focus.gif`), `${run}/clips/${clip}.focus.gif is missing (npm run focus)`);
+  }
+});
+
+test('every committed comparison is exactly what npm run compare builds from raw/', async () => {
+  for (const run of runs) {
+    const saved = await fs.readFile(path.join(RESULTS_DIR, run, COMPARE_FILE), 'utf8').catch(() => null);
+    if (saved !== null) assert.equal(saved, await compareRuns(run), `${run}/${COMPARE_FILE} is stale: run "npm run compare -- ${run} --write"`);
   }
 });

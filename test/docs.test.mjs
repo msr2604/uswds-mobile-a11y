@@ -1,4 +1,4 @@
-// Docs must not rot: every relative link and image points at a file that exists, and no page gets too long.
+// Docs must not rot: every relative link and image points at a file (and heading) that exists, and no page gets too long.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
@@ -21,6 +21,13 @@ async function markdownFiles(dir = ROOT) {
 
 const exists = (file) => fs.access(file).then(() => true, () => false);
 
+// GitHub's heading anchors: lower case, punctuation dropped, spaces to hyphens.
+const slug = (heading) => heading.trim().toLowerCase().replace(/[^\p{L}\p{N} _-]/gu, '').replace(/ /g, '-');
+async function anchors(file) {
+  const text = (await fs.readFile(file, 'utf8')).replace(/```[\s\S]*?```/g, '');
+  return new Set([...text.matchAll(/^#{1,6} (.+)$/gm)].map((m) => slug(m[1])));
+}
+
 test('relative links and images in the docs work', async () => {
   for (const file of await markdownFiles()) {
     const text = (await fs.readFile(file, 'utf8')).replace(/```[\s\S]*?```/g, '');
@@ -29,6 +36,10 @@ test('relative links and images in the docs work', async () => {
       if (/^(https?:|mailto:|#)/.test(target)) continue;
       const resolved = path.resolve(path.dirname(file), decodeURIComponent(target.split('#')[0]));
       assert.ok(await exists(resolved), `${path.relative(ROOT, file)} links to missing ${target}`);
+      const fragment = target.split('#')[1];
+      if (fragment && resolved.endsWith('.md')) {
+        assert.ok((await anchors(resolved)).has(fragment), `${path.relative(ROOT, file)} links to missing heading ${target}`);
+      }
     }
   }
 });

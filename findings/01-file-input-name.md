@@ -6,7 +6,7 @@
 |---|---|
 | Component | File input, USWDS 3.14.0 |
 | Readers | TalkBack 17.0 (Chrome 145 and Chromium 162), VoiceOver (iOS 27.2, Safari) |
-| Evidence | 3 runs each, 2026-12-06 and 2026-12-19. Raw: [`file-input`](../results/2026-12-06/raw/talkback/), [rerun](../results/2026-12-19-chromium162/raw/talkback/) |
+| Evidence | 3 repeats each, 2026-12-06 and 2026-12-19. Raw: [`file-input`](../results/2026-12-06/raw/talkback/), [rerun](../results/2026-12-19-chromium162/raw/talkback/) |
 | WCAG | 2.5.3 Label in Name, 4.1.2 Name, Role, Value |
 | Severity | Medium: the label is still read, but as separate text, and voice-control users cannot say it |
 | Upstream | Already known to USWDS ([harness `FI-LABEL-RELATION-MISSING`](https://github.com/uswds/accessibility-harness/blob/main/testing/components/usa-file-input/known-issues.mjs)). This adds phone transcripts |
@@ -53,7 +53,7 @@ input.setAttribute('aria-describedby', [...ids, instructions.id].join(' '));
 
 What the test page checked, and what it did not:
 
-- **Checked:** on start, the name becomes the label on both readers (3 runs each). This is the [stand-in](../catalog/fixes.mjs) on the test page.
+- **Checked:** on start, the name becomes the label on both readers (3 repeats each). This is the [stand-in](../catalog/fixes.mjs) on the test page.
 - **Not covered:** the other three places above. The same change is needed there, or the name breaks again after a file is picked.
 - **Order:** on Chromium 162, TalkBack reads the description first, so "Choose from folder" is still heard first. The name is right; the order is the browser's (see the [tooltip observation](06-tooltip-order.md)).
 - "No file chosen" is read twice with the fix. Dropping it from the instructions text would help.

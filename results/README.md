@@ -1,11 +1,12 @@
 # Results
 
-One folder per run. Everything here is made by the scripts, except the step ranges in `clips/focus.json` and each run's own `README.md`. Field-by-field description of the files: [data and terms](../docs/data.md).
+One folder per run. Everything here is made by the scripts, except the step ranges in `clips/focus.json`, each run's own `README.md`, and one documented edit to old walks ([data and terms](../docs/data.md)). Field-by-field description of the files: [data and terms](../docs/data.md).
 
 | In each run folder | What it is | Made by |
 |---|---|---|
 | `raw/<reader>/<page>.run<n>.json` | One walk: every step and what was said | `npm run matrix` |
 | `matrix.md` | All transcripts, and whether the 3 repeats of each page agree | `npm run report` |
+| `compare-with-earlier.txt` | Every step that changed since the newest earlier run of each page | `npm run compare` |
 | `run.json` | Which tool versions made the run (runs from 2026-12-20 on) | `npm run matrix` |
 | `clips/*.mp4` | Screen recordings with the screen reader's words as captions | `npm run clip` |
 | `clips/*.gif` | The same walk, one frame per step | `npm run clip` |

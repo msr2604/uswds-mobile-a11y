@@ -62,3 +62,63 @@ export async function buildMatrix(run) {
   });
   return { ...report, markdown: `${report.markdown}\n` };
 }
+
+// --- Comparing a run with earlier runs (npm run compare) ---
+
+/** File a comparison is saved to, inside the newer run's folder. */
+export const COMPARE_FILE = 'compare-with-earlier.txt';
+
+/** What was said at one step, as one line, in spoken order: phrases joined by ". ", and " | " wherever speech
+ *  switches between text and a TalkBack hint. */
+export function lineOf(step) {
+  const parts = [];
+  step.said.forEach((s, i) => {
+    if (i && Boolean(s.hint) !== Boolean(step.said[i - 1].hint)) parts.push(' | ');
+    else if (i) parts.push('. ');
+    parts.push(s.data);
+  });
+  return parts.join('');
+}
+
+const linesOf = (walk) => walk.steps.filter((s) => s.action === 'next').map(lineOf);
+const same = (a, b) => a.length === b.length && a.every((line, i) => line === b[i]);
+
+async function walksByPage(run, reader) {
+  const dir = path.join(runDir(run), 'raw', reader);
+  const files = (await fs.readdir(dir).catch(() => [])).filter((f) => /\.run\d+\.json$/.test(f)).sort();
+  const pages = new Map();
+  for (const file of files) {
+    const walk = JSON.parse(await fs.readFile(path.join(dir, file), 'utf8'));
+    const key = file.replace(/\.run\d+\.json$/, '');
+    pages.set(key, [...(pages.get(key) ?? []), walk]);
+  }
+  return pages;
+}
+
+/** The comparison text for `run` against earlier runs of the same reader. */
+export async function compareRuns(run, reader = 'talkback') {
+  const earlier = (await listRuns()).filter((r) => r < run).reverse();
+  const older = await Promise.all(earlier.map((r) => walksByPage(r, reader)));
+  const out = [];
+  let unchanged = 0;
+  const current = await walksByPage(run, reader);
+  for (const [page, walks] of [...current].sort(([a], [b]) => a.localeCompare(b))) {
+    const now = walks.map(linesOf);
+    const agree = now.every((lines) => same(lines, now[0]));
+    const before = older.find((pages) => pages.has(page))?.get(page)[0];
+    if (!before) { out.push('', `## ${page}: no earlier walk`); continue; }
+    const was = linesOf(before);
+    if (same(was, now[0])) {
+      unchanged++;
+      out.push(`= ${page} (${now[0].length} steps, ${walks.length} runs agree=${agree})`);
+      continue;
+    }
+    out.push('', `## ${page}: old ${was.length} steps (${before.ended}) -> new ${now[0].length} (${walks[0].ended}); new runs agree=${agree}`);
+    for (let i = 0; i < Math.max(was.length, now[0].length); i++) {
+      if (was[i] === now[0][i]) continue;
+      out.push(`  ${i + 1}. old: ${was[i] ?? '-'}`, `     new: ${now[0][i] ?? '-'}`);
+    }
+  }
+  out.push('', `${unchanged} of ${current.size} pages say exactly the same`);
+  return `${out.join('\n')}\n`;
+}

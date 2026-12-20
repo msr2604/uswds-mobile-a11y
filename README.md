@@ -19,13 +19,13 @@ The official USWDS 3.14.0 examples were walked, swipe by swipe, with the real Ta
 
 ## Findings
 
-Five were heard on a phone and one was found from the source. Four have a candidate fix tested by ear; one is a browser behavior, not a USWDS bug.
+Five show in the transcripts; one (3) was found by reading the source. Findings 1 and 5 have a candidate fix that was walked; 2 has a stand-in for a source fix; 4 has a change that proves the cause but is not yet a fix. Finding 6 is browser behavior, not a USWDS bug.
 
 | # | Component | What goes wrong | TalkBack | VoiceOver | Upstream |
 |---|---|---|:---:|:---:|---|
 | [1](findings/01-file-input-name.md) | File input | Named "Choose from folder" instead of its label | ❌ affected | ❌ affected | Known (harness) |
 | [2](findings/02-character-count-prefilled.md) | Character count | A prefilled field says "25 characters allowed" | ❌ affected | ❌ affected | Known (harness notes) |
-| [3](findings/03-character-count-shared-timer.md) | Character count | Two fields share one screen-reader timer | not tested by ear | not tested by ear | Known (harness notes) |
+| [3](findings/03-character-count-shared-timer.md) | Character count | Two fields share one screen-reader timer | not walked | not walked | Known (harness notes) |
 | [4](findings/04-checkbox-radio-double-stop.md) | Checkbox | Each default option takes two stops | ❌ affected | ✅ not affected | New |
 | [5](findings/05-combo-box-silent-stops.md) | Combo box | A silent stop before the toggle | ❌ affected | ✅ not affected | New |
 | [6](findings/06-tooltip-order.md) | Tooltip | Tooltip heard before the name (the browser's order) | observation | ✅ not affected | Not a USWDS bug |

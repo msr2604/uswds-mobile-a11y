@@ -31,6 +31,7 @@ Phone commands take the platform first, `android` or `ios`. Each starts the scre
 | `npm run report -- --date 2026-12-21` | Writes `matrix.md` for a run (default: the newest) | instant |
 | `npm run clip -- android checkbox` | Records before and after videos and GIFs | about 2 min |
 | `npm run focus -- --date 2026-12-06` | Cuts the short GIFs listed in `clips/focus.json` | instant |
+| `npm run compare -- 2026-12-19-chromium162` | Shows every step that changed since the earlier run of each page (`--write` saves it) | instant |
 
 Page names are the file names in [`fixtures/`](../fixtures/) without `.html`: `checkbox`, `fixed/checkbox`, `variants/checkbox-causes`. A run name is a date with an optional label: `YYYY-MM-DD` or `YYYY-MM-DD-label`.
 

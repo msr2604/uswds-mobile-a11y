@@ -23,9 +23,9 @@ A `/` in a page name is `__` in a file name: `fixed__checkbox.run1.json` is the 
 | `url` | string | What the phone opened. The host is `10.0.2.2` on Android (the computer, seen from the emulator) and `127.0.0.1` on iOS. A unique query makes each walk a fresh, unvisited URL |
 | `started` | ISO 8601, UTC | Start of the walk. UTC, so it can fall on the day after the folder's local date |
 | `ended` | string | Why the walk stopped. `end-marker`: it reached "Fixture end" (every saved walk here). Others: `end-of-page`, `stuck`, `max-steps` |
-| `caps.atName`, `caps.atVersion` | string | Screen reader and its version |
+| `caps.atName`, `caps.atVersion` | string | Screen reader and its version. TalkBack: its app version. VoiceOver: iOS has no separate VoiceOver version, so this is the iOS version |
 | `caps.platformName`, `caps["talkover:platformVersion"]` | string | `android` or `ios`, and the OS version |
-| `caps["talkover:browser"]` | string | e.g. `Chrome 145.0.7632.218`, `Chromium 162.0.8229.0`, `Safari` |
+| `caps["talkover:browser"]` | string | e.g. `Chrome 145.0.7632.218`, `Chromium 162.0.8229.0`. Safari has no version of its own: it is part of iOS |
 | `caps["talkover:device"]`, `caps["talkover:deviceId"]` | string | Emulator serial or simulator; `deviceId` from 2026-12-10 on |
 | `steps[]` | array | One entry per action, in order |
 | `steps[].action` | `open` or `next` | `open`: the page was loaded; `next`: one swipe right |
@@ -36,7 +36,7 @@ A `/` in a page name is `__` in a file name: `fixed__checkbox.run1.json` is the 
 | `steps[].said[].truncated` | true | Cut short by the platform (VoiceOver: 64 characters); shown with "…" |
 | `error` | string | Only on a failed walk (none are saved here) |
 
-The 2026-12-06 VoiceOver walks were made before the tool flagged cut speech. `truncated` was added to them afterwards, by the rule the tool uses now: every phrase of 64 or more characters.
+The 2026-12-06 VoiceOver walks were made before the tool flagged cut speech. `truncated` was added to them in commit bef03f2, by the rule the tool uses now: every phrase of 64 or more characters (162 of 891 phrases). Nothing else in those files changed. This is the only edit made to saved walks.
 
 ## `run.json`
 
@@ -56,7 +56,7 @@ Per reader: when the run finished, the mweb-talkover version and git commit, the
 | **Description** | Extra text attached with `aria-describedby` or `aria-description`, meant to come after the name |
 | **Hint** | TalkBack's own usage text, "Double-tap to activate" |
 | **Repeatable** | All 3 repeats of a page say the same, after the page opened |
-| **Plain HTML twin** | The plain HTML control with the same labels, below the USWDS example |
+| **Plain HTML twin** | The plain HTML control with the same labels, below the USWDS example. Its heading on the page says "Native HTML" |
 | **Scenario page** | The official example with one change real sites make (a prefilled value) |
 | **Fixed page** | `fixed/<name>`: the same page with one candidate fix added |
 | **Cause page** | `variants/<name>`: hand-written sections that each change one thing |

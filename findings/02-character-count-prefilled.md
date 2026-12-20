@@ -6,7 +6,7 @@
 |---|---|
 | Component | Character count, USWDS 3.14.0 |
 | Readers | TalkBack 17.0 (Chrome 145 and Chromium 162), VoiceOver (iOS 27.2, Safari) |
-| Evidence | 3 runs each. Page: the official example with one change, the fields have a `value` ([scenario](../catalog/scenarios.mjs)) |
+| Evidence | 3 repeats each. Page: the official example with one change, the fields have a `value` ([scenario](../catalog/scenarios.mjs)) |
 | WCAG | 1.3.1 Info and Relationships, 3.3.2 Labels or Instructions |
 | Severity | Medium: wrong information, and the visible text is wrong too, so it affects everyone |
 | Upstream | Noted in USWDS's harness ([README line 79](https://github.com/uswds/accessibility-harness/blob/main/testing/components/usa-character-count/README.md)); [#5963](https://github.com/uswds/uswds/issues/5963) closed as not planned |
