@@ -1,0 +1,122 @@
+{
+  "page": "select",
+  "run": 1,
+  "started": "2026-12-20T17:09:01.450Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 159.0.8154.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:65107/select.html?talkover=1797786541450",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "Chromium: USWDS select fixture"
+        },
+        {
+          "data": "Go back. Button. disabled"
+        },
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "USWDS select fixture. Webview"
+        },
+        {
+          "data": "Chromium: USWDS select fixture"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 7616,
+      "said": [
+        {
+          "data": "Fixture start: select. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 9203,
+      "said": [
+        {
+          "data": "USWDS select. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 10788,
+      "said": [
+        {
+          "data": "Dropdown label"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 12380,
+      "said": [
+        {
+          "data": "collapsed. - Select -. Dropdown label. menu pop up button"
+        },
+        {
+          "data": "Double-tap to activate. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 13971,
+      "said": [
+        {
+          "data": "Native HTML. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15550,
+      "said": [
+        {
+          "data": "Dropdown label"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 17143,
+      "said": [
+        {
+          "data": "collapsed. - Select -. Dropdown label. menu pop up button"
+        },
+        {
+          "data": "Double-tap to activate. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18726,
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

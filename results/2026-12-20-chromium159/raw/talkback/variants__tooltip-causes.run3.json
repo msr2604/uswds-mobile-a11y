@@ -1,0 +1,196 @@
+{
+  "page": "variants/tooltip-causes",
+  "run": 3,
+  "started": "2026-12-20T17:36:00.259Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 159.0.8154.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:65107/variants/tooltip-causes.html?talkover=1797788160259",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "Chromium: Tooltip causes"
+        },
+        {
+          "data": "Go back. Button. disabled"
+        },
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "Chromium: Tooltip causes"
+        },
+        {
+          "data": "Go back. Button. disabled"
+        },
+        {
+          "data": "selected. 10.0.2.2:65107/variants/tooltip-causes.html?talkover=1797788160259. Connection is not secure. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Double-tap and hold to long press. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        },
+        {
+          "data": "Share. Button. Share this page"
+        },
+        {
+          "data": "Double-tap to activate. Double-tap and hold to long press",
+          "hint": true
+        },
+        {
+          "data": "Tooltip causes. Webview"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 12574,
+      "said": [
+        {
+          "data": "Fixture start: tooltip causes. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 14157,
+      "said": [
+        {
+          "data": "A. USWDS tooltip, as shipped. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15746,
+      "said": [
+        {
+          "data": "Top. Show A. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 17329,
+      "said": [
+        {
+          "data": "B. Plain button, aria-describedby to visible text. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18915,
+      "said": [
+        {
+          "data": "Top. Show B. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 20497,
+      "said": [
+        {
+          "data": "Top"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 22081,
+      "said": [
+        {
+          "data": "C. Plain button, aria-describedby to a hidden role=tooltip. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 23666,
+      "said": [
+        {
+          "data": "Top. Show C. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 25249,
+      "said": [
+        {
+          "data": "D. Plain button, aria-description. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 26843,
+      "said": [
+        {
+          "data": "Top. Show D. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 28423,
+      "said": [
+        {
+          "data": "E. Plain button, title. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 30004,
+      "said": [
+        {
+          "data": "Show E. Button. Top"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 31585,
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

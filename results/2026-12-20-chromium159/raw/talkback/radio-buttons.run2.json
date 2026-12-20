@@ -1,0 +1,262 @@
+{
+  "page": "radio-buttons",
+  "run": 2,
+  "started": "2026-12-20T17:20:24.930Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 159.0.8154.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:65107/radio-buttons.html?talkover=1797787224930",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "Chromium: USWDS radio buttons fixture"
+        },
+        {
+          "data": "Go back. Button. disabled"
+        },
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "Chromium: USWDS radio buttons fixture"
+        },
+        {
+          "data": "Go back. Button. disabled"
+        },
+        {
+          "data": "selected. 10.0.2.2:65107/radio-buttons.html?talkover=1797787224930. Connection is not secure. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Double-tap and hold to long press. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        },
+        {
+          "data": "Share. Button. Share this page"
+        },
+        {
+          "data": "Double-tap to activate. Double-tap and hold to long press",
+          "hint": true
+        },
+        {
+          "data": "USWDS radio buttons fixture. Webview"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 12596,
+      "said": [
+        {
+          "data": "Fixture start: radio buttons. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 14182,
+      "said": [
+        {
+          "data": "USWDS radio buttons. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15769,
+      "said": [
+        {
+          "data": "Default. heading 3"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 17351,
+      "said": [
+        {
+          "data": "Select one historical figure. In Select one historical figure"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18929,
+      "said": [
+        {
+          "data": "Checked. In group, option 1 of 4. Sojourner Truth. Radio button"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 20519,
+      "said": [
+        {
+          "data": "Not checked. In group, option 2 of 4. Frederick Douglass. Radio button"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 22109,
+      "said": [
+        {
+          "data": "Not checked. In group, option 3 of 4. Booker T. Washington. Radio button"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 23694,
+      "said": [
+        {
+          "data": "Not checked. In group, option 4 of 4. George Washington Carver. Radio button. disabled"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 25276,
+      "said": [
+        {
+          "data": "Tile. heading 3. Out of Select one historical figure"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 26859,
+      "said": [
+        {
+          "data": "Select one historical figure. In Select one historical figure"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 28440,
+      "said": [
+        {
+          "data": "Checked. In group, option 1 of 4. Sojourner Truth. Radio button"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 30019,
+      "said": [
+        {
+          "data": "Not checked. In group, option 2 of 4. Frederick Douglass This is optional text that can be used to describe the label in more detail.. Radio button"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 31598,
+      "said": [
+        {
+          "data": "Not checked. In group, option 3 of 4. Booker T. Washington. Radio button"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 33182,
+      "said": [
+        {
+          "data": "Not checked. In group, option 4 of 4. George Washington Carver. Radio button. disabled"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 34761,
+      "said": [
+        {
+          "data": "Native HTML. heading 2. Out of Select one historical figure"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 36347,
+      "said": [
+        {
+          "data": "Select one historical figure. In Select one historical figure"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 37927,
+      "said": [
+        {
+          "data": "Checked. In group, option 1 of 2. Sojourner Truth. Radio button"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 39510,
+      "said": [
+        {
+          "data": "Not checked. In group, option 2 of 2. Frederick Douglass. Radio button"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 41088,
+      "said": [
+        {
+          "data": "Fixture end. Out of Select one historical figure"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

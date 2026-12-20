@@ -7,7 +7,7 @@ abstract: >-
   Chromium) and VoiceOver (iOS Simulator, Safari) screen readers. Includes every saved
   transcript, cause pages, candidate fixes, video clips and six written findings.
 type: dataset
-version: 1.0.0
+version: 1.1.0
 doi: 10.5281/zenodo.25444708
 identifiers:
   - type: doi

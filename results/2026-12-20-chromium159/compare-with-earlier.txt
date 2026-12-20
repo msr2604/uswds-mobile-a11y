@@ -1,0 +1,30 @@
+= accordion (14 steps, 3 runs agree=true)
+= alert (27 steps, 3 runs agree=true)
+= banner (5 steps, 3 runs agree=true)
+= button (14 steps, 3 runs agree=true)
+= character-count (16 steps, 3 runs agree=true)
+= character-count-prefilled (16 steps, 3 runs agree=true)
+= checkbox (24 steps, 3 runs agree=true)
+= combo-box (10 steps, 3 runs agree=true)
+= date-picker (10 steps, 3 runs agree=true)
+= file-input (15 steps, 3 runs agree=true)
+= fixed__character-count-prefilled (16 steps, 3 runs agree=true)
+= fixed__checkbox (20 steps, 3 runs agree=true)
+= fixed__combo-box (9 steps, 3 runs agree=true)
+= fixed__file-input (15 steps, 3 runs agree=true)
+= fixed__radio-buttons (19 steps, 3 runs agree=true)
+= modal (8 steps, 3 runs agree=true)
+= navigation (5 steps, 3 runs agree=true)
+= radio-buttons (19 steps, 3 runs agree=true)
+= select (8 steps, 3 runs agree=true)
+= text-input (10 steps, 3 runs agree=true)
+= tooltip (10 steps, 3 runs agree=true)
+= variants__checkbox-causes (27 steps, 3 runs agree=true)
+= variants__checkbox-controls (10 steps, 3 runs agree=true)
+
+## variants__combo-box-controls: old 20 steps (end-marker) -> new 20 (end-marker); new runs agree=true
+  9. old: collapsed. Fruit B. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+     new: collapsed. Fruit B. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view | Detected: Text, "<".
+= variants__tooltip-causes (13 steps, 3 runs agree=true)
+
+24 of 25 pages say exactly the same

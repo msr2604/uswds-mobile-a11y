@@ -1,0 +1,95 @@
+{
+  "page": "navigation",
+  "run": 2,
+  "started": "2026-12-20T17:20:09.410Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 159.0.8154.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:65107/navigation.html?talkover=1797787209410",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "Chromium: USWDS navigation fixture"
+        },
+        {
+          "data": "Go back. Button. disabled"
+        },
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "USWDS navigation fixture. Webview"
+        },
+        {
+          "data": "Chromium: USWDS navigation fixture"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 7602,
+      "said": [
+        {
+          "data": "Fixture start: navigation. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 9190,
+      "said": [
+        {
+          "data": "USWDS navigation. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 10775,
+      "said": [
+        {
+          "data": "<Project title>. link"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 12354,
+      "said": [
+        {
+          "data": "MENU. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 13936,
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

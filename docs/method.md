@@ -53,7 +53,7 @@ The one page that was not repeatable (file input, 2026-12-06): one run started o
 ## Limits
 
 - **Emulator and simulator, not real phones.** No device check yet.
-- **Browser versions.** Chrome 145 is older than stable Chrome (159 in December 2026), and Chromium 162 is a development snapshot. Stable Chrome was not tested. Chrome in the system image updates itself, so a new setup may get a different Chrome.
+- **Browser versions.** Chrome 145 is older than stable Chrome (159 in December 2026), and Chromium 162 is a development snapshot. The 159 rerun used a Chromium build from the 159 branch, not the stable Chrome release itself, and only TalkBack was rerun. Chrome in the system image updates itself, so a new setup may get a different Chrome.
 - **One TalkBack and one VoiceOver version.** Locale (English, US), speech rate and verbosity were left at their defaults and are not recorded per walk.
 - **Repeats are not independent.** The 3 repeats share one boot and one browser profile. Agreement in 3 of 3 repeats shows the result is stable, not that it is universal.
 - **Default state, swipe only.** Components were not opened, typed into or put in an error state. No touch exploration, rotor, keyboard or Switch Access. **Fixes were never activated**, only swiped past; VoiceOver cannot activate with this tool.

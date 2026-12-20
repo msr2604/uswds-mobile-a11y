@@ -1,0 +1,245 @@
+{
+  "page": "fixed/checkbox",
+  "run": 3,
+  "started": "2026-12-20T17:29:53.918Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 159.0.8154.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:65107/fixed/checkbox.html?talkover=1797787793918",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "USWDS checkbox fixture. Webview"
+        },
+        {
+          "data": "Chromium: USWDS checkbox fixture"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 4711,
+      "said": [
+        {
+          "data": "Fixture start: checkbox. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 6294,
+      "said": [
+        {
+          "data": "USWDS checkbox. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 7876,
+      "said": [
+        {
+          "data": "Default. heading 3"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 9465,
+      "said": [
+        {
+          "data": "Select any historical figure. In Select any historical figure"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 11046,
+      "said": [
+        {
+          "data": "checked. Sojourner Truth. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 12621,
+      "said": [
+        {
+          "data": "Frederick Douglass. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 14210,
+      "said": [
+        {
+          "data": "Booker T. Washington. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15796,
+      "said": [
+        {
+          "data": "George Washington Carver. Check box. disabled"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 17379,
+      "said": [
+        {
+          "data": "Tile. heading 3. Out of Select any historical figure"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18966,
+      "said": [
+        {
+          "data": "Select any historical figure. In Select any historical figure"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 20545,
+      "said": [
+        {
+          "data": "checked. Sojourner Truth This is optional text that can be used to describe the label in more detail.. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 22130,
+      "said": [
+        {
+          "data": "Sojourner TruthThis is optional text that can be used to describe the label in more detail."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 23713,
+      "said": [
+        {
+          "data": "Frederick Douglass. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 25296,
+      "said": [
+        {
+          "data": "Booker T. Washington. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 26876,
+      "said": [
+        {
+          "data": "George Washington Carver. Check box. disabled"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 28463,
+      "said": [
+        {
+          "data": "Native HTML. heading 2. Out of Select any historical figure"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 30043,
+      "said": [
+        {
+          "data": "Select any historical figure. In Select any historical figure"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 31621,
+      "said": [
+        {
+          "data": "checked. Sojourner Truth. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 33193,
+      "said": [
+        {
+          "data": "Frederick Douglass. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 34773,
+      "said": [
+        {
+          "data": "Fixture end. Out of Select any historical figure"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

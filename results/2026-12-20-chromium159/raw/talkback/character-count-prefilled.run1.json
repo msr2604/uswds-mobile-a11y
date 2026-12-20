@@ -1,0 +1,204 @@
+{
+  "page": "character-count-prefilled",
+  "run": 1,
+  "started": "2026-12-20T17:02:28.264Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 159.0.8154.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:65107/character-count-prefilled.html?talkover=1797786148264",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "Chromium: USWDS character count prefilled fixture"
+        },
+        {
+          "data": "Go back. Button. disabled"
+        },
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "USWDS character count prefilled fixture. Webview"
+        },
+        {
+          "data": "25 characters allowed"
+        },
+        {
+          "data": "50 characters allowed"
+        },
+        {
+          "data": "Chromium: USWDS character count prefilled fixture"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 8654,
+      "said": [
+        {
+          "data": "Fixture start: character count prefilled. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 10241,
+      "said": [
+        {
+          "data": "USWDS character count prefilled. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 11826,
+      "said": [
+        {
+          "data": "Text input"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 13410,
+      "said": [
+        {
+          "data": "This is an input with a character counter."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 14989,
+      "said": [
+        {
+          "data": "Washington. Text input. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 16573,
+      "said": [
+        {
+          "data": "You can enter up to 25 characters"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18157,
+      "said": [
+        {
+          "data": "25 characters allowed"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 19741,
+      "said": [
+        {
+          "data": "Textarea"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 21322,
+      "said": [
+        {
+          "data": "This is a textarea with a character counter."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 22909,
+      "said": [
+        {
+          "data": "Lorem ipsum dolor sit amet. Textarea. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 24494,
+      "said": [
+        {
+          "data": "You can enter up to 50 characters"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 26080,
+      "said": [
+        {
+          "data": "50 characters allowed"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 27663,
+      "said": [
+        {
+          "data": "Native HTML. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 29249,
+      "said": [
+        {
+          "data": "Text input"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 30829,
+      "said": [
+        {
+          "data": "Text input. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 32410,
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

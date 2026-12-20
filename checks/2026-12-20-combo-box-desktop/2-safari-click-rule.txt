@@ -1,0 +1,8 @@
+webkit toggle-list #a focus while pressed: usa-combo-box__toggle-list__wrapper | list open: true | value: "" | mousedown→active:input focusout:input focusin:toggle-list__wrapper focusout:toggle-list__wrapper focusin:input
+webkit toggle-list #c focus while pressed: is-safari | list open: true | value: "" | mousedown→active:input focusout:input focusin:input
+webkit clear-input #a focus while pressed: usa-combo-box__clear-input__wrapper | list open: false | value: "" | mousedown→active:input focusout:input focusin:clear-input__wrapper focusout:clear-input__wrapper focusin:input
+webkit clear-input #c focus while pressed: is-safari | list open: false | value: "" | mousedown→active:input focusout:input focusin:input
+chrome toggle-list #a focus while pressed: usa-combo-box__toggle-list__wrapper | list open: true | value: "" | mousedown→active:input focusout:input focusin:toggle-list__wrapper focusout:toggle-list__wrapper focusin:input
+chrome toggle-list #c focus while pressed: BODY | list open: true | value: "" | mousedown→active:input focusout:input focusin:input
+chrome clear-input #a focus while pressed: usa-combo-box__clear-input__wrapper | list open: false | value: "" | mousedown→active:input focusout:input focusin:clear-input__wrapper focusout:clear-input__wrapper focusin:input
+chrome clear-input #c focus while pressed: BODY | list open: false | value: "" | mousedown→active:input focusout:input focusin:input

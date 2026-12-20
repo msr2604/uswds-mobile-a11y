@@ -1,0 +1,131 @@
+{
+  "page": "combo-box",
+  "run": 2,
+  "started": "2026-12-20T17:16:07.621Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 159.0.8154.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:65107/combo-box.html?talkover=1797786967621",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "USWDS combo box fixture. Webview"
+        },
+        {
+          "data": "Chromium: USWDS combo box fixture"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 4008,
+      "said": [
+        {
+          "data": "Fixture start: combo box. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 5578,
+      "said": [
+        {
+          "data": "USWDS combo box. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 7165,
+      "said": [
+        {
+          "data": "Select a fruit"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 8751,
+      "said": [
+        {
+          "data": "collapsed. Select a fruit. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 10334,
+      "said": []
+    },
+    {
+      "action": "next",
+      "ms": 11920,
+      "said": [
+        {
+          "data": "Toggle the dropdown list. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 13503,
+      "said": [
+        {
+          "data": "Native HTML. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15090,
+      "said": [
+        {
+          "data": "Select a fruit"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 16672,
+      "said": [
+        {
+          "data": "Select a fruit. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18251,
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

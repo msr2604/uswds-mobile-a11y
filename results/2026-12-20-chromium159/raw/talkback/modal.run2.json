@@ -1,0 +1,124 @@
+{
+  "page": "modal",
+  "run": 2,
+  "started": "2026-12-20T17:19:52.861Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 159.0.8154.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:65107/modal.html?talkover=1797787192861",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "USWDS modal fixture. Webview"
+        },
+        {
+          "data": "Chromium: USWDS modal fixture"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 3873,
+      "said": [
+        {
+          "data": "Fixture start: modal. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 5454,
+      "said": [
+        {
+          "data": "USWDS modal. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 7034,
+      "said": [
+        {
+          "data": "Open default modal. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 8621,
+      "said": [
+        {
+          "data": "Open large modal. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 10208,
+      "said": [
+        {
+          "data": "Open modal with forced action. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 11795,
+      "said": [
+        {
+          "data": "Native HTML. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 13376,
+      "said": [
+        {
+          "data": "Open native dialog. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 14961,
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

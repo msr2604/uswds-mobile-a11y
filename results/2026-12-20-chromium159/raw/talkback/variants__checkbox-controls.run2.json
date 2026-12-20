@@ -1,0 +1,135 @@
+{
+  "page": "variants/checkbox-controls",
+  "run": 2,
+  "started": "2026-12-20T17:22:51.101Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 159.0.8154.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:65107/variants/checkbox-controls.html?talkover=1797787371101",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "Checkbox controls. Webview"
+        },
+        {
+          "data": "Chromium: Checkbox controls"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 4005,
+      "said": [
+        {
+          "data": "Fixture start: checkbox controls. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 5586,
+      "said": [
+        {
+          "data": "A. USWDS as shipped. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 7166,
+      "said": [
+        {
+          "data": "Apple. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 8751,
+      "said": [
+        {
+          "data": "Apple"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 10329,
+      "said": [
+        {
+          "data": "B. Plain, input off screen. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 11910,
+      "said": [
+        {
+          "data": "Apple. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 13492,
+      "said": [
+        {
+          "data": "C. USWDS, input over the box. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15075,
+      "said": [
+        {
+          "data": "Apple. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 16655,
+      "said": [
+        {
+          "data": "Apple"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18237,
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

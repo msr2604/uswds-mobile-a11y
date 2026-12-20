@@ -43,7 +43,7 @@ The rerun kept TalkBack the same (17.0) and changed only the browser. On Chromiu
 | Character count field | "Text input You can enter up to 25 characters…. Edit box" | "You can enter up to 25 characters…. Text input. Edit box" |
 | Date picker field | "Appointment date mm/dd/yyyy. Edit box" | "mm/dd/yyyy. Appointment date. Edit box" |
 
-So the browser builds this text, not TalkBack and not USWDS. The next step is to report it to Chromium (Internals > Accessibility > Android), after checking stable Chrome.
+So the browser builds this text, not TalkBack and not USWDS. The next step is to report it to Chromium (Internals > Accessibility > Android), now that Chromium 159, the stable Chrome branch, shows the same order ([run](../results/2026-12-20-chromium159/README.md)).
 
 ## What teams can do today
 

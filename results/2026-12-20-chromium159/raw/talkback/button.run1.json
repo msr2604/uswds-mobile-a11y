@@ -1,0 +1,183 @@
+{
+  "page": "button",
+  "run": 1,
+  "started": "2026-12-20T17:01:28.506Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 159.0.8154.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:65107/button.html?talkover=1797786088506",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "USWDS button fixture. Webview"
+        },
+        {
+          "data": "Chromium: USWDS button fixture"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 4128,
+      "said": [
+        {
+          "data": "Fixture start: button. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 5719,
+      "said": [
+        {
+          "data": "USWDS button. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 7310,
+      "said": [
+        {
+          "data": "Default. heading 3"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 8899,
+      "said": [
+        {
+          "data": "Default. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 10486,
+      "said": [
+        {
+          "data": "Hover. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 12069,
+      "said": [
+        {
+          "data": "Active. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 13654,
+      "said": [
+        {
+          "data": "Focus. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15241,
+      "said": [
+        {
+          "data": "Disabled. Button. disabled"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 16822,
+      "said": [
+        {
+          "data": "aria-disabled. Button. disabled"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18410,
+      "said": [
+        {
+          "data": "Unstyled button. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 19990,
+      "said": [
+        {
+          "data": "Native HTML. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 21576,
+      "said": [
+        {
+          "data": "Default. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 23167,
+      "said": [
+        {
+          "data": "Disabled. Button. disabled"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 24750,
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

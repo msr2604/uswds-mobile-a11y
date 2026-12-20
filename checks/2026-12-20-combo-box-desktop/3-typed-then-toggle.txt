@@ -1,0 +1,8 @@
+webkit #a before click: list open true value Ap
+webkit toggle-list #a focus while pressed: usa-combo-box__toggle-list__wrapper | list open: false | value: "Ap" | mousedown→active:input focusout:input focusin:toggle-list__wrapper focusout:toggle-list__wrapper focusin:input
+webkit #c before click: list open true value Ap
+webkit toggle-list #c focus while pressed: is-safari | list open: true | value: "" | mousedown→active:input focusout:input focusin:input
+chrome #a before click: list open true value Ap
+chrome toggle-list #a focus while pressed: usa-combo-box__toggle-list__wrapper | list open: false | value: "Ap" | mousedown→active:input focusout:input focusin:toggle-list__wrapper focusout:toggle-list__wrapper focusin:input
+chrome #c before click: list open true value Ap
+chrome toggle-list #c focus while pressed: BODY | list open: true | value: "" | mousedown→active:input focusout:input focusin:input

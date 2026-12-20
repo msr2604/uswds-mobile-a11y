@@ -20,8 +20,9 @@ One folder per run. Everything here is made by the scripts, except the step rang
 | [2026-12-06](2026-12-06/) | TalkBack 17.0 + Chrome 145; VoiceOver + Safari (iOS 27.2) | 24 TalkBack, 23 VoiceOver | 72 + 69 | 23/24, 23/23 | [matrix.md](2026-12-06/matrix.md), clips |
 | [2026-12-10](2026-12-10/) | Same | tooltip and its cause page | 6 + 6 | 2/2, 2/2 | [matrix.md](2026-12-10/matrix.md) |
 | [2026-12-19-chromium162](2026-12-19-chromium162/) | TalkBack 17.0 + Chromium 162 | 25 | 75 | 25/25 | [README](2026-12-19-chromium162/README.md), [matrix.md](2026-12-19-chromium162/matrix.md) |
+| [2026-12-20-chromium159](2026-12-20-chromium159/) | TalkBack 17.0 + Chromium 159 (the stable Chrome branch) | 25 | 75 | 25/25 | [README](2026-12-20-chromium159/README.md), [matrix.md](2026-12-20-chromium159/matrix.md) |
 
-All 228 walks reached the end marker. USWDS is 3.14.0 throughout.
+All 303 walks reached the end marker. USWDS is 3.14.0 throughout.
 
 Folder names are the local date (US Pacific) the run started; timestamps inside the JSON are UTC, so they can show the next day. A run can carry a label after the date (`-chromium162`), set with `--date` on `npm run matrix`.
 

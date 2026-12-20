@@ -6,13 +6,13 @@
 |---|---|
 | Component | Combo box, USWDS 3.14.0 |
 | Readers | TalkBack 17.0: affected. VoiceOver (iOS 27.2): not affected |
-| Evidence | 3 repeats each on Chrome 145 (2026-12-06) and Chromium 162 (2026-12-19). [Cause page](../fixtures/variants/combo-box-controls.html): TalkBack, both browsers |
+| Evidence | 3 repeats each on Chrome 145 (2026-12-06), Chromium 162 (2026-12-19) and Chromium 159 (2026-12-20). [Cause page](../fixtures/variants/combo-box-controls.html): TalkBack, both browsers |
 | WCAG | None failed directly. An empty stop has no name or role |
 | Severity | Low: nothing is lost, but an empty stop may sound like a broken page |
 | Upstream | Not reported. Not retested on USWDS `develop`, where [#6842](https://github.com/uswds/uswds/pull/6842) changed the combo box for iOS VoiceOver |
 
 > [!NOTE]
-> **Rerun on Chromium 162 (2026-12-19):** Chrome 145 had **two** silent stops; Chromium 162 has **one**. Removing the wrappers' `tabindex` still removes the last one. See the [rerun](../results/2026-12-19-chromium162/README.md).
+> **Rerun on Chromium 162 (2026-12-19):** Chrome 145 had **two** silent stops; Chromium 162 has **one**. Removing the wrappers' `tabindex` still removes the last one. Chromium 159, the stable Chrome branch, also has one ([run](../results/2026-12-20-chromium159/README.md)). See the [rerun](../results/2026-12-19-chromium162/README.md).
 
 | TalkBack, official page | TalkBack, without the wrapper `tabindex` |
 |:---:|:---:|
@@ -47,14 +47,14 @@ On Chrome 145 both focusable, empty wrappers become TalkBack stops. Chromium 162
 | Hide the separator between the buttons | 2 | 1 |
 | **Remove `tabindex` from the wrappers** | **0** | **0** |
 
-## Candidate direction (needs a desktop check)
+## Candidate direction
 
 Removing `tabindex="-1"` from the two wrappers removes the silent stops. But the `tabindex` may be there on purpose:
 
 - The component closes and resets on `focusout` unless focus stays inside it ([`#L845-L851`](https://github.com/uswds/uswds/blob/v3.14.0/packages/usa-combo-box/src/index.js#L845-L851)).
 - Desktop Safari and Firefox on macOS do not focus a `<button>` when it is clicked. A focusable wrapper likely keeps focus inside the component then.
 
-So before proposing it: click the clear and toggle buttons in desktop Safari and Firefox with the wrappers not focusable. If that breaks, a safer route is to keep focus in the input when the buttons are pressed (`mousedown` → `preventDefault()`), and then drop the wrapper `tabindex`. Only swiping was tested here; the buttons were never activated.
+**Desktop check (2026-12-20):** with the wrappers not focusable, the buttons still work with mouse and keyboard, but with Safari's click rule, typing "Ap" and then clicking the toggle button erases the text. So removing the `tabindex` alone is not safe. Keeping focus in the input when the buttons are pressed (`mousedown` → `preventDefault()`) and then dropping the wrapper `tabindex` behaved as shipped in every step. Real Safari and Firefox were not available, and Safari's click rule was added to the page by hand; see the [check](../checks/2026-12-20-combo-box-desktop/README.md).
 
 ## Try it
 

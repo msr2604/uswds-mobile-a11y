@@ -1,0 +1,204 @@
+{
+  "page": "file-input",
+  "run": 2,
+  "started": "2026-12-20T17:16:47.481Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 159.0.8154.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:65107/file-input.html?talkover=1797787007481",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "Chromium: USWDS file input fixture"
+        },
+        {
+          "data": "Go back. Button. disabled"
+        },
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "USWDS file input fixture. Webview"
+        },
+        {
+          "data": "No file selected."
+        },
+        {
+          "data": "No files selected."
+        },
+        {
+          "data": "No file selected."
+        },
+        {
+          "data": "No files selected."
+        },
+        {
+          "data": "No file selected."
+        },
+        {
+          "data": "Chromium: USWDS file input fixture"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 7614,
+      "said": [
+        {
+          "data": "Fixture start: file input. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 9207,
+      "said": [
+        {
+          "data": "USWDS file input. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 10791,
+      "said": [
+        {
+          "data": "Input accepts a single file. heading 3"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 12378,
+      "said": [
+        {
+          "data": "Input accepts a single file"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 13954,
+      "said": [
+        {
+          "data": "No file selected."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15537,
+      "said": [
+        {
+          "data": "Choose from folder: No file chosen. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 17116,
+      "said": [
+        {
+          "data": "Input accepts only specific file types. heading 3"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18704,
+      "said": [
+        {
+          "data": "Input accepts only specific file types"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 20285,
+      "said": [
+        {
+          "data": "Select PDF or TXT files"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 21873,
+      "said": [
+        {
+          "data": "No files selected."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 23461,
+      "said": [
+        {
+          "data": "Select PDF or TXT files. Choose from folder: No file chosen. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 25048,
+      "said": [
+        {
+          "data": "Native HTML. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 26630,
+      "said": [
+        {
+          "data": "Input accepts a single file"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 28215,
+      "said": [
+        {
+          "data": "No file chosen. Input accepts a single file: No file chosen. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 29805,
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

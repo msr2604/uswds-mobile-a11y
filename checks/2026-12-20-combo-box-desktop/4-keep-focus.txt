@@ -1,0 +1,4 @@
+webkit, Safari rule off: typed "Ap" then toggle: list open false, value "Ap" | toggle again: list open true; pick Apple: value "Apple" | clear: value "", focus usa-combo-box__input | keyboard pick: value "Apple"
+webkit, Safari rule on: typed "Ap" then toggle: list open false, value "Ap" | toggle again: list open true; pick Apple: value "Apple" | clear: value "", focus usa-combo-box__input | keyboard pick: value "Apple"
+chrome, Safari rule off: typed "Ap" then toggle: list open false, value "Ap" | toggle again: list open true; pick Apple: value "Apple" | clear: value "", focus usa-combo-box__input | keyboard pick: value "Apple"
+chrome, Safari rule on: typed "Ap" then toggle: list open false, value "Ap" | toggle again: list open true; pick Apple: value "Apple" | clear: value "", focus usa-combo-box__input | keyboard pick: value "Apple"

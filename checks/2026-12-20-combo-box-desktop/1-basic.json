@@ -1,0 +1,58 @@
+[
+ {
+  "engine": "webkit",
+  "variant": "A as shipped",
+  "wrapperTabindex": "-1,-1",
+  "focusAfterToggleClick": "usa-combo-box__input",
+  "listOpenAfterToggle": true,
+  "valueAfterOptionClick": "Apple",
+  "listClosedAfterPick": true,
+  "clearVisible": true,
+  "valueAfterClear": "",
+  "kbListOpen": true,
+  "kbValue": "Apple",
+  "tabFromInputGoesTo": "b"
+ },
+ {
+  "engine": "webkit",
+  "variant": "C wrappers not focusable",
+  "wrapperTabindex": ",",
+  "focusAfterToggleClick": "usa-combo-box__input",
+  "listOpenAfterToggle": true,
+  "valueAfterOptionClick": "Apple",
+  "listClosedAfterPick": true,
+  "clearVisible": true,
+  "valueAfterClear": "",
+  "kbListOpen": true,
+  "kbValue": "Apple",
+  "tabFromInputGoesTo": "d"
+ },
+ {
+  "engine": "chrome",
+  "variant": "A as shipped",
+  "wrapperTabindex": "-1,-1",
+  "focusAfterToggleClick": "usa-combo-box__input",
+  "listOpenAfterToggle": true,
+  "valueAfterOptionClick": "Apple",
+  "listClosedAfterPick": true,
+  "clearVisible": true,
+  "valueAfterClear": "",
+  "kbListOpen": true,
+  "kbValue": "Apple",
+  "tabFromInputGoesTo": "usa-combo-box__clear-input"
+ },
+ {
+  "engine": "chrome",
+  "variant": "C wrappers not focusable",
+  "wrapperTabindex": ",",
+  "focusAfterToggleClick": "usa-combo-box__input",
+  "listOpenAfterToggle": true,
+  "valueAfterOptionClick": "Apple",
+  "listClosedAfterPick": true,
+  "clearVisible": true,
+  "valueAfterClear": "",
+  "kbListOpen": true,
+  "kbValue": "Apple",
+  "tabFromInputGoesTo": "usa-combo-box__clear-input"
+ }
+]

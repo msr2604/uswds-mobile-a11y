@@ -6,13 +6,13 @@
 |---|---|
 | Component | Checkbox (and radio buttons on Chrome 145), USWDS 3.14.0 |
 | Readers | TalkBack 17.0: affected. VoiceOver (iOS 27.2): not affected |
-| Evidence | 3 repeats each on Chrome 145 (2026-12-06) and Chromium 162 (2026-12-19). [Cause page](../fixtures/variants/checkbox-causes.html): TalkBack only |
+| Evidence | 3 repeats each on Chrome 145 (2026-12-06), Chromium 162 (2026-12-19) and Chromium 159 (2026-12-20). [Cause page](../fixtures/variants/checkbox-causes.html): TalkBack only |
 | WCAG | None failed directly. It doubles the swipes and the extra stop has no role or state |
 | Severity | Low to medium: nothing is wrong, but a list of 4 options needs 8 swipes |
-| Upstream | Not reported. Not yet checked on stable Chrome (159) |
+| Upstream | Not reported |
 
 > [!NOTE]
-> **Rerun on Chromium 162 (2026-12-19):** checkboxes still take two stops. Radio buttons now take one, with no change to USWDS, so the radio half came from Chrome 145. It likely changed with Chromium commit [d26f2ef59a](https://github.com/chromium/chromium/commit/d26f2ef59a) (July 2026). See the [rerun](../results/2026-12-19-chromium162/README.md).
+> **Rerun on Chromium 162 (2026-12-19):** checkboxes still take two stops. Radio buttons now take one, with no change to USWDS, so the radio half came from Chrome 145. It likely changed with Chromium commit [d26f2ef59a](https://github.com/chromium/chromium/commit/d26f2ef59a) (July 2026). See the [rerun](../results/2026-12-19-chromium162/README.md). Chromium 159, the stable Chrome branch, gives the same result ([run](../results/2026-12-20-chromium159/README.md)).
 
 | TalkBack, official page | TalkBack, with the cause-proof CSS |
 |:---:|:---:|
