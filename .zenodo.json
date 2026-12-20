@@ -1,0 +1,31 @@
+{
+  "title": "uswds-mobile-a11y: TalkBack and VoiceOver transcripts of USWDS 3.14.0 components",
+  "upload_type": "dataset",
+  "description": "The official U.S. Web Design System (USWDS) 3.14.0 component examples, each next to a plain HTML twin, walked three times with the real TalkBack (Android emulator; Chrome 145 and Chromium 162) and VoiceOver (iOS Simulator, Safari) screen readers. Includes 228 saved transcripts, cause pages, candidate fixes, video clips and six written findings. Results, findings and docs: CC BY 4.0. Code: MIT.",
+  "creators": [
+    {
+      "name": "Raut, Mayuresh",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0009-4209-4029"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "accessibility",
+    "screen reader",
+    "TalkBack",
+    "VoiceOver",
+    "USWDS",
+    "design system",
+    "mobile web"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25097864",
+      "relation": "requires",
+      "resource_type": "software",
+      "scheme": "doi"
+    }
+  ],
+  "version": "1.0.0"
+}
