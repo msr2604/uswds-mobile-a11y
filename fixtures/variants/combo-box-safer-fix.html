@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Combo box safer fix</title>
+<link rel="stylesheet" href="../vendor/uswds-3.14.0/css/uswds.min.css">
+</head>
+<body>
+<main class="grid-container">
+<h1>Fixture start: combo box safer fix</h1>
+<h2>A. As shipped</h2>
+<label class="usa-label" for="a">Fruit A</label><div class="usa-combo-box"><select class="usa-select" id="a"><option value>Select</option><option>Apple</option></select></div>
+<h2>B. Safer fix</h2>
+<label class="usa-label" for="b">Fruit B</label><div class="usa-combo-box" data-fix="safer"><select class="usa-select" id="b"><option value>Select</option><option>Apple</option></select></div>
+<p id="end">Fixture end</p>
+</main>
+<script src="../vendor/uswds-3.14.0/js/uswds.min.js"></script>
+<script>
+  // B: the wrappers are not focusable, and pressing a button keeps focus in the text field,
+  // so the component's focusout handler does not reset it (desktop Safari does not focus clicked buttons).
+  window.addEventListener('load', () => { for (const box of document.querySelectorAll('[data-fix="safer"]')) {
+    box.querySelectorAll('[class$="__wrapper"]').forEach((w) => w.removeAttribute('tabindex'));
+    box.querySelectorAll('button').forEach((b) => b.addEventListener('mousedown', (e) => e.preventDefault()));
+  } });
+</script>
+</body>
+</html>

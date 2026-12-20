@@ -2,6 +2,10 @@
 
 Changes to the results and findings, newest first. Code-only changes are in the git history.
 
+## Unreleased
+
+- 5: The safer combo box fix walked with TalkBack on Chromium 159: no silent stop ([run](results/2026-12-20-combo-safer-fix/README.md), new cause page `variants/combo-box-safer-fix`).
+
 ## 1.1.0 (2026-12-20)
 
 [10.5281/zenodo.25458732](https://doi.org/10.5281/zenodo.25458732)

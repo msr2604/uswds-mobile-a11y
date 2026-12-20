@@ -41,6 +41,7 @@ Three more folders:
 | `variants/checkbox-causes.html` | One CSS property of the checkbox label changed per section, plus candidate fixes |
 | `variants/checkbox-controls.html` | An earlier test: is the off-screen input the cause of the double stop? (It is not.) |
 | `variants/combo-box-controls.html` | The combo box with the separator hidden, the wrappers not focusable, and both |
+| `variants/combo-box-safer-fix.html` | The combo box as shipped next to the safer fix: wrappers not focusable, and pressing a button keeps focus in the text field |
 | `variants/tooltip-causes.html` | A USWDS tooltip next to plain buttons that get the same text in other ways |
 
 To hear a page, see [run it yourself](../docs/run-it-yourself.md). To add one, see [add a page](../docs/add-a-page.md).

@@ -5,4 +5,5 @@ export const VARIANTS = {
   'checkbox-controls': 'An earlier test: is the off-screen input the cause of the double stop? (It is not.)',
   'tooltip-causes': 'A USWDS tooltip next to plain buttons that get the same text through aria-describedby, aria-description and title.',
   'combo-box-controls': 'The combo box with the separator hidden, the wrappers not focusable, and both.',
+  'combo-box-safer-fix': 'The combo box as shipped next to the safer fix: wrappers not focusable, and pressing a button keeps focus in the text field.',
 };

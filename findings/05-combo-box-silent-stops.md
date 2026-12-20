@@ -54,7 +54,7 @@ Removing `tabindex="-1"` from the two wrappers removes the silent stops. But the
 - The component closes and resets on `focusout` unless focus stays inside it ([`#L845-L851`](https://github.com/uswds/uswds/blob/v3.14.0/packages/usa-combo-box/src/index.js#L845-L851)).
 - Desktop Safari and Firefox on macOS do not focus a `<button>` when it is clicked. A focusable wrapper likely keeps focus inside the component then.
 
-**Desktop check (2026-12-20):** with the wrappers not focusable, the buttons still work with mouse and keyboard, but with Safari's click rule, typing "Ap" and then clicking the toggle button erases the text. So removing the `tabindex` alone is not safe. Keeping focus in the input when the buttons are pressed (`mousedown` → `preventDefault()`) and then dropping the wrapper `tabindex` behaved as shipped in every step. Real Safari and Firefox were not available, and Safari's click rule was added to the page by hand; see the [check](../checks/2026-12-20-combo-box-desktop/README.md).
+**Desktop check (2026-12-20):** with the wrappers not focusable, the buttons still work with mouse and keyboard, but with Safari's click rule, typing "Ap" and then clicking the toggle button erases the text. So removing the `tabindex` alone is not safe. Keeping focus in the input when the buttons are pressed (`mousedown` → `preventDefault()`) and then dropping the wrapper `tabindex` behaved as shipped in every step. With TalkBack on Chromium 159 this safer version has no silent stop, in 3 of 3 walks ([run](../results/2026-12-20-combo-safer-fix/README.md)). Real Safari and Firefox were not available, and Safari's click rule was added to the page by hand; see the [check](../checks/2026-12-20-combo-box-desktop/README.md).
 
 ## Try it
 
@@ -62,6 +62,7 @@ Removing `tabindex="-1"` from the two wrappers removes the silent stops. But the
 npm run walk -- android combo-box                      # official
 npm run walk -- android fixed/combo-box                # without the wrapper tabindex
 npm run walk -- android variants/combo-box-controls    # the suspects, one by one
+npm run walk -- android variants/combo-box-safer-fix   # as shipped next to the safer fix
 ```
 
 ## Already reported?
