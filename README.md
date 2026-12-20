@@ -61,6 +61,7 @@ next  6 Sojourner Truth
 |---|---|
 | see what was found | [findings/](findings/) |
 | know how far to trust it | [method and limits](docs/method.md) |
+| see how it fits with past research | [related work](docs/related-work.md) |
 | understand how it works | [how it works](docs/how-it-works.md) |
 | use the data | [results/](results/) and [data and terms](docs/data.md) |
 | run it on my machine | [run it yourself](docs/run-it-yourself.md) |

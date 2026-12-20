@@ -2,6 +2,10 @@
 
 Changes to the results and findings, newest first. Code-only changes are in the git history.
 
+## Unreleased
+
+- New [related work](docs/related-work.md) page: six checked papers and four tools, and what is new here.
+
 ## 1.0.0 (2026-12-20)
 
 First citable release: [10.5281/zenodo.25444709](https://doi.org/10.5281/zenodo.25444709). Everything below, from the 2026-12-06 run on, is in it.

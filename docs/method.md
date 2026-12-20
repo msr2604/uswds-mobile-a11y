@@ -64,10 +64,7 @@ The one page that was not repeatable (file input, 2026-12-06): one run started o
 
 ## Related work
 
-- [W3C ARIA-AT](https://aria-at.w3.org/) and its [AT Driver](https://w3c.github.io/at-driver/) protocol: screen reader test plans for desktop readers. This study uses AT Driver through mweb-talkover.
-- [uswds/accessibility-harness](https://github.com/uswds/accessibility-harness): USWDS's own tests with NVDA and macOS VoiceOver; no phone screen readers.
-- [Guidepup](https://www.guidepup.dev/): drives desktop VoiceOver and NVDA.
-- [mweb-talkover](https://github.com/msr2604/mweb-talkover) ([DOI 10.5281/zenodo.25097864](https://doi.org/10.5281/zenodo.25097864)): the tool that drives TalkBack and VoiceOver here; its [how it works](https://github.com/msr2604/mweb-talkover/blob/main/docs/how-it-works.md) explains the capture in detail.
+Papers and tools this builds on, and what is new here: [related work](related-work.md).
 
 ## What this is not
 
