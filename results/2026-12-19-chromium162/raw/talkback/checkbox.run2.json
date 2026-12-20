@@ -1,0 +1,304 @@
+{
+  "page": "checkbox",
+  "run": 2,
+  "started": "2026-12-20T06:18:52.561Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 162.0.8229.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:64156/checkbox.html?talkover=1797747532561",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "Chromium: USWDS checkbox fixture"
+        },
+        {
+          "data": "Go back. Button. disabled"
+        },
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "Chromium: USWDS checkbox fixture"
+        },
+        {
+          "data": "Go back. Button. disabled"
+        },
+        {
+          "data": "selected. 10.0.2.2:64156/checkbox.html?talkover=1797747532561. Connection is not secure. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Double-tap and hold to long press. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        },
+        {
+          "data": "Share. Button. Share this page"
+        },
+        {
+          "data": "Double-tap to activate. Double-tap and hold to long press",
+          "hint": true
+        },
+        {
+          "data": "USWDS checkbox fixture. Webview"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 12757,
+      "said": [
+        {
+          "data": "Fixture start: checkbox. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 14377,
+      "said": [
+        {
+          "data": "USWDS checkbox. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15965,
+      "said": [
+        {
+          "data": "Default. heading 3"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 17554,
+      "said": [
+        {
+          "data": "Select any historical figure. In Select any historical figure"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 19146,
+      "said": [
+        {
+          "data": "checked. Sojourner Truth. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 20735,
+      "said": [
+        {
+          "data": "Sojourner Truth"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 22317,
+      "said": [
+        {
+          "data": "Frederick Douglass. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 23907,
+      "said": [
+        {
+          "data": "Frederick Douglass"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 25496,
+      "said": [
+        {
+          "data": "Booker T. Washington. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 27086,
+      "said": [
+        {
+          "data": "Booker T. Washington"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 28679,
+      "said": [
+        {
+          "data": "George Washington Carver. Check box. disabled"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 30272,
+      "said": [
+        {
+          "data": "George Washington Carver"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 31868,
+      "said": [
+        {
+          "data": "Tile. heading 3. Out of Select any historical figure"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 33455,
+      "said": [
+        {
+          "data": "Select any historical figure. In Select any historical figure"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 35031,
+      "said": [
+        {
+          "data": "checked. Sojourner Truth This is optional text that can be used to describe the label in more detail.. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 36618,
+      "said": [
+        {
+          "data": "Sojourner TruthThis is optional text that can be used to describe the label in more detail."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 38204,
+      "said": [
+        {
+          "data": "Frederick Douglass. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 39789,
+      "said": [
+        {
+          "data": "Booker T. Washington. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 41368,
+      "said": [
+        {
+          "data": "George Washington Carver. Check box. disabled"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 42954,
+      "said": [
+        {
+          "data": "Native HTML. heading 2. Out of Select any historical figure"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 44540,
+      "said": [
+        {
+          "data": "Select any historical figure. In Select any historical figure"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 46125,
+      "said": [
+        {
+          "data": "checked. Sojourner Truth. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 47720,
+      "said": [
+        {
+          "data": "Frederick Douglass. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 49317,
+      "said": [
+        {
+          "data": "Fixture end. Out of Select any historical figure"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

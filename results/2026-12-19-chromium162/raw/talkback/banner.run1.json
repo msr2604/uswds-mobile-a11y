@@ -1,0 +1,82 @@
+{
+  "page": "banner",
+  "run": 1,
+  "started": "2026-12-20T06:04:59.617Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 162.0.8229.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:64156/banner.html?talkover=1797746699617",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "USWDS banner fixture. Webview"
+        },
+        {
+          "data": "Chromium: USWDS banner fixture"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 4357,
+      "said": [
+        {
+          "data": "Fixture start: banner. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 5944,
+      "said": [
+        {
+          "data": "USWDS banner. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 7529,
+      "said": [
+        {
+          "data": ".gov domains. heading 3"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 9118,
+      "said": [
+        {
+          "data": "collapsed. Here’s how you know. Button. In Official website of the United States government"
+        },
+        {
+          "data": "Double-tap to activate. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 10710,
+      "said": [
+        {
+          "data": "Fixture end. Out of Official website of the United States government"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

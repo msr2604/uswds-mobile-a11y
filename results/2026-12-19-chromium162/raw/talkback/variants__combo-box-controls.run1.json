@@ -1,0 +1,240 @@
+{
+  "page": "variants/combo-box-controls",
+  "run": 1,
+  "started": "2026-12-20T06:14:40.910Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 162.0.8229.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:64156/variants/combo-box-controls.html?talkover=1797747280910",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "Combo box controls. Webview"
+        },
+        {
+          "data": "Chromium: Combo box controls"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 4533,
+      "said": [
+        {
+          "data": "Fixture start: combo box controls. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 6119,
+      "said": [
+        {
+          "data": "A. As shipped. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 7702,
+      "said": [
+        {
+          "data": "Fruit A"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 9299,
+      "said": [
+        {
+          "data": "collapsed. Fruit A. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 10886,
+      "said": []
+    },
+    {
+      "action": "next",
+      "ms": 12467,
+      "said": [
+        {
+          "data": "Toggle the dropdown list. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 14062,
+      "said": [
+        {
+          "data": "B. Separator hidden. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15652,
+      "said": [
+        {
+          "data": "Fruit B"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 17239,
+      "said": [
+        {
+          "data": "collapsed. Fruit B. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18822,
+      "said": []
+    },
+    {
+      "action": "next",
+      "ms": 20407,
+      "said": [
+        {
+          "data": "Toggle the dropdown list. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 21989,
+      "said": [
+        {
+          "data": "C. Wrappers not focusable. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 23574,
+      "said": [
+        {
+          "data": "Fruit C"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 25157,
+      "said": [
+        {
+          "data": "collapsed. Fruit C. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 26730,
+      "said": [
+        {
+          "data": "Toggle the dropdown list. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 28314,
+      "said": [
+        {
+          "data": "D. Both. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 29899,
+      "said": [
+        {
+          "data": "Fruit D"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 31490,
+      "said": [
+        {
+          "data": "collapsed. Fruit D. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        },
+        {
+          "data": "Detected: Text, \"<\"."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 33073,
+      "said": [
+        {
+          "data": "Toggle the dropdown list. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 34660,
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

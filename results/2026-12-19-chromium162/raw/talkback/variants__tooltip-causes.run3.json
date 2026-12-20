@@ -1,0 +1,167 @@
+{
+  "page": "variants/tooltip-causes",
+  "run": 3,
+  "started": "2026-12-20T06:39:26.270Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 162.0.8229.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:64156/variants/tooltip-causes.html?talkover=1797748766270",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "Tooltip causes. Webview"
+        },
+        {
+          "data": "Chromium: Tooltip causes"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 4425,
+      "said": [
+        {
+          "data": "Fixture start: tooltip causes. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 6009,
+      "said": [
+        {
+          "data": "A. USWDS tooltip, as shipped. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 7590,
+      "said": [
+        {
+          "data": "Top. Show A. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 9184,
+      "said": [
+        {
+          "data": "B. Plain button, aria-describedby to visible text. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 10773,
+      "said": [
+        {
+          "data": "Top. Show B. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 12364,
+      "said": [
+        {
+          "data": "Top"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 13959,
+      "said": [
+        {
+          "data": "C. Plain button, aria-describedby to a hidden role=tooltip. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15556,
+      "said": [
+        {
+          "data": "Top. Show C. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 17156,
+      "said": [
+        {
+          "data": "D. Plain button, aria-description. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18740,
+      "said": [
+        {
+          "data": "Top. Show D. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 20332,
+      "said": [
+        {
+          "data": "E. Plain button, title. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 21929,
+      "said": [
+        {
+          "data": "Show E. Button. Top"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 23524,
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

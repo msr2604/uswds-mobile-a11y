@@ -1,0 +1,138 @@
+{
+  "page": "date-picker",
+  "run": 3,
+  "started": "2026-12-20T06:31:46.707Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 162.0.8229.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:64156/date-picker.html?talkover=1797748306707",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "USWDS date picker fixture. Webview"
+        },
+        {
+          "data": "status"
+        },
+        {
+          "data": "Chromium: USWDS date picker fixture"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 4638,
+      "said": [
+        {
+          "data": "Fixture start: date picker. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 6233,
+      "said": [
+        {
+          "data": "USWDS date picker. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 7824,
+      "said": [
+        {
+          "data": "Appointment date"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 9411,
+      "said": [
+        {
+          "data": "mm/dd/yyyy"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 11005,
+      "said": [
+        {
+          "data": "mm/dd/yyyy. Appointment date. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 12595,
+      "said": [
+        {
+          "data": "Toggle calendar. menu pop up button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 14184,
+      "said": [
+        {
+          "data": "Native HTML. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15775,
+      "said": [
+        {
+          "data": "Appointment date"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 17366,
+      "said": [
+        {
+          "data": "Appointment date. date picker"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        },
+        {
+          "data": "Detected: Text, \"mm/dd/yyyy\"."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18947,
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

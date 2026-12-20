@@ -1,0 +1,132 @@
+{
+  "page": "text-input",
+  "run": 1,
+  "started": "2026-12-20T06:12:53.018Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 162.0.8229.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:64156/text-input.html?talkover=1797747173018",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "USWDS text input fixture. Webview"
+        },
+        {
+          "data": "Chromium: USWDS text input fixture"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 4384,
+      "said": [
+        {
+          "data": "Fixture start: text input. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 5960,
+      "said": [
+        {
+          "data": "USWDS text input. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 7548,
+      "said": [
+        {
+          "data": "Text input label"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 9135,
+      "said": [
+        {
+          "data": "Text input label. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 10726,
+      "said": [
+        {
+          "data": "Text area label"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 12319,
+      "said": [
+        {
+          "data": "Text area label. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 13905,
+      "said": [
+        {
+          "data": "Native HTML. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15483,
+      "said": [
+        {
+          "data": "Text input label"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 17068,
+      "said": [
+        {
+          "data": "Text input label. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18646,
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

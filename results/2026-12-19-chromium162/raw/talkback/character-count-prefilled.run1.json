@@ -1,0 +1,192 @@
+{
+  "page": "character-count-prefilled",
+  "run": 1,
+  "started": "2026-12-20T06:06:20.433Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 162.0.8229.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:64156/character-count-prefilled.html?talkover=1797746780433",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "USWDS character count prefilled fixture. Webview"
+        },
+        {
+          "data": "25 characters allowed"
+        },
+        {
+          "data": "50 characters allowed"
+        },
+        {
+          "data": "Chromium: USWDS character count prefilled fixture"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 4581,
+      "said": [
+        {
+          "data": "Fixture start: character count prefilled. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 6162,
+      "said": [
+        {
+          "data": "USWDS character count prefilled. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 7747,
+      "said": [
+        {
+          "data": "Text input"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 9321,
+      "said": [
+        {
+          "data": "This is an input with a character counter."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 10904,
+      "said": [
+        {
+          "data": "Washington. Text input. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 12492,
+      "said": [
+        {
+          "data": "You can enter up to 25 characters"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 14075,
+      "said": [
+        {
+          "data": "25 characters allowed"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15658,
+      "said": [
+        {
+          "data": "Textarea"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 17238,
+      "said": [
+        {
+          "data": "This is a textarea with a character counter."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18818,
+      "said": [
+        {
+          "data": "Lorem ipsum dolor sit amet. Textarea. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 20400,
+      "said": [
+        {
+          "data": "You can enter up to 50 characters"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 21993,
+      "said": [
+        {
+          "data": "50 characters allowed"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 23571,
+      "said": [
+        {
+          "data": "Native HTML. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 25154,
+      "said": [
+        {
+          "data": "Text input"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 26739,
+      "said": [
+        {
+          "data": "Text input. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 28323,
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

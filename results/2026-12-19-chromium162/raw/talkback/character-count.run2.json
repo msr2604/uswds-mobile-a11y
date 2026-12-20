@@ -1,0 +1,210 @@
+{
+  "page": "character-count",
+  "run": 2,
+  "started": "2026-12-20T06:17:43.591Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 162.0.8229.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:64156/character-count.html?talkover=1797747463591",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "Chromium: USWDS character count fixture"
+        },
+        {
+          "data": "Go back. Button. disabled"
+        },
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "USWDS character count fixture. Webview"
+        },
+        {
+          "data": "25 characters allowed"
+        },
+        {
+          "data": "50 characters allowed"
+        },
+        {
+          "data": "Chromium: USWDS character count fixture"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 8838,
+      "said": [
+        {
+          "data": "Fixture start: character count. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 10422,
+      "said": [
+        {
+          "data": "USWDS character count. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 12004,
+      "said": [
+        {
+          "data": "Text input"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 13581,
+      "said": [
+        {
+          "data": "This is an input with a character counter."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15167,
+      "said": [
+        {
+          "data": "You can enter up to 25 characters This is an input with a character counter.. Text input. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 16755,
+      "said": [
+        {
+          "data": "You can enter up to 25 characters"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18353,
+      "said": [
+        {
+          "data": "25 characters allowed"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 19932,
+      "said": [
+        {
+          "data": "Textarea"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 21523,
+      "said": [
+        {
+          "data": "This is a textarea with a character counter."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 23105,
+      "said": [
+        {
+          "data": "You can enter up to 50 characters This is a textarea with a character counter.. Textarea. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 24686,
+      "said": [
+        {
+          "data": "You can enter up to 50 characters"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 26264,
+      "said": [
+        {
+          "data": "50 characters allowed"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 27852,
+      "said": [
+        {
+          "data": "Native HTML. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 29434,
+      "said": [
+        {
+          "data": "Text input"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 31022,
+      "said": [
+        {
+          "data": "Text input. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 32602,
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

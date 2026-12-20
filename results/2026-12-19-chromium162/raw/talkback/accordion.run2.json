@@ -1,0 +1,184 @@
+{
+  "page": "accordion",
+  "run": 2,
+  "started": "2026-12-20T06:15:42.120Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 162.0.8229.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:64156/accordion.html?talkover=1797747342120",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "USWDS accordion fixture. Webview"
+        },
+        {
+          "data": "Chromium: USWDS accordion fixture"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 4401,
+      "said": [
+        {
+          "data": "Fixture start: accordion. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 5989,
+      "said": [
+        {
+          "data": "USWDS accordion. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 7580,
+      "said": [
+        {
+          "data": "Borderless. heading 3"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 9163,
+      "said": [
+        {
+          "data": "fully expanded. First Amendment. Button"
+        },
+        {
+          "data": "Double-tap to activate. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 10755,
+      "said": [
+        {
+          "data": "Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the Government for a redress of grievances."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 12339,
+      "said": [
+        {
+          "data": "collapsed. Second Amendment. Button"
+        },
+        {
+          "data": "Double-tap to activate. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 13920,
+      "said": [
+        {
+          "data": "collapsed. Third Amendment. Button"
+        },
+        {
+          "data": "Double-tap to activate. Actions available, swipe up or swipe down and double-tap to activate. ",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15517,
+      "said": [
+        {
+          "data": "collapsed. Fourth Amendment. Button"
+        },
+        {
+          "data": "Double-tap to activate. Actions available, swipe up or swipe down and double-tap to activate. ",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 17113,
+      "said": [
+        {
+          "data": "collapsed. Fifth Amendment. Button"
+        },
+        {
+          "data": "Double-tap to activate. Actions available, swipe up or swipe down and double-tap to activate. ",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18692,
+      "said": [
+        {
+          "data": "Native HTML. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 20280,
+      "said": [
+        {
+          "data": "fully expanded. First Amendment. disclosure triangle"
+        },
+        {
+          "data": "Double-tap to activate. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 21868,
+      "said": [
+        {
+          "data": "Congress shall make no law respecting an establishment of religion."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 23453,
+      "said": [
+        {
+          "data": "collapsed. Second Amendment. disclosure triangle"
+        },
+        {
+          "data": "Double-tap to activate. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 25050,
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

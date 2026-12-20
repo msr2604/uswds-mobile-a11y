@@ -1,0 +1,109 @@
+{
+  "page": "navigation",
+  "run": 3,
+  "started": "2026-12-20T06:35:40.765Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 162.0.8229.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:64156/navigation.html?talkover=1797748540765",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "Chromium: USWDS navigation fixture"
+        },
+        {
+          "data": "Go back. Button. disabled"
+        },
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "Chromium: USWDS navigation fixture"
+        },
+        {
+          "data": "Go back. Button. disabled"
+        },
+        {
+          "data": "selected. 10.0.2.2:64156/navigation.html?talkover=1797748540765. Connection is not secure. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Double-tap and hold to long press. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        },
+        {
+          "data": "Share. Button. Share this page"
+        },
+        {
+          "data": "Double-tap to activate. Double-tap and hold to long press",
+          "hint": true
+        },
+        {
+          "data": "USWDS navigation fixture. Webview"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 13431,
+      "said": [
+        {
+          "data": "Fixture start: navigation. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15019,
+      "said": [
+        {
+          "data": "USWDS navigation. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 16599,
+      "said": [
+        {
+          "data": "<Project title>. link"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18195,
+      "said": [
+        {
+          "data": "MENU. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 19792,
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

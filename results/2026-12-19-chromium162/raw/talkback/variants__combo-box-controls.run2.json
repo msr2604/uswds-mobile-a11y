@@ -1,0 +1,263 @@
+{
+  "page": "variants/combo-box-controls",
+  "run": 2,
+  "started": "2026-12-20T06:26:36.342Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 162.0.8229.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:64156/variants/combo-box-controls.html?talkover=1797747996342",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "Chromium: Combo box controls"
+        },
+        {
+          "data": "Go back. Button. disabled"
+        },
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "Chromium: Combo box controls"
+        },
+        {
+          "data": "Go back. Button. disabled"
+        },
+        {
+          "data": "selected. 10.0.2.2:64156/variants/combo-box-controls.html?talkover=1797747996342. Connection is not secure. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Double-tap and hold to long press. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        },
+        {
+          "data": "Share. Button. Share this page"
+        },
+        {
+          "data": "Double-tap to activate. Double-tap and hold to long press",
+          "hint": true
+        },
+        {
+          "data": "Combo box controls. Webview"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 13597,
+      "said": [
+        {
+          "data": "Fixture start: combo box controls. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15182,
+      "said": [
+        {
+          "data": "A. As shipped. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 16764,
+      "said": [
+        {
+          "data": "Fruit A"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18355,
+      "said": [
+        {
+          "data": "collapsed. Fruit A. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 19952,
+      "said": []
+    },
+    {
+      "action": "next",
+      "ms": 21551,
+      "said": [
+        {
+          "data": "Toggle the dropdown list. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 23139,
+      "said": [
+        {
+          "data": "B. Separator hidden. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 24725,
+      "said": [
+        {
+          "data": "Fruit B"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 26314,
+      "said": [
+        {
+          "data": "collapsed. Fruit B. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 27895,
+      "said": []
+    },
+    {
+      "action": "next",
+      "ms": 29479,
+      "said": [
+        {
+          "data": "Toggle the dropdown list. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 31081,
+      "said": [
+        {
+          "data": "C. Wrappers not focusable. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 32661,
+      "said": [
+        {
+          "data": "Fruit C"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 34248,
+      "said": [
+        {
+          "data": "collapsed. Fruit C. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 35848,
+      "said": [
+        {
+          "data": "Toggle the dropdown list. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 37436,
+      "said": [
+        {
+          "data": "D. Both. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 39018,
+      "said": [
+        {
+          "data": "Fruit D"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 40597,
+      "said": [
+        {
+          "data": "collapsed. Fruit D. Edit box"
+        },
+        {
+          "data": "Double-tap to edit text. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        },
+        {
+          "data": "Detected: Text, \"<\"."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 42186,
+      "said": [
+        {
+          "data": "Toggle the dropdown list. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 43767,
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

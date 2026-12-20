@@ -1,0 +1,113 @@
+{
+  "page": "select",
+  "run": 1,
+  "started": "2026-12-20T06:12:36.082Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 162.0.8229.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:64156/select.html?talkover=1797747156082",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "USWDS select fixture. Webview"
+        },
+        {
+          "data": "Chromium: USWDS select fixture"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 4281,
+      "said": [
+        {
+          "data": "Fixture start: select. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 5862,
+      "said": [
+        {
+          "data": "USWDS select. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 7447,
+      "said": [
+        {
+          "data": "Dropdown label"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 9033,
+      "said": [
+        {
+          "data": "collapsed. - Select -. Dropdown label. menu pop up button"
+        },
+        {
+          "data": "Double-tap to activate. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 10612,
+      "said": [
+        {
+          "data": "Native HTML. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 12192,
+      "said": [
+        {
+          "data": "Dropdown label"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 13775,
+      "said": [
+        {
+          "data": "collapsed. - Select -. Dropdown label. menu pop up button"
+        },
+        {
+          "data": "Double-tap to activate. Actions available, use Tap with 3 fingers to view",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15356,
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

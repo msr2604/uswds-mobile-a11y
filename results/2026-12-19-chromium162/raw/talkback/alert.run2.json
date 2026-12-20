@@ -1,0 +1,335 @@
+{
+  "page": "alert",
+  "run": 2,
+  "started": "2026-12-20T06:16:08.760Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 162.0.8229.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:64156/alert.html?talkover=1797747368760",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "Chromium: USWDS alert fixture"
+        },
+        {
+          "data": "Go back. Button. disabled"
+        },
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "USWDS alert fixture. Webview"
+        },
+        {
+          "data": "alert"
+        },
+        {
+          "data": "Error status. heading 4"
+        },
+        {
+          "data": "Lorem ipsum dolor sit amet, "
+        },
+        {
+          "data": "consectetur adipiscing. link"
+        },
+        {
+          "data": " elit, sed do eiusmod."
+        },
+        {
+          "data": "Error status. heading 4"
+        },
+        {
+          "data": "consectetur adipiscing. link"
+        },
+        {
+          "data": "Emergency status. heading 4"
+        },
+        {
+          "data": "Lorem ipsum dolor sit amet, "
+        },
+        {
+          "data": "consectetur adipiscing. link"
+        },
+        {
+          "data": " elit, sed do eiusmod."
+        },
+        {
+          "data": "Chromium: USWDS alert fixture"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 8545,
+      "said": [
+        {
+          "data": "Fixture start: alert. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 10133,
+      "said": [
+        {
+          "data": "USWDS alert. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 11717,
+      "said": [
+        {
+          "data": "Standard alerts. heading 3"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 13310,
+      "said": [
+        {
+          "data": "Informative status. heading 4"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 14904,
+      "said": [
+        {
+          "data": "Lorem ipsum dolor sit amet, "
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 16488,
+      "said": [
+        {
+          "data": "consectetur adipiscing. link"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18070,
+      "said": [
+        {
+          "data": " elit, sed do eiusmod."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 19661,
+      "said": [
+        {
+          "data": "Warning status. heading 4"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 21251,
+      "said": [
+        {
+          "data": "Lorem ipsum dolor sit amet, "
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 22833,
+      "said": [
+        {
+          "data": "consectetur adipiscing. link"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 24420,
+      "said": [
+        {
+          "data": " elit, sed do eiusmod."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 26013,
+      "said": [
+        {
+          "data": "Success status. heading 4"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 27602,
+      "said": [
+        {
+          "data": "Lorem ipsum dolor sit amet, "
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 29192,
+      "said": [
+        {
+          "data": "consectetur adipiscing. link"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 30775,
+      "said": [
+        {
+          "data": " elit, sed do eiusmod."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 32365,
+      "said": [
+        {
+          "data": "Error status. heading 4"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 33955,
+      "said": [
+        {
+          "data": "Lorem ipsum dolor sit amet, "
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 35539,
+      "said": [
+        {
+          "data": "consectetur adipiscing. link"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 37145,
+      "said": [
+        {
+          "data": " elit, sed do eiusmod."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 38724,
+      "said": [
+        {
+          "data": "Emergency status. heading 4"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 40325,
+      "said": [
+        {
+          "data": "Lorem ipsum dolor sit amet, "
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 41915,
+      "said": [
+        {
+          "data": "consectetur adipiscing. link"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 43498,
+      "said": [
+        {
+          "data": " elit, sed do eiusmod."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 45091,
+      "said": [
+        {
+          "data": "Native HTML. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 46683,
+      "said": [
+        {
+          "data": "Informative status"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 48273,
+      "said": [
+        {
+          "data": " Lorem ipsum dolor sit amet."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 49871,
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

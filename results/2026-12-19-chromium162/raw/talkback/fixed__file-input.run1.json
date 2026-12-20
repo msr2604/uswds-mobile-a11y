@@ -1,0 +1,204 @@
+{
+  "page": "fixed/file-input",
+  "run": 1,
+  "started": "2026-12-20T06:10:25.004Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 162.0.8229.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:64156/fixed/file-input.html?talkover=1797747025004",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "Chromium: USWDS file input fixture"
+        },
+        {
+          "data": "Go back. Button. disabled"
+        },
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "USWDS file input fixture. Webview"
+        },
+        {
+          "data": "No file selected."
+        },
+        {
+          "data": "No files selected."
+        },
+        {
+          "data": "No file selected."
+        },
+        {
+          "data": "No files selected."
+        },
+        {
+          "data": "No file selected."
+        },
+        {
+          "data": "Chromium: USWDS file input fixture"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 9166,
+      "said": [
+        {
+          "data": "Fixture start: file input. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 10746,
+      "said": [
+        {
+          "data": "USWDS file input. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 12333,
+      "said": [
+        {
+          "data": "Input accepts a single file. heading 3"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 13912,
+      "said": [
+        {
+          "data": "Input accepts a single file"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15494,
+      "said": [
+        {
+          "data": "No file selected."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 17081,
+      "said": [
+        {
+          "data": "Choose from folder. No file chosen. Input accepts a single file: No file chosen. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18666,
+      "said": [
+        {
+          "data": "Input accepts only specific file types. heading 3"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 20245,
+      "said": [
+        {
+          "data": "Input accepts only specific file types"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 21833,
+      "said": [
+        {
+          "data": "Select PDF or TXT files"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 23411,
+      "said": [
+        {
+          "data": "No files selected."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 24990,
+      "said": [
+        {
+          "data": "Select PDF or TXT files Choose from folder. No file chosen. Input accepts only specific file types: No file chosen. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 26567,
+      "said": [
+        {
+          "data": "Native HTML. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 28145,
+      "said": [
+        {
+          "data": "Input accepts a single file"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 29726,
+      "said": [
+        {
+          "data": "No file chosen. Input accepts a single file: No file chosen. Button"
+        },
+        {
+          "data": "Double-tap to activate",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 31310,
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}

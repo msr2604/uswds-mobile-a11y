@@ -1,0 +1,207 @@
+= accordion (14 steps, 3 runs agree=true)
+= alert (27 steps, 3 runs agree=true)
+= banner (5 steps, 3 runs agree=true)
+= button (14 steps, 3 runs agree=true)
+
+## character-count: old 16 steps (end-marker) -> new 16 (end-marker); new runs agree=true
+  5. old: Text input You can enter up to 25 characters This is an input with a character counter.. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+     new: You can enter up to 25 characters This is an input with a character counter.. Text input. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+  10. old: Textarea You can enter up to 50 characters This is a textarea with a character counter.. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+     new: You can enter up to 50 characters This is a textarea with a character counter.. Textarea. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+
+## character-count-prefilled: old 16 steps (end-marker) -> new 16 (end-marker); new runs agree=true
+  5. old: Washington. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+     new: Washington. Text input. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+  10. old: Lorem ipsum dolor sit amet. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+     new: Lorem ipsum dolor sit amet. Textarea. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+
+## checkbox: old 24 steps (end-marker) -> new 24 (end-marker); new runs agree=true
+  4. old: Select any historical figure
+     new: Select any historical figure. In Select any historical figure
+  13. old: Tile. heading 3
+     new: Tile. heading 3. Out of Select any historical figure
+  14. old: Select any historical figure
+     new: Select any historical figure. In Select any historical figure
+  20. old: Native HTML. heading 2
+     new: Native HTML. heading 2. Out of Select any historical figure
+  21. old: Select any historical figure
+     new: Select any historical figure. In Select any historical figure
+  24. old: Fixture end
+     new: Fixture end. Out of Select any historical figure
+
+## combo-box: old 11 steps (end-marker) -> new 10 (end-marker); new runs agree=true
+  4. old: Select a fruit. collapsed. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+     new: collapsed. Select a fruit. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+  6. old: 
+     new: Toggle the dropdown list. Button | Double-tap to activate
+  7. old: Toggle the dropdown list. Button | Double-tap to activate
+     new: Native HTML. heading 2
+  8. old: Native HTML. heading 2
+     new: Select a fruit
+  9. old: Select a fruit
+     new: Select a fruit. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+  10. old: Select a fruit. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+     new: Fixture end
+  11. old: Fixture end
+     new: -
+
+## date-picker: old 10 steps (end-marker) -> new 10 (end-marker); new runs agree=true
+  5. old: Appointment date mm/dd/yyyy. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+     new: mm/dd/yyyy. Appointment date. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+  9. old: Appointment date. date picker | Double-tap to activate
+     new: Appointment date. date picker | Double-tap to activate | Detected: Text, "mm/dd/yyyy".
+
+## file-input: old 15 steps (end-marker) -> new 15 (end-marker); new runs agree=true
+  14. old: Input accepts a single file: No file chosen. No file chosen. Button | Double-tap to activate
+     new: No file chosen. Input accepts a single file: No file chosen. Button | Double-tap to activate
+
+## fixed__character-count-prefilled: old 16 steps (end-marker) -> new 16 (end-marker); new runs agree=true
+  5. old: Washington. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+     new: Washington. Text input. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+  10. old: Lorem ipsum dolor sit amet. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+     new: Lorem ipsum dolor sit amet. Textarea. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+
+## fixed__checkbox: old 20 steps (end-marker) -> new 20 (end-marker); new runs agree=true
+  4. old: Select any historical figure
+     new: Select any historical figure. In Select any historical figure
+  9. old: Tile. heading 3
+     new: Tile. heading 3. Out of Select any historical figure
+  10. old: Select any historical figure
+     new: Select any historical figure. In Select any historical figure
+  16. old: Native HTML. heading 2
+     new: Native HTML. heading 2. Out of Select any historical figure
+  17. old: Select any historical figure
+     new: Select any historical figure. In Select any historical figure
+  20. old: Fixture end
+     new: Fixture end. Out of Select any historical figure
+
+## fixed__combo-box: old 9 steps (end-marker) -> new 9 (end-marker); new runs agree=true
+  4. old: Select a fruit. collapsed. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+     new: collapsed. Select a fruit. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+
+## fixed__file-input: old 15 steps (end-marker) -> new 15 (end-marker); new runs agree=true
+  6. old: Input accepts a single file: No file chosen Choose from folder. No file chosen. Button | Double-tap to activate
+     new: Choose from folder. No file chosen. Input accepts a single file: No file chosen. Button | Double-tap to activate
+  11. old: Input accepts only specific file types: No file chosen Select PDF or TXT files Choose from folder. No file chosen. Button | Double-tap to activate
+     new: Select PDF or TXT files Choose from folder. No file chosen. Input accepts only specific file types: No file chosen. Button | Double-tap to activate
+  14. old: Input accepts a single file: No file chosen. No file chosen. Button | Double-tap to activate
+     new: No file chosen. Input accepts a single file: No file chosen. Button | Double-tap to activate
+
+## fixed__radio-buttons: old 20 steps (end-marker) -> new 19 (end-marker); new runs agree=true
+  4. old: Select one historical figure
+     new: Select one historical figure. In Select one historical figure
+  9. old: Tile. heading 3
+     new: Tile. heading 3. Out of Select one historical figure
+  10. old: Select one historical figure
+     new: Select one historical figure. In Select one historical figure
+  13. old: Frederick DouglassThis is optional text that can be used to describe the label in more detail.
+     new: Not checked. In group, option 3 of 4. Booker T. Washington. Radio button | Double-tap to toggle
+  14. old: Not checked. In group, option 3 of 4. Booker T. Washington. Radio button | Double-tap to toggle
+     new: Not checked. In group, option 4 of 4. George Washington Carver. Radio button. disabled
+  15. old: Not checked. In group, option 4 of 4. George Washington Carver. Radio button. disabled
+     new: Native HTML. heading 2. Out of Select one historical figure
+  16. old: Native HTML. heading 2
+     new: Select one historical figure. In Select one historical figure
+  17. old: Select one historical figure
+     new: Checked. In group, option 1 of 2. Sojourner Truth. Radio button | Double-tap to toggle
+  18. old: Checked. In group, option 1 of 2. Sojourner Truth. Radio button | Double-tap to toggle
+     new: Not checked. In group, option 2 of 2. Frederick Douglass. Radio button | Double-tap to toggle
+  19. old: Not checked. In group, option 2 of 2. Frederick Douglass. Radio button | Double-tap to toggle
+     new: Fixture end. Out of Select one historical figure
+  20. old: Fixture end
+     new: -
+= modal (8 steps, 3 runs agree=true)
+= navigation (5 steps, 3 runs agree=true)
+
+## radio-buttons: old 24 steps (end-marker) -> new 19 (end-marker); new runs agree=true
+  4. old: Select one historical figure
+     new: Select one historical figure. In Select one historical figure
+  6. old: Sojourner Truth
+     new: Not checked. In group, option 2 of 4. Frederick Douglass. Radio button | Double-tap to toggle
+  7. old: Not checked. In group, option 2 of 4. Frederick Douglass. Radio button | Double-tap to toggle
+     new: Not checked. In group, option 3 of 4. Booker T. Washington. Radio button | Double-tap to toggle
+  8. old: Frederick Douglass
+     new: Not checked. In group, option 4 of 4. George Washington Carver. Radio button. disabled
+  9. old: Not checked. In group, option 3 of 4. Booker T. Washington. Radio button | Double-tap to toggle
+     new: Tile. heading 3. Out of Select one historical figure
+  10. old: Booker T. Washington
+     new: Select one historical figure. In Select one historical figure
+  11. old: Not checked. In group, option 4 of 4. George Washington Carver. Radio button. disabled
+     new: Checked. In group, option 1 of 4. Sojourner Truth. Radio button | Double-tap to toggle
+  12. old: George Washington Carver
+     new: Not checked. In group, option 2 of 4. Frederick Douglass This is optional text that can be used to describe the label in more detail.. Radio button | Double-tap to toggle
+  13. old: Tile. heading 3
+     new: Not checked. In group, option 3 of 4. Booker T. Washington. Radio button | Double-tap to toggle
+  14. old: Select one historical figure
+     new: Not checked. In group, option 4 of 4. George Washington Carver. Radio button. disabled
+  15. old: Checked. In group, option 1 of 4. Sojourner Truth. Radio button | Double-tap to toggle
+     new: Native HTML. heading 2. Out of Select one historical figure
+  16. old: Not checked. In group, option 2 of 4. Frederick Douglass This is optional text that can be used to describe the label in more detail.. Radio button | Double-tap to toggle
+     new: Select one historical figure. In Select one historical figure
+  17. old: Frederick DouglassThis is optional text that can be used to describe the label in more detail.
+     new: Checked. In group, option 1 of 2. Sojourner Truth. Radio button | Double-tap to toggle
+  18. old: Not checked. In group, option 3 of 4. Booker T. Washington. Radio button | Double-tap to toggle
+     new: Not checked. In group, option 2 of 2. Frederick Douglass. Radio button | Double-tap to toggle
+  19. old: Not checked. In group, option 4 of 4. George Washington Carver. Radio button. disabled
+     new: Fixture end. Out of Select one historical figure
+  20. old: Native HTML. heading 2
+     new: -
+  21. old: Select one historical figure
+     new: -
+  22. old: Checked. In group, option 1 of 2. Sojourner Truth. Radio button | Double-tap to toggle
+     new: -
+  23. old: Not checked. In group, option 2 of 2. Frederick Douglass. Radio button | Double-tap to toggle
+     new: -
+  24. old: Fixture end
+     new: -
+
+## select: old 8 steps (end-marker) -> new 8 (end-marker); new runs agree=true
+  4. old: Dropdown label. collapsed. - Select -. menu pop up button | Double-tap to activate. Actions available, use Tap with 3 fingers to view
+     new: collapsed. - Select -. Dropdown label. menu pop up button | Double-tap to activate. Actions available, use Tap with 3 fingers to view
+  7. old: Dropdown label. collapsed. - Select -. menu pop up button | Double-tap to activate. Actions available, use Tap with 3 fingers to view
+     new: collapsed. - Select -. Dropdown label. menu pop up button | Double-tap to activate. Actions available, use Tap with 3 fingers to view
+= text-input (10 steps, 3 runs agree=true)
+= tooltip (10 steps, 3 runs agree=true)
+= variants__checkbox-causes (27 steps, 3 runs agree=true)
+= variants__checkbox-controls (10 steps, 3 runs agree=true)
+
+## variants__combo-box-controls: old 22 steps (end-marker) -> new 20 (end-marker); new runs agree=true
+  4. old: Fruit A. collapsed. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+     new: collapsed. Fruit A. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+  6. old: 
+     new: Toggle the dropdown list. Button | Double-tap to activate
+  7. old: Toggle the dropdown list. Button | Double-tap to activate
+     new: B. Separator hidden. heading 2
+  8. old: B. Separator hidden. heading 2
+     new: Fruit B
+  9. old: Fruit B
+     new: collapsed. Fruit B. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+  10. old: Fruit B. collapsed. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+     new: 
+  11. old: 
+     new: Toggle the dropdown list. Button | Double-tap to activate
+  12. old: 
+     new: C. Wrappers not focusable. heading 2
+  13. old: Toggle the dropdown list. Button | Double-tap to activate
+     new: Fruit C
+  14. old: C. Wrappers not focusable. heading 2
+     new: collapsed. Fruit C. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+  15. old: Fruit C
+     new: Toggle the dropdown list. Button | Double-tap to activate
+  16. old: Fruit C. collapsed. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+     new: D. Both. heading 2
+  17. old: Toggle the dropdown list. Button | Double-tap to activate
+     new: Fruit D
+  18. old: D. Both. heading 2
+     new: collapsed. Fruit D. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view | Detected: Text, "<".
+  19. old: Fruit D
+     new: Toggle the dropdown list. Button | Double-tap to activate
+  20. old: Fruit D. collapsed. Edit box | Double-tap to edit text. Actions available, use Tap with 3 fingers to view
+     new: Fixture end
+  21. old: Toggle the dropdown list. Button | Double-tap to activate
+     new: -
+  22. old: Fixture end
+     new: -
+= variants__tooltip-causes (13 steps, 3 runs agree=true)
+
+11 of 25 pages say exactly the same

@@ -1,0 +1,319 @@
+{
+  "page": "variants/checkbox-causes",
+  "run": 3,
+  "started": "2026-12-20T06:37:43.013Z",
+  "caps": {
+    "atName": "TalkBack",
+    "atVersion": "17.0.0.889642762",
+    "platformName": "android",
+    "talkover:platformVersion": "17",
+    "talkover:browser": "Chromium 162.0.8229.0",
+    "talkover:device": "emulator-5584",
+    "talkover:deviceId": "emulator-5584"
+  },
+  "url": "http://10.0.2.2:64156/variants/checkbox-causes.html?talkover=1797748663013",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "0 percent. Progress bar"
+        },
+        {
+          "data": "USWDS checkbox causes. Webview"
+        },
+        {
+          "data": "Chromium: USWDS checkbox causes"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 4312,
+      "said": [
+        {
+          "data": "Fixture start: checkbox causes. heading 1"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 5909,
+      "said": [
+        {
+          "data": "A. As shipped. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 7497,
+      "said": [
+        {
+          "data": "Apple. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 9077,
+      "said": [
+        {
+          "data": "Apple"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 10667,
+      "said": [
+        {
+          "data": "B. Label display block. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 12255,
+      "said": [
+        {
+          "data": "Banana. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 13839,
+      "said": [
+        {
+          "data": "C. No drawn box. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15427,
+      "said": [
+        {
+          "data": "Cherry. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 17006,
+      "said": [
+        {
+          "data": "Cherry"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18599,
+      "said": [
+        {
+          "data": "D. No label top margin. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 20194,
+      "said": [
+        {
+          "data": "Date. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 21776,
+      "said": [
+        {
+          "data": "Date"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 23369,
+      "said": [
+        {
+          "data": "E. Label not positioned. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 24968,
+      "said": [
+        {
+          "data": "Elderberry. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 26557,
+      "said": [
+        {
+          "data": "Elderberry"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 28136,
+      "said": [
+        {
+          "data": "F. No label padding. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 29716,
+      "said": [
+        {
+          "data": "Fig. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 31309,
+      "said": [
+        {
+          "data": "Fig"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 32902,
+      "said": [
+        {
+          "data": "G. Tile. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 34497,
+      "said": [
+        {
+          "data": "Grape. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 36084,
+      "said": [
+        {
+          "data": "H. Block, fit content. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 37676,
+      "said": [
+        {
+          "data": "Honeydew. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 39266,
+      "said": [
+        {
+          "data": "I. Table. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 40855,
+      "said": [
+        {
+          "data": "Imbe. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 42435,
+      "said": [
+        {
+          "data": "J. Flex, fit content. heading 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 44033,
+      "said": [
+        {
+          "data": "Jackfruit. Check box"
+        },
+        {
+          "data": "Double-tap to toggle",
+          "hint": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 45614,
+      "said": [
+        {
+          "data": "Fixture end"
+        }
+      ]
+    }
+  ],
+  "ended": "end-marker"
+}
