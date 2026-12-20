@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use these transcripts or findings, please cite them as below."
+title: "uswds-mobile-a11y: TalkBack and VoiceOver transcripts of USWDS 3.14.0 components"
+abstract: >-
+  The official U.S. Web Design System 3.14.0 component examples, each next to a plain
+  HTML twin, walked three times with the real TalkBack (Android emulator, Chrome and
+  Chromium) and VoiceOver (iOS Simulator, Safari) screen readers. Includes every saved
+  transcript, cause pages, candidate fixes, video clips and six written findings.
+type: dataset
+authors:
+  - given-names: Mayuresh
+    family-names: Raut
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0009-4209-4029"
+date-released: "2026-12-20"
+license: MIT
+repository-code: "https://github.com/msr2604/uswds-mobile-a11y"
+keywords:
+  - accessibility
+  - screen reader
+  - TalkBack
+  - VoiceOver
+  - USWDS
+  - design system
+  - mobile web
+references:
+  - type: software
+    title: "mweb-talkover: automated TalkBack and VoiceOver testing of mobile web pages"
+    authors:
+      - given-names: Mayuresh
+        family-names: Raut
+    doi: 10.5281/zenodo.25097864
+    repository-code: "https://github.com/msr2604/mweb-talkover"
+  - type: software
+    title: "U.S. Web Design System"
+    authors:
+      - name: "General Services Administration"
+    version: 3.14.0
+    repository-code: "https://github.com/uswds/uswds"

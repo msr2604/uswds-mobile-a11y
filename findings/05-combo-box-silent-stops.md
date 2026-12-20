@@ -1,56 +1,66 @@
-# 5 · Combo box has a silent stop 🔇
+# 5 · Combo box: a silent TalkBack stop before the toggle button
 
 **Between the text field and its "Toggle the dropdown list" button, TalkBack stops and says nothing.**
 
-A screen reader user swipes and hears silence. It sounds like the page is broken.
+| | |
+|---|---|
+| Component | Combo box, USWDS 3.14.0 |
+| Readers | TalkBack 17.0: affected. VoiceOver (iOS 27.2): not affected |
+| Evidence | 3 runs each on Chrome 145 (2026-12-06) and Chromium 162 (2026-12-19). [Cause page](../fixtures/variants/combo-box-controls.html): TalkBack, both browsers |
+| WCAG | None failed directly. An empty stop has no name or role |
+| Severity | Low: nothing is lost, but an empty stop may sound like a broken page |
+| Upstream | Not reported. Not retested on USWDS `develop`, where [#6842](https://github.com/uswds/uswds/pull/6842) changed the combo box for iOS VoiceOver |
 
-> 🔄 **Update (2026-12-19):** on Chrome 145 there were **two** silent stops. On a newer browser (Chromium 162) there is **one**: the browser fixed half of it. The fix below still removes the last one. Details: [rerun](../results/2026-12-19-chromium162/README.md).
+> [!NOTE]
+> **Rerun on Chromium 162 (2026-12-19):** Chrome 145 had **two** silent stops; Chromium 162 has **one**. Removing the wrappers' `tabindex` still removes the last one. See the [rerun](../results/2026-12-19-chromium162/README.md).
 
-| 🤖 TalkBack: before | 🤖 TalkBack: after |
+| TalkBack, official page | TalkBack, without the wrapper `tabindex` |
 |:---:|:---:|
-| <img src="../results/2026-12-06/clips/talkback-combo-box-before.focus.gif" alt="🤖 TalkBack on the official page" width="300"> | <img src="../results/2026-12-06/clips/talkback-combo-box-after.focus.gif" alt="🤖 TalkBack on the page with the fix" width="300"> |
-| [▶ full video](../results/2026-12-06/clips/talkback-combo-box-before.mp4) · [whole walk as GIF](../results/2026-12-06/clips/talkback-combo-box-before.gif) | [▶ full video](../results/2026-12-06/clips/talkback-combo-box-after.mp4) · [whole walk as GIF](../results/2026-12-06/clips/talkback-combo-box-after.gif) |
+| <img src="../results/2026-12-06/clips/talkback-combo-box-before.focus.gif" alt="TalkBack stops twice with no speech between Select a fruit and Toggle the dropdown list" width="280"> | <img src="../results/2026-12-06/clips/talkback-combo-box-after.focus.gif" alt="TalkBack goes from Select a fruit straight to Toggle the dropdown list" width="280"> |
+| [video](../results/2026-12-06/clips/talkback-combo-box-before.mp4) · [whole walk](../results/2026-12-06/clips/talkback-combo-box-before.gif) | [video](../results/2026-12-06/clips/talkback-combo-box-after.mp4) · [whole walk](../results/2026-12-06/clips/talkback-combo-box-after.gif) |
 
+*Recorded on Chrome 145, 2026-12-06, so the clip shows two silent stops.*
 
 ## What is said (TalkBack)
 
-| Official page, Chrome 145 | Official page, Chromium 162 | With the fix (both) |
-|---|---|---|
-| "Select a fruit. collapsed. Edit box" | "collapsed. Select a fruit. Edit box" | "Select a fruit. collapsed. Edit box" |
-| *(nothing)* | *(nothing)* | "Toggle the dropdown list. Button" |
-| *(nothing)* | "Toggle the dropdown list. Button" | |
-| "Toggle the dropdown list. Button" | | |
-
-VoiceOver is not affected.
+| Official, Chrome 145 | Official, Chromium 162 | Change, Chrome 145 | Change, Chromium 162 |
+|---|---|---|---|
+| "Select a fruit. collapsed. Edit box" | "collapsed. Select a fruit. Edit box" | "Select a fruit. collapsed. Edit box" | "collapsed. Select a fruit. Edit box" |
+| *(silent)* | *(silent)* | "Toggle the dropdown list. Button" | "Toggle the dropdown list. Button" |
+| *(silent)* | "Toggle the dropdown list. Button" | | |
+| "Toggle the dropdown list. Button" | | | |
 
 ## Why
 
-USWDS wraps the two small buttons in `<span>`s that have `tabindex="-1"` (`packages/usa-combo-box/src/index.js`, lines 246 and 250 in 3.14.0):
+USWDS wraps the clear and toggle buttons in `<span>`s with `tabindex="-1"` ([`index.js#L246-L251`](https://github.com/uswds/uswds/blob/v3.14.0/packages/usa-combo-box/src/index.js#L246-L251)):
 
 ```html
 <span class="usa-combo-box__clear-input__wrapper" tabindex="-1">…</span>
 <span class="usa-combo-box__toggle-list__wrapper" tabindex="-1">…</span>
 ```
 
-`tabindex` makes them focusable, so TalkBack stops on them. They have no text, so it says nothing.
-
-A [cause page](../fixtures/variants/combo-box-controls.html) tested the two suspects:
+On Chrome 145 both focusable, empty wrappers become TalkBack stops. Chromium 162 skips one of them, probably because of its change to skip focusable nodes with no name ([3c649af3ff](https://github.com/chromium/chromium/commit/3c649af3ff), September 2026). The [cause page](../fixtures/variants/combo-box-controls.html) tested the two suspects:
 
 | Change | Silent stops, Chrome 145 | Silent stops, Chromium 162 |
 |---|:---:|:---:|
-| Nothing (as shipped) | 2 ❌ | 1 ❌ |
-| Hide the separator between the buttons | 2 ❌ | 1 ❌ |
-| **Remove `tabindex` from the wrappers** | **0 ✅** | **0 ✅** |
+| None (as shipped) | 2 | 1 |
+| Hide the separator between the buttons | 2 | 1 |
+| **Remove `tabindex` from the wrappers** | **0** | **0** |
 
-## Candidate fix
+## Candidate direction (needs a desktop check)
 
-Remove `tabindex="-1"` from the two wrapper `<span>`s. The buttons inside them keep working.
+Removing `tabindex="-1"` from the two wrappers removes the silent stops. But the `tabindex` may be there on purpose:
+
+- The component closes and resets on `focusout` unless focus stays inside it ([`#L845-L851`](https://github.com/uswds/uswds/blob/v3.14.0/packages/usa-combo-box/src/index.js#L845-L850)).
+- Desktop Safari and Firefox on macOS do not focus a `<button>` when it is clicked. A focusable wrapper likely keeps focus inside the component then.
+
+So before proposing it: click the clear and toggle buttons in desktop Safari and Firefox with the wrappers not focusable. If that breaks, a safer route is to keep focus in the input when the buttons are pressed (`mousedown` → `preventDefault()`), and then drop the wrapper `tabindex`. Only swiping was tested here; the buttons were never activated.
 
 ## Try it
 
 ```bash
-npm run walk -- android combo-box                      # before
-npm run walk -- android fixed/combo-box                # after
+npm run walk -- android combo-box                      # official
+npm run walk -- android fixed/combo-box                # without the wrapper tabindex
 npm run walk -- android variants/combo-box-controls    # the suspects, one by one
 ```
 

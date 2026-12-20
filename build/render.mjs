@@ -42,8 +42,10 @@ ${native ? `<h2>Native HTML</h2>${native}\n` : ''}<p id="end">${END_MARKER}</p>
 }
 
 /**
- * @param {{ PAGES: object, SCENARIOS: object, FIXES: object, VARIANTS: object }} catalog
- * @param {object} source  the official examples (catalog/official-examples.json)
+ * Pure: no disk, no network. The same catalog always gives the same files (CI checks this).
+ * @param {{ PAGES: Record<string, import('../catalog/index.mjs').Page>, SCENARIOS: Record<string, import('../catalog/index.mjs').Scenario>,
+ *   FIXES: Record<string, import('../catalog/index.mjs').Fix>, VARIANTS: Record<string, string> }} catalog
+ * @param {import('../catalog/index.mjs').OfficialExamples} source  catalog/official-examples.json
  * @returns {Record<string, string>}  file path under fixtures/ -> HTML
  */
 export function renderFixtures({ PAGES, SCENARIOS, FIXES, VARIANTS }, source) {

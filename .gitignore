@@ -2,3 +2,8 @@ node_modules/
 .DS_Store
 /tmp/
 *.raw.mp4
+
+.env*
+*.log
+.vscode/
+.idea/

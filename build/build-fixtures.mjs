@@ -2,13 +2,16 @@
 // usage: npm run build
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { realpathSync } from 'node:fs';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import * as catalog from '../catalog/index.mjs';
 import { renderFixtures } from './render.mjs';
 
 export const FIXTURES_DIR = fileURLToPath(new URL('../fixtures/', import.meta.url));
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+// Run only when called as a script (npm run build), not when a test imports FIXTURES_DIR.
+const isMain = process.argv[1] && pathToFileURL(realpathSync(process.argv[1])).href === import.meta.url;
+if (isMain) {
   const files = renderFixtures(catalog, await catalog.loadOfficialExamples());
   for (const [file, html] of Object.entries(files)) {
     const target = path.join(FIXTURES_DIR, file);

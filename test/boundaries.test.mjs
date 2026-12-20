@@ -32,3 +32,25 @@ test('only run/phone.mjs starts servers', async () => {
     assert.ok(!/startServer|servePages/.test(code), `run/${file} should use withPhone() from phone.mjs`);
   }
 });
+
+// CI has no phone, so the run scripts never execute there. These two checks catch what would break them anyway.
+const runFiles = async () => (await fs.readdir(path.join(ROOT, 'run'))).filter((f) => f.endsWith('.mjs'));
+
+test('every run/ script parses', async () => {
+  const { execFileSync } = await import('node:child_process');
+  for (const file of await runFiles()) execFileSync(process.execPath, ['--check', path.join(ROOT, 'run', file)]);
+});
+
+test('every name run/ imports from mweb-talkover or a sibling exists', async () => {
+  for (const file of await runFiles()) {
+    const code = await fs.readFile(path.join(ROOT, 'run', file), 'utf8');
+    for (const [, names, spec] of code.matchAll(/import\s*\{([^}]+)\}\s*from\s*['"]([^'"]+)['"]/g)) {
+      if (spec.startsWith('node:')) continue;
+      const target = spec.startsWith('.') ? new URL(spec, new URL(`../run/${file}`, import.meta.url)).href : spec;
+      const mod = await import(target);
+      for (const name of names.split(',').map((n) => n.trim().split(/\s+as\s+/)[0]).filter(Boolean)) {
+        assert.ok(name in mod, `run/${file} imports "${name}" from "${spec}", which does not export it`);
+      }
+    }
+  }
+});

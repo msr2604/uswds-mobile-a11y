@@ -1,67 +1,78 @@
-# 📱🇺🇸 uswds-mobile-a11y
+# uswds-mobile-a11y
 
 [![CI](https://github.com/msr2604/uswds-mobile-a11y/actions/workflows/ci.yml/badge.svg)](https://github.com/msr2604/uswds-mobile-a11y/actions/workflows/ci.yml)
+![USWDS 3.14.0](https://img.shields.io/badge/USWDS-3.14.0-1a4480)
+![TalkBack 17.0](https://img.shields.io/badge/TalkBack-17.0-3ddc84)
+![VoiceOver iOS 27.2](https://img.shields.io/badge/VoiceOver-iOS%2027.2-555)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-**What do TalkBack and VoiceOver actually say on [USWDS](https://designsystem.digital.gov/) components on a phone?**
+**What do the phone screen readers TalkBack and VoiceOver say on [USWDS](https://designsystem.digital.gov/) components?**
 
-We ran the real screen readers over the official USWDS 3.14.0 examples, wrote down every word, and found 6 things that go wrong. Each one comes with its cause and videos, and 5 come with a tested fix.
+The official USWDS 3.14.0 examples were walked, swipe by swipe, with the real TalkBack (Android emulator, Chrome) and VoiceOver (iOS Simulator, Safari). Each example sits next to plain HTML with the same labels, and every walk was repeated 3 times. 228 walks are saved word for word. Where USWDS sounded different from plain HTML, the cause was traced to a source line or isolated on a test page.
 
-| 😖 Before: every checkbox is read twice | 😀 After: a 2-line CSS fix |
+| Before: the official file input | After: with its label as the name |
 |:---:|:---:|
-| <img src="results/2026-12-06/clips/talkback-checkbox-before.focus.gif" alt="TalkBack stops twice on each USWDS checkbox" width="300"> | <img src="results/2026-12-06/clips/talkback-checkbox-after.focus.gif" alt="TalkBack stops once on each checkbox with the fix" width="300"> |
+| <img src="results/2026-12-06/clips/talkback-file-input-before.focus.gif" alt="TalkBack on the official file input says: Choose from folder: No file chosen. Button" width="300"> | <img src="results/2026-12-06/clips/talkback-file-input-after.focus.gif" alt="TalkBack on the fixed file input says: Input accepts a single file, then Choose from folder" width="300"> |
 
-*TalkBack on Android. The text under the page is what the screen reader said.*
+*TalkBack on Chrome 145. The captions are what the screen reader said ([finding 1](findings/01-file-input-name.md)).*
 
-## 🔍 What we found
+## Findings
 
-| # | Component | What goes wrong | 🤖 TalkBack | 🍎 VoiceOver |
-|---|---|---|:---:|:---:|
-| [1](findings/01-file-input-name.md) | File input | Called "Choose from folder" instead of its label | ❌ | ❌ |
-| [2](findings/02-character-count-prefilled.md) | Character count | A field with saved text says "25 characters allowed" | ❌ | ❌ |
-| [3](findings/03-character-count-shared-timer.md) | Character count | Two counters share one timer; one message goes stale | ❌ | ❌ |
-| [4](findings/04-checkbox-radio-double-stop.md) | Checkbox | Every option is read twice (new in 3.12.0). Radio buttons too on Chrome 145; newer Chromium fixed those | ❌ | ✅ |
-| [5](findings/05-combo-box-silent-stops.md) | Combo box | A silent stop before the toggle button (two on Chrome 145) | ❌ | ✅ |
-| [6](findings/06-tooltip-order.md) | Tooltip | The tooltip text is read before the button's name | ❌ | ✅ |
+Five were heard on a phone and one was found from the source. Four have a candidate fix tested by ear; one is a browser behavior, not a USWDS bug.
 
-👉 Start with the [findings](findings/). The full transcripts of all 15 components are in the [results](results/).
+| # | Component | What goes wrong | TalkBack | VoiceOver | Upstream |
+|---|---|---|:---:|:---:|---|
+| [1](findings/01-file-input-name.md) | File input | Named "Choose from folder" instead of its label | ❌ affected | ❌ affected | Known (harness) |
+| [2](findings/02-character-count-prefilled.md) | Character count | A prefilled field says "25 characters allowed" | ❌ affected | ❌ affected | Known (harness notes) |
+| [3](findings/03-character-count-shared-timer.md) | Character count | Two fields share one screen-reader timer | not tested by ear | not tested by ear | Known (harness notes) |
+| [4](findings/04-checkbox-radio-double-stop.md) | Checkbox | Each default option takes two stops | ❌ affected | ✅ not affected | New |
+| [5](findings/05-combo-box-silent-stops.md) | Combo box | A silent stop before the toggle | ❌ affected | ✅ not affected | New |
+| [6](findings/06-tooltip-order.md) | Tooltip | Tooltip heard before the name (the browser's order) | observation | ✅ not affected | Not a USWDS bug |
 
-## 🚀 Try it yourself
+A rerun on Chromium 162 (2026-12-19) changed two results without any change to USWDS: radio buttons stopped doubling and the combo box lost one of its two silent stops. See [the rerun](results/2026-12-19-chromium162/README.md). Details and charts: [findings/](findings/).
 
-You need a Mac with Node 22+, and the Android emulator or Xcode's iOS Simulator ([one-time setup](docs/run-it-yourself.md)).
+## What this adds
+
+- **Phone evidence.** USWDS's own [accessibility harness](https://github.com/uswds/accessibility-harness) tests desktop NVDA and macOS VoiceOver. These are TalkBack and iOS VoiceOver transcripts of the same components.
+- **Repeatable transcripts** of every stop, with the plain HTML twin as a yardstick, so a difference is visible without listening.
+- **Cause pages** that change one thing at a time, and candidate fixes walked the same way.
+
+## Try it
+
+You need a Mac with Node 22+, and the Android emulator or Xcode's iOS Simulator ([setup](docs/run-it-yourself.md)).
 
 ```bash
-npm install
+npm ci
 npm run walk -- android checkbox     # or: ios
 ```
 
-That starts the screen reader, opens the page, swipes through it and prints what was said:
+It turns the screen reader on, opens the page, swipes through it and prints what was said:
 
 ```
 next  5 checked. Sojourner Truth. Check box | (hint) Double-tap to toggle
 next  6 Sojourner Truth
 ```
 
-## 🧭 How this repo is organized
-
-```mermaid
-flowchart LR
-    catalog["📋 catalog/<br/>what to test"] --> build["🏗️ build/<br/>makes the pages"] --> fixtures["🧪 fixtures/<br/>pages the phone opens"]
-    fixtures --> run["📱 run/<br/>drives the screen readers"] --> results["📊 results/<br/>every word, every run"] --> findings["🔍 findings/<br/>what it means"]
-```
+## Documentation
 
 | I want to… | Read |
 |---|---|
 | see what was found | [findings/](findings/) |
-| understand how it works | [docs/how-it-works.md](docs/how-it-works.md) |
-| run it on my machine | [docs/run-it-yourself.md](docs/run-it-yourself.md) |
-| add a component, a fix or a cause page | [docs/add-a-page.md](docs/add-a-page.md) |
-| know how far to trust it | [docs/method.md](docs/method.md) |
-| look at the pages | [fixtures/](fixtures/) |
+| know how far to trust it | [method and limits](docs/method.md) |
+| understand how it works | [how it works](docs/how-it-works.md) |
+| use the data | [results/](results/) and [data and terms](docs/data.md) |
+| run it on my machine | [run it yourself](docs/run-it-yourself.md) |
+| add a component, a fix or a cause page | [add a page](docs/add-a-page.md) and [contributing](CONTRIBUTING.md) |
+| see what changed | [changelog](CHANGELOG.md) |
 
-The screen readers are driven by [mweb-talkover](https://github.com/msr2604/mweb-talkover), an open W3C AT Driver server for TalkBack and VoiceOver. This repo only holds the USWDS pages, the results and the write-ups.
+The screen readers are driven by [mweb-talkover](https://github.com/msr2604/mweb-talkover), an open W3C AT Driver server for TalkBack and VoiceOver. This repo holds only the USWDS pages, the results and the write-ups.
 
-## 📄 License
+## Cite
 
-MIT for the code, pages and write-ups. The [U.S. Web Design System](https://github.com/uswds/uswds) files in `fixtures/vendor/` keep their own terms (public domain in the U.S., with openly licensed fonts and parts; see the `LICENSE.md` there).
+Raut, M. (2026). *uswds-mobile-a11y: TalkBack and VoiceOver transcripts of USWDS 3.14.0 components.* https://github.com/msr2604/uswds-mobile-a11y. See [CITATION.cff](CITATION.cff); GitHub's "Cite this repository" button uses it.
+
+## License
+
+MIT for the code, pages, results and write-ups. The [U.S. Web Design System](https://github.com/uswds/uswds) files in `fixtures/vendor/` keep their own terms: public domain in the U.S., with openly licensed fonts and parts ([details](fixtures/vendor/README.md)).
 
 <sub>Not affiliated with or endorsed by USWDS, GSA, Google or Apple. TalkBack, Android and Chrome are trademarks of Google LLC. VoiceOver, iOS and Safari are trademarks of Apple Inc.</sub>

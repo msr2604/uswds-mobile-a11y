@@ -1,47 +1,52 @@
-# 3 · Two character counts share one timer ⏱️
+# 3 · Two character counts share one screen-reader timer
 
-**When two counters change within 1.2 seconds, the first one's screen reader message is never updated.**
+**When two counted fields change within 1.2 seconds, the first field's screen-reader message is never updated.**
 
-The visible text is right. Only the hidden text for screen readers goes stale.
+| | |
+|---|---|
+| Component | Character count, USWDS 3.14.0 |
+| Readers | Not tested by ear. Found in the source and seen in the page's DOM in the browser |
+| Evidence | Source line below. No recording: the stale text is only heard if the user moves onto it |
+| WCAG | 4.1.3 Status Messages |
+| Severity | Low: the visible text is right; only the hidden status goes stale |
+| Upstream | Already known to USWDS ([harness README line 77](https://github.com/uswds/accessibility-harness/blob/main/testing/components/usa-character-count/README.md)). No issue or fix yet |
 
 ## Why
 
-USWDS waits 1.2 s after typing before it updates the screen reader message. That wait is one function for the **whole page**, not one per field (`packages/usa-character-count/src/index.js`, line 152 in 3.14.0):
+USWDS waits 1.2 s after typing before it updates the hidden screen-reader message. That wait is one debounced function for the **whole page**, not one per field ([`index.js#L152`](https://github.com/uswds/uswds/blob/v3.14.0/packages/usa-character-count/src/index.js#L152)):
 
 ```js
 const srUpdateStatus = debounce(updateSrStatus, SR_STATUS_DEBOUNCE_MS);   // 1200 ms, shared by every field
 ```
 
-A debounce keeps only the latest call. So if field B changes before field A's 1.2 s is over, A's update is thrown away.
+A debounce keeps only its latest call. If field B changes before field A's 1.2 s is over, A's update is dropped. The 100 ms recovery debounce on the next line ([`#L154`](https://github.com/uswds/uswds/blob/v3.14.0/packages/usa-character-count/src/index.js#L154)) is shared the same way.
 
 ```mermaid
 sequenceDiagram
     participant A as Field A
-    participant T as Shared timer (1.2 s)
+    participant T as One shared debounce (1.2 s)
     participant B as Field B
     A->>T: update A's message
-    Note over T: waiting…
+    Note over T: waiting
     B->>T: update B's message
-    Note over T: A's update is dropped
-    T->>B: B's message updated ✅
-    Note over A: A's message stays old ❌
+    Note over T: A's call is replaced
+    T->>B: B's message updated
+    Note over A: A's message stays old
 ```
 
 ## When it happens
 
-- Any script that fills several fields at once (autofill, "copy from above", restoring a draft).
-- A fast user who tabs from one counted field to the next and keeps typing.
+- A script that fills several fields at once: autofill, "same as above", restoring a draft.
+- A fast user who moves from one counted field to the next and keeps typing.
 
-## How we saw it
+## How it was seen
 
-While testing [finding 2](02-character-count-prefilled.md) we sent an `input` event to both fields of the page at the same moment. The second field's hidden message became "24 characters left". The first field's stayed "25 characters allowed", although its visible text said "15 characters left".
-
-This one is checked in the browser (the page's DOM), not by ear, because the stale text is only read when the user moves onto it.
+While building the stand-in for [finding 2](02-character-count-prefilled.md), one `input` event was sent to both fields of the page at the same moment. In the DOM, the second field's hidden message became "24 characters left". The first field's stayed "25 characters allowed", while its visible text said "15 characters left". That is why the finding 2 stand-in writes the hidden status directly.
 
 ## Candidate fix
 
-One timer per field. For example, keep the debounced function in a `WeakMap` keyed by the input, the same way `validitySyncTimers` already works in that file.
+One pair of debounced functions per field, kept in a `WeakMap` keyed by the input, the same way `validitySyncTimers` already works in that file ([`#L156`](https://github.com/uswds/uswds/blob/v3.14.0/packages/usa-character-count/src/index.js#L156)). The `.cancel()` calls would then be per field too. Not built or tested.
 
 ## Already reported?
 
-No. Nearby: [#6767](https://github.com/uswds/uswds/issues/6767) (over-limit announcements, closed) and [#6386](https://github.com/uswds/uswds/issues/6386)/#6387. See [already reported](already-reported.md).
+Yes: USWDS's harness README says "One screen reader debounce serves every field on the page". New here: a page that shows it, and a per-field fix. Nearby: [#6767](https://github.com/uswds/uswds/pull/6767) (over-limit announcements, merged in 3.14.0). See [already reported](already-reported.md).

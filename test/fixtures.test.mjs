@@ -49,3 +49,15 @@ test('a fixed page differs from its original only by the fix', async () => {
     assert.ok(fix.style || fix.script);
   }
 });
+
+test('vendored USWDS files are unchanged (fixtures/vendor/SHA256SUMS)', async () => {
+  const { createHash } = await import('node:crypto');
+  const vendor = path.join(FIXTURES_DIR, 'vendor');
+  const lines = (await fs.readFile(path.join(vendor, 'SHA256SUMS'), 'utf8')).trim().split('\n');
+  assert.ok(lines.length > 0);
+  for (const line of lines) {
+    const [sum, file] = line.split(/\s+/);
+    const actual = createHash('sha256').update(await fs.readFile(path.join(vendor, file))).digest('hex');
+    assert.equal(actual, sum, `fixtures/vendor/${file} differs from SHA256SUMS`);
+  }
+});

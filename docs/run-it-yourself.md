@@ -1,60 +1,66 @@
-# 🚀 Run it yourself
+# Run it yourself
 
 ## 1. One-time setup
 
-You need:
+You need a Mac with **Node 22+** ([`.nvmrc`](../.nvmrc)), and:
 
-- a Mac with **Node 22+**
-- for TalkBack: the **Android emulator** with a Google Play image
+- for TalkBack: the **Android emulator** with a Google Play image (about 8 GB of disk)
 - for VoiceOver: **Xcode 27+** with an iOS 27+ simulator
 
-Then follow mweb-talkover's short [setup guide](https://github.com/msr2604/mweb-talkover/blob/main/docs/setup.md) (a few settings in the emulator, one build command for iOS).
+Then follow mweb-talkover's short [setup guide](https://github.com/msr2604/mweb-talkover/blob/main/docs/setup.md): a few settings in the emulator, one build for iOS.
 
 ```bash
 git clone https://github.com/msr2604/uswds-mobile-a11y.git
 cd uswds-mobile-a11y
-npm install
-npx talkover build-ios --udid <udid>   # only for VoiceOver, once
+npm ci
+npx talkover build-ios --udid <udid>   # VoiceOver only, once
 ```
 
-Start your emulator, or boot your simulator. Use one phone at a time. With several of either running, pick one with `--serial emulator-5584` or `--udid <udid>`.
+Start your emulator or boot your simulator. With several running, pick one with `--serial emulator-5584` or `--udid <udid>`.
 
 ## 2. The commands
 
-Every command takes the phone first: `android` or `ios`. Each one starts the screen reader, does its job and turns the screen reader off again.
+Phone commands take the platform first, `android` or `ios`. Each starts the screen reader, does its job and turns it off again, also when stopped with Ctrl-C.
 
 | Command | What it does | Time |
 |---|---|---|
 | `npm run walk -- android checkbox` | Walks one page and prints the transcript | about 1 min |
 | `npm run matrix -- android` | Walks **every** page 3 times and saves each walk | about 45 min |
 | `npm run matrix -- android checkbox tooltip` | The same for just these pages | a few min |
-| `npm run report` | Writes `results/<date>/matrix.md` from the saved walks | instant |
-| `npm run clip -- android checkbox` | Records before/after videos and GIFs of a page | about 2 min |
-| `npm run focus` | Cuts the short GIFs listed in `clips/focus.json` | instant |
+| `npm run matrix -- android --date 2026-12-21-mylabel` | Saves into a run folder with your own label | |
+| `npm run report -- --date 2026-12-21` | Writes `matrix.md` for a run (default: the newest) | instant |
+| `npm run clip -- android checkbox` | Records before and after videos and GIFs | about 2 min |
+| `npm run focus -- --date 2026-12-06` | Cuts the short GIFs listed in `clips/focus.json` | instant |
 
-Page names are the file names in [`fixtures/`](../fixtures/) without `.html`, for example `checkbox`, `fixed/checkbox` or `variants/checkbox-causes`.
+Page names are the file names in [`fixtures/`](../fixtures/) without `.html`: `checkbox`, `fixed/checkbox`, `variants/checkbox-causes`. A run name is a date with an optional label: `YYYY-MM-DD` or `YYYY-MM-DD-label`.
 
-No phone needed for these:
+`matrix` will not write into a reader folder that already has walks, so earlier results are never mixed or overwritten. Exit codes: **0** done, **1** a walk failed or stopped before the end, **2** bad command line. Add `DEBUG=1` for stack traces.
+
+No phone needed:
 
 | Command | What it does |
 |---|---|
-| `npm test` | Checks that pages match the catalog, links work and folder borders hold |
-| `npm run build` | Rebuilds the pages from the catalog |
+| `npm test` | Pages match the catalog, results are complete and consistent, links work, folder borders hold |
+| `npm run build` | Rebuilds the pages from the catalog (CI checks the output matches `fixtures/`) |
 | `npm run fetch` | Downloads the official examples again (only when USWDS changes) |
 
-## 3. Where results go
+## 3. Rerun on a Chromium build
 
+How [2026-12-19-chromium162](../results/2026-12-19-chromium162/README.md) was made. Use a fresh emulator so your main one keeps its Chrome. Download a build from Google's [Chromium snapshots](https://commondatastorage.googleapis.com/chromium-browser-snapshots/index.html?prefix=Android_Arm64/) (this run: `Android_Arm64/1778593/chrome-android.zip`), unzip it in its own folder, then:
+
+```bash
+adb install -r <the .apk from the zip>
+adb shell pm grant org.chromium.chrome android.permission.ACCESS_LOCAL_NETWORK
+adb shell am set-debug-app --persistent org.chromium.chrome
+adb shell "echo '_ --disable-fre' > /data/local/tmp/chrome-command-line"
+TALKOVER_BROWSER_PACKAGE=org.chromium.chrome npm run matrix -- android --date 2026-12-21-chromium
 ```
-results/2026-12-06/
-├── raw/talkback/checkbox.run1.json     ← one file per walk
-├── raw/voiceover/…
-├── matrix.md                           ← all transcripts + do the runs agree?
-└── clips/talkback-checkbox-before.mp4  ← videos, GIFs, caption timings
-```
 
-A new day gets a new folder, so old results are never overwritten. Use `--date 2026-12-06` to add to an existing run.
+- Without the local network permission every page fails with `ERR_LOCAL_NETWORK_PERMISSION_MISSING`.
+- `--disable-fre` skips the welcome screens; Chromium reads that file only when it is the debug app. No terms are accepted and nothing is signed in.
+- `TALKOVER_BROWSER_PACKAGE` needs mweb-talkover after 0.3.0 (commit d63afb2).
 
-## 🩺 If something goes wrong
+## 4. If something goes wrong
 
 | What you see | What to do |
 |---|---|
@@ -62,6 +68,7 @@ A new day gets a new folder, so old results are never overwritten. Use `--date 2
 | `no simulator is booted` | Boot one, or pass `--udid <udid>`. |
 | iOS stops with `exit 65` | Restart the simulator and run again. |
 | `unknown page(s)` | Check the name against the list the command prints. |
-| A walk differs between runs | Look at the "Differs in" line in `matrix.md`. One odd run out of 3 is usually the screen reader starting on the browser toolbar. |
+| `already has walks` | Pick a new `--date` label, or move the old folder away. |
+| A page differs between repeats | See "Differs in" in `matrix.md`. One odd repeat in 3 is usually focus starting on the browser toolbar. |
 
-More fixes are in mweb-talkover's [common problems](https://github.com/msr2604/mweb-talkover/blob/main/docs/setup.md#-common-problems).
+More fixes: mweb-talkover's [common problems](https://github.com/msr2604/mweb-talkover/blob/main/docs/setup.md#-common-problems).

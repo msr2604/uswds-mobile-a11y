@@ -1,0 +1,34 @@
+# Changelog
+
+Changes to the results and findings, newest first. Code-only changes are in the git history.
+
+## Unreleased (2026-12-20)
+
+**Findings**
+
+- 1: The fix now adds the hint to the description instead of replacing it; Chromium 162 quotes added. Marked as a known harness issue (`FI-LABEL-RELATION-MISSING`).
+- 2: The proposed source fix counts the value before the live region is turned on, so nothing is announced on page load. Marked as known in the harness notes.
+- 3: Marked "not tested by ear" (found from the source) and already known in the harness notes; severity low.
+- 4: Narrowed to checkboxes. The radio double stop was gone on Chromium 162. The CSS change is now a candidate direction, not a fix, because it hides TalkBack's focus outline.
+- 5: Two silent stops on Chrome 145, one on Chromium 162. The fix needs a desktop Safari check.
+- 6: Now an observation about the browser's order, not a USWDS problem.
+- Already reported: re-checked on 2026-12-20 against uswds/uswds and uswds/accessibility-harness.
+
+**Data and tools**
+
+- `run.json` records the tool versions of each new run. Run folders can carry a label (`2026-12-19-chromium162`).
+- Tests check every saved walk, every `matrix.md`, the vendored USWDS checksums, and that `npm run build` reproduces `fixtures/`.
+- New docs: [method and limits](docs/method.md) (rewritten), [data and terms](docs/data.md), Chromium rerun steps.
+
+## 2026-12-19
+
+- TalkBack rerun on Chromium 162.0.8229.0: [results](results/2026-12-19-chromium162/README.md). Radio double stop fixed by the browser; combo box 2 silent stops → 1.
+- mweb-talkover 0.3.0: VoiceOver tables include the first item.
+
+## 2026-12-10
+
+- Tooltip and its cause page walked on both readers. Repository split into `catalog/`, `build/`, `run/`; six findings written up.
+
+## 2026-12-06
+
+- First full run: 24 pages on TalkBack + Chrome 145, 23 on VoiceOver + Safari, 3 repeats each. Clips recorded.

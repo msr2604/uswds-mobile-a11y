@@ -1,4 +1,4 @@
-# 🧪 Test pages
+# Test pages
 
 Each page puts one **official USWDS example**, copied exactly, next to a plain HTML version with the same labels. Pages start with "Fixture start" and end with "Fixture end", so a walk knows where to stop. `index.html` links to all of them.
 
@@ -30,10 +30,11 @@ Every page says at the top which example and variants it uses, from which URL, a
 | `text-input.html` | Text input and textarea vs native |
 | `tooltip.html` | Standard tooltips vs `title` |
 
-Two more folders:
+Three more folders:
 
 - `fixed/`: a page with one **candidate fix** applied, so before and after differ only by the fix. Also generated.
 - `variants/`: small hand-made **cause pages** that change one thing at a time, to find out why something happens.
+- `vendor/`: USWDS 3.14.0's files, unchanged, with checksums ([details](vendor/README.md)).
 
 | Cause page | What it tests |
 |---|---|
@@ -44,4 +45,4 @@ Two more folders:
 
 To hear a page, see [run it yourself](../docs/run-it-yourself.md). To add one, see [add a page](../docs/add-a-page.md).
 
-USWDS 3.14.0's CSS, JavaScript and the images and fonts the CSS uses are kept in `vendor/uswds-3.14.0/`, so runs need no network and always use the same files. The [U.S. Web Design System](https://github.com/uswds/uswds) is in the public domain in the U.S.; its fonts and some parts have their own open licenses (see `vendor/uswds-3.14.0/LICENSE.md`).
+USWDS 3.14.0's CSS, JavaScript and the images and fonts the CSS uses are kept in `vendor/uswds-3.14.0/`, so runs need no network and always use the same files. `npm test` checks them against `vendor/SHA256SUMS`. The [U.S. Web Design System](https://github.com/uswds/uswds) is in the public domain in the U.S.; its fonts and some parts have their own open licenses (see `vendor/uswds-3.14.0/LICENSE.md`).
