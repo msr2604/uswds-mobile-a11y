@@ -19,7 +19,7 @@ Chromium is the open-source base of Chrome and shares its accessibility code. Th
 | 3 · Two counters share one timer | Not tested by ear in either run (found from the source). |
 | 4 · Checkboxes and radio buttons read twice | **Checkboxes: still there.** **Radio buttons: fixed by the browser** (24 swipes per walk → 19). |
 | 5 · Combo box silent stops | **One of the two silent stops is gone.** One is still there. |
-| 6 · Tooltip read before the name | **Still there**, but its order changed on two pages, so the order comes from the browser. |
+| 6 · Tooltip read before the name | **Still there**, but its order changed on two pages, so the browser has a part in it ([finding 6](../../findings/06-tooltip-order.md)). |
 
 ## Other changes on most pages
 

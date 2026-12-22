@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | Component | Tooltip, USWDS 3.14.0, compared with plain buttons |
-| Readers | TalkBack 17.0 (Chrome 145 and Chromium 162). VoiceOver reads the name first |
+| Readers | TalkBack 17.0 (Chrome 145, Chromium 159 and 162). VoiceOver reads the name first |
 | Evidence | 3 repeats each: tooltip page 2026-12-06, 2026-12-10 and 2026-12-19; cause page 2026-12-10 and 2026-12-19. [Cause page](../fixtures/variants/tooltip-causes.html) |
-| Where it comes from | Chrome's Android accessibility code, most likely (see below) |
+| Where it comes from | Chrome and TalkBack together: Chrome sends the description as a hint, TalkBack says the hint first (see below) |
 | Severity | Low: nothing is missing, only the order |
-| Upstream | Not reported. If reported, it belongs with Chromium, not USWDS |
+| Upstream | Not reported. It belongs with Chromium or TalkBack, not USWDS |
 
 | TalkBack | VoiceOver |
 |:---:|:---:|
@@ -30,20 +30,29 @@ USWDS moves the tooltip text from `title` into a hidden `role="tooltip"` element
 | D. `aria-description` | "**Top.** Show D. Button" | "Show D description Top Button" |
 | E. `title` | "Show E. Button. Top" | "Show E Button Top" |
 
-On buttons, TalkBack reads every description before the name. Only `title` comes last. Same in all runs on both browsers.
+On buttons, TalkBack reads every description before the name. Only `title` comes last. Same in all runs on all three browser versions.
 
 The word "description" in the VoiceOver column is how Apple's automation API joins the parts. Whether VoiceOver speaks that word was not checked against audio.
 
 ## Where the order comes from
 
-The rerun kept TalkBack the same (17.0) and changed only the browser. On Chromium 162, text fields and the date picker also moved their description ahead of the name:
+Two programs share it:
+
+1. **Chrome picks the slot.** It puts the description in Android's *hint* field, and `title` in the *tooltip* field ([`GetAndroidHint`, `GetAndroidTooltipText`](https://github.com/chromium/chromium/blob/05f04d28545a52c10d5a9a36e29cf39407edf0b9/ui/accessibility/platform/browser_accessibility_android.cc)).
+2. **TalkBack picks the order.** It joins error, hint, name and role, then tooltip ([`TreeNodesDescription.java`](https://github.com/google/talkback/blob/229212fdf5842191d0a93fc95d9ca1423b346866/talkback/src/main/java/com/google/android/accessibility/talkback/compositor/roledescription/TreeNodesDescription.java#L228-L229)). So a hint is always said before the name, and a tooltip after it.
+
+That matches every row above. The published TalkBack source is version 16.2 and the walks used 17.0, so the order in 17.0 comes from the walks, not from its code.
+
+The browser's half can change the words on its own. The rerun kept TalkBack the same (17.0) and changed only the browser. On Chromium 162, text fields and the date picker also moved their description ahead of the name:
 
 | | Chrome 145 | Chromium 162 |
 |---|---|---|
 | Character count field | "Text input You can enter up to 25 characters…. Edit box" | "You can enter up to 25 characters…. Text input. Edit box" |
 | Date picker field | "Appointment date mm/dd/yyyy. Edit box" | "mm/dd/yyyy. Appointment date. Edit box" |
 
-So the browser builds this text, not TalkBack and not USWDS. The next step is to report it to Chromium (Internals > Accessibility > Android), now that Chromium 159, the stable Chrome branch, shows the same order ([run](../results/2026-12-20-chromium159/README.md)).
+Chromium 159, the stable Chrome branch, gives the same words as 162 ([run](../results/2026-12-20-chromium159/README.md)). Neither half is USWDS code.
+
+*Corrected 2026-12-22: this page used to say that the browser alone sets the order.*
 
 ## What teams can do today
 

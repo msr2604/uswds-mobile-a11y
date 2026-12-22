@@ -9,7 +9,7 @@ What TalkBack (Android, Chrome) and VoiceOver (iOS, Safari) say on USWDS 3.14.0 
 | [3](03-character-count-shared-timer.md) | Character count | Two fields share one screen-reader timer | not walked | not walked | Proposed, not built | Known (harness notes) |
 | [4](04-checkbox-radio-double-stop.md) | Checkbox | Each default option takes two stops | ❌ affected | ✅ not affected | Cause proven; the CSS hides the focus outline | New |
 | [5](05-combo-box-silent-stops.md) | Combo box | A silent stop before the toggle (two on Chrome 145) | ❌ affected | ✅ not affected | Walked on both browsers; needs a desktop Safari check | New |
-| [6](06-tooltip-order.md) | Tooltip | Tooltip heard before the name: the browser's order, not USWDS | observation | ✅ not affected | None needed in USWDS | Not a USWDS bug |
+| [6](06-tooltip-order.md) | Tooltip | Tooltip heard before the name: Chrome and TalkBack's order, not USWDS | observation | ✅ not affected | None needed in USWDS | Not a USWDS bug |
 
 Findings 4 and 5 shrank on the newer browser. Extra TalkBack stops per page, counted from the [saved walks](../results/):
 

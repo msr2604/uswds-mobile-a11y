@@ -25,13 +25,14 @@ What others have already shown, and what this study adds. Every paper here was l
 | [W3C ARIA-AT](https://aria-at.w3.org/) and its [AT Driver](https://w3c.github.io/at-driver/) protocol | Shared test plans for how screen readers should handle the ARIA Authoring Practices patterns; began with desktop readers | Uses AT Driver (through mweb-talkover). Tests one design system's real markup, not reference patterns, and on phone readers |
 | [uswds/accessibility-harness](https://github.com/uswds/accessibility-harness) | USWDS's own tests with NVDA and macOS VoiceOver | Adds the phone readers it does not cover |
 | [Guidepup](https://www.guidepup.dev/) | Drives desktop VoiceOver and NVDA from test code | The same job on the desktop |
+| [TalkOver](https://github.com/jeltehomminga/talkover) (npm `talkover`, first published 2026-12-17) | Walks an iOS app in the Simulator with real VoiceOver and saves what it says at every stop as JSON lines | The same idea for iOS apps. It does not cover TalkBack. A separate project from mweb-talkover, despite the name |
 | [mweb-talkover](https://github.com/msr2604/mweb-talkover) ([doi:10.5281/zenodo.25097864](https://doi.org/10.5281/zenodo.25097864)) | Drives TalkBack (Android emulator) and VoiceOver (iOS Simulator) over web pages and saves what they say | The tool every walk here was made with |
 
 ## What is new here
 
 1. **A design system's own examples, walked on phones.** Prior phone work tests native apps. This study tests the official USWDS 3.14.0 markup in mobile Chrome and Safari, each page next to a plain HTML twin.
-2. **Speech kept as data.** 228 transcripts with the device, reader and browser recorded, so any count here can be checked again ([data and terms](data.md)).
-3. **Repeats and a browser change.** Each page is walked 3 times, and TalkBack is walked again on a newer Chromium with the page unchanged. That shows how much of the speech comes from the browser, not the page ([Chromium 162 rerun](../results/2026-12-19-chromium162/README.md)).
+2. **Speech kept as data.** 306 transcripts with the device, reader and browser recorded, so any count here can be checked again ([data and terms](data.md)).
+3. **Repeats and a browser change.** Each page is walked 3 times, and TalkBack is walked again on two newer Chromium versions with the page unchanged. That shows how much of the speech comes from the browser, not the page ([162](../results/2026-12-19-chromium162/README.md), [159](../results/2026-12-20-chromium159/README.md)).
 4. **From speech back to source.** Each finding names the USWDS source line, and where possible a candidate fix that was walked.
 
 ## Not found
