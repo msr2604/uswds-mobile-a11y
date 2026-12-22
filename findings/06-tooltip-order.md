@@ -9,7 +9,7 @@
 | Evidence | 3 repeats each: tooltip page 2026-12-06, 2026-12-10 and 2026-12-19; cause page 2026-12-10 and 2026-12-19. [Cause page](../fixtures/variants/tooltip-causes.html) |
 | Where it comes from | Chrome and TalkBack together: Chrome sends the description as a hint, TalkBack says the hint first (see below) |
 | Severity | Low: nothing is missing, only the order |
-| Upstream | Not reported. It belongs with Chromium or TalkBack, not USWDS |
+| Upstream | Already reported to Chromium by someone else: [562276483](https://issues.chromium.org/issues/562276483) (2026-09-16, open). Not a USWDS issue |
 
 | TalkBack | VoiceOver |
 |:---:|:---:|
@@ -67,4 +67,4 @@ npm run walk -- android variants/tooltip-causes     # five ways to attach "Top"
 
 ## Already reported?
 
-Not this. Open requests ask USWDS to say the word "tooltip" ([#6220](https://github.com/uswds/uswds/pull/6220), [#5891](https://github.com/uswds/uswds/issues/5891)). See [already reported](already-reported.md).
+Yes, to Chromium: [562276483](https://issues.chromium.org/issues/562276483), opened 2026-09-16 by another developer from a Samsung phone. This study adds Google's TalkBack, three browser versions and the likely cause. In USWDS, open requests ask USWDS to say the word "tooltip" ([#6220](https://github.com/uswds/uswds/pull/6220), [#5891](https://github.com/uswds/uswds/issues/5891)). See [already reported](already-reported.md).

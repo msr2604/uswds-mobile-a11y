@@ -5,6 +5,7 @@ Changes to the results and findings, newest first. Code-only changes are in the 
 ## Unreleased
 
 - 6: Corrected. The order comes from Chrome and TalkBack together: Chrome sends the description as a hint, and TalkBack says the hint before the name. It was described as the browser's order alone.
+- 5: Reported to USWDS as [#7113](https://github.com/uswds/uswds/issues/7113). 6: already reported to Chromium as [562276483](https://issues.chromium.org/issues/562276483).
 - [Related work](docs/related-work.md): added TalkOver (npm `talkover`), a VoiceOver tool for iOS apps.
 - 5: The safer combo box fix walked with TalkBack on Chromium 159: no silent stop ([run](results/2026-12-20-combo-safer-fix/README.md), new cause page `variants/combo-box-safer-fix`).
 

@@ -9,7 +9,7 @@
 | Evidence | 3 repeats each on Chrome 145 (2026-12-06), Chromium 162 (2026-12-19) and Chromium 159 (2026-12-20). [Cause page](../fixtures/variants/combo-box-controls.html): TalkBack, both browsers |
 | WCAG | None failed directly. An empty stop has no name or role |
 | Severity | Low: nothing is lost, but an empty stop may sound like a broken page |
-| Upstream | Not reported. Not retested on USWDS `develop`, where [#6842](https://github.com/uswds/uswds/pull/6842) changed the combo box for iOS VoiceOver |
+| Upstream | Reported 2026-12-22: [#7113](https://github.com/uswds/uswds/issues/7113). Not retested on USWDS `develop`, where [#6842](https://github.com/uswds/uswds/pull/6842) changed the combo box for iOS VoiceOver |
 
 > [!NOTE]
 > **Rerun on Chromium 162 (2026-12-19):** Chrome 145 had **two** silent stops; Chromium 162 has **one**. Removing the wrappers' `tabindex` still removes the last one. Chromium 159, the stable Chrome branch, also has one ([run](../results/2026-12-20-chromium159/README.md)). See the [rerun](../results/2026-12-19-chromium162/README.md).
@@ -67,4 +67,4 @@ npm run walk -- android variants/combo-box-safer-fix   # as shipped next to the 
 
 ## Already reported?
 
-No. See [already reported](already-reported.md).
+Not before this study. Reported as [#7113](https://github.com/uswds/uswds/issues/7113). See [already reported](already-reported.md).
