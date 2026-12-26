@@ -1,0 +1,144 @@
+{
+  "page": "file-input",
+  "run": 2,
+  "url": "http://[fdd0:2611:1471::2]:55810/file-input.html?talkover=1798260917715",
+  "started": "2026-12-26T04:55:17.715Z",
+  "caps": {
+    "atName": "VoiceOver",
+    "atVersion": "27.2.1",
+    "platformName": "ios",
+    "talkover:platformVersion": "27.2.1",
+    "talkover:browser": "Safari",
+    "talkover:device": "iPhone 16e (real phone)"
+  },
+  "ended": "end-marker",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "Safari Fixture start: file input Heading level 1 main, Landmark"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 14482,
+      "said": [
+        {
+          "data": "USWDS file input Heading level 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15016,
+      "said": [
+        {
+          "data": "Input accepts a single file Heading level 3"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15545,
+      "said": [
+        {
+          "data": "Input accepts a single file"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 16076,
+      "said": [
+        {
+          "data": "No file selected."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 16610,
+      "said": [
+        {
+          "data": "Choose from folder no file selected Button"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 17145,
+      "said": [
+        {
+          "data": "Input accepts only specific file types Heading level 3"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 17680,
+      "said": [
+        {
+          "data": "Input accepts only specific file types"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18316,
+      "said": [
+        {
+          "data": "Select PDF or TXT files"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18849,
+      "said": [
+        {
+          "data": "No files selected."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 19379,
+      "said": [
+        {
+          "data": "Choose from folder description Select PDF or TXT files no files ",
+          "truncated": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 19910,
+      "said": [
+        {
+          "data": "Native HTML Heading level 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 20445,
+      "said": [
+        {
+          "data": "Input accepts a single file no file selected Button"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 20982,
+      "said": [
+        {
+          "data": "Fixture end end, main"
+        }
+      ]
+    }
+  ]
+}

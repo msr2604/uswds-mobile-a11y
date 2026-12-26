@@ -95,8 +95,15 @@ async function walksByPage(run, reader) {
   return pages;
 }
 
+/** The reader a run is compared for when none is named: TalkBack, or VoiceOver if the run has no TalkBack walks. */
+async function mainReader(run) {
+  const readers = await fs.readdir(path.join(runDir(run), 'raw')).catch(() => []);
+  return !readers.includes('talkback') && readers.includes('voiceover') ? 'voiceover' : 'talkback';
+}
+
 /** The comparison text for `run` against earlier runs of the same reader. */
-export async function compareRuns(run, reader = 'talkback') {
+export async function compareRuns(run, reader) {
+  reader ??= await mainReader(run);
   const earlier = (await listRuns()).filter((r) => r < run).reverse();
   const older = await Promise.all(earlier.map((r) => walksByPage(r, reader)));
   const out = [];

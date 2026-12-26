@@ -47,4 +47,4 @@ The captions in the clips are the screen reader's own words, recorded by the too
 
 ## Limits
 
-Emulator and simulator, one TalkBack and one VoiceOver version, default state of each component, swipe only, one author. Details: [method and limits](../docs/method.md).
+Emulator and simulator, plus [three pages on a real iPhone](../results/2026-12-25-iphone16e/README.md), one TalkBack version, VoiceOver on iOS 27.2 (27.2.1 on the iPhone), default state of each component, swipe only, one author. Details: [method and limits](../docs/method.md).

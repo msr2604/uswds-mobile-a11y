@@ -1,0 +1,155 @@
+{
+  "page": "character-count-prefilled",
+  "run": 3,
+  "url": "http://[fdd0:2611:1471::2]:55810/character-count-prefilled.html?talkover=1798261005055",
+  "started": "2026-12-26T04:56:45.055Z",
+  "caps": {
+    "atName": "VoiceOver",
+    "atVersion": "27.2.1",
+    "platformName": "ios",
+    "talkover:platformVersion": "27.2.1",
+    "talkover:browser": "Safari",
+    "talkover:device": "iPhone 16e (real phone)"
+  },
+  "ended": "end-marker",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "Safari Fixture start: character count prefilled Heading level 1 ",
+          "truncated": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 14520,
+      "said": [
+        {
+          "data": "USWDS character count prefilled Heading level 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15053,
+      "said": [
+        {
+          "data": "Text input"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15582,
+      "said": [
+        {
+          "data": "This is an input with a character counter."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 16113,
+      "said": [
+        {
+          "data": "Text input description You can enter up to 25 characters This is",
+          "truncated": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 16642,
+      "said": [
+        {
+          "data": "You can enter up to 25 characters"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 17272,
+      "said": [
+        {
+          "data": "25 characters allowed"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 17807,
+      "said": [
+        {
+          "data": "Textarea"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18442,
+      "said": [
+        {
+          "data": "This is a textarea with a character counter."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 18972,
+      "said": [
+        {
+          "data": "Textarea description You can enter up to 50 characters This is a",
+          "truncated": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 19502,
+      "said": [
+        {
+          "data": "You can enter up to 50 characters"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 20032,
+      "said": [
+        {
+          "data": "50 characters allowed"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 20560,
+      "said": [
+        {
+          "data": "Native HTML Heading level 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 21097,
+      "said": [
+        {
+          "data": "Text input Text field Double tap to edit."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 21626,
+      "said": [
+        {
+          "data": "Fixture end end, main"
+        }
+      ]
+    }
+  ]
+}

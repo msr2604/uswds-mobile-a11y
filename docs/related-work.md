@@ -31,7 +31,7 @@ What others have already shown, and what this study adds. Every paper here was l
 ## What is new here
 
 1. **A design system's own examples, walked on phones.** Prior phone work tests native apps. This study tests the official USWDS 3.14.0 markup in mobile Chrome and Safari, each page next to a plain HTML twin.
-2. **Speech kept as data.** 306 transcripts with the device, reader and browser recorded, so any count here can be checked again ([data and terms](data.md)).
+2. **Speech kept as data.** 315 transcripts with the device, reader and browser recorded, so any count here can be checked again ([data and terms](data.md)).
 3. **Repeats and a browser change.** Each page is walked 3 times, and TalkBack is walked again on two newer Chromium versions with the page unchanged. That shows how much of the speech comes from the browser, not the page ([162](../results/2026-12-19-chromium162/README.md), [159](../results/2026-12-20-chromium159/README.md)).
 4. **From speech back to source.** Each finding names the USWDS source line, and where possible a candidate fix that was walked.
 

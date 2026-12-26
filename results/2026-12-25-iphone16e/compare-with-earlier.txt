@@ -1,0 +1,5 @@
+= character-count-prefilled (14 steps, 3 runs agree=true)
+= combo-box (6 steps, 3 runs agree=true)
+= file-input (13 steps, 3 runs agree=true)
+
+3 of 3 pages say exactly the same

@@ -31,7 +31,7 @@ Five show in the transcripts; one (3) was found by reading the source. Findings 
 | [5](findings/05-combo-box-silent-stops.md) | Combo box | A silent stop before the toggle | ❌ affected | ✅ not affected | New |
 | [6](findings/06-tooltip-order.md) | Tooltip | Tooltip heard before the name (Chrome and TalkBack's order) | observation | ✅ not affected | Not a USWDS bug |
 
-A rerun on Chromium 162 (2026-12-19) changed two results without any change to USWDS: radio buttons stopped doubling and the combo box lost one of its two silent stops. See [the rerun](results/2026-12-19-chromium162/README.md). A build from the stable Chrome 159 branch (2026-12-20) says the same words on 24 of 25 pages, so these changes reached stable Chrome ([run](results/2026-12-20-chromium159/README.md)). Details and charts: [findings/](findings/).
+A rerun on Chromium 162 (2026-12-19) changed two results without any change to USWDS: radio buttons stopped doubling and the combo box lost one of its two silent stops. See [the rerun](results/2026-12-19-chromium162/README.md). A build from the stable Chrome 159 branch (2026-12-20) says the same words on 24 of 25 pages, so these changes reached stable Chrome ([run](results/2026-12-20-chromium159/README.md)). On a real iPhone 16e (2026-12-25), VoiceOver said the same words as the simulator on the three pages checked, for findings 1, 2 and 5 ([run](results/2026-12-25-iphone16e/README.md)). Details and charts: [findings/](findings/).
 
 ## What this adds
 

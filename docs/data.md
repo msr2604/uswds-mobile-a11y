@@ -20,13 +20,13 @@ A `/` in a page name is `__` in a file name: `fixed__checkbox.run1.json` is the 
 |---|---|---|
 | `page` | string | Page name as in `fixtures/`, e.g. `fixed/checkbox` |
 | `run` | 1, 2, 3 | Repeat number |
-| `url` | string | What the phone opened. The host is `10.0.2.2` on Android (the computer, seen from the emulator) and `127.0.0.1` on iOS. A unique query makes each walk a fresh, unvisited URL |
+| `url` | string | What the phone opened. The host is `10.0.2.2` on Android (the computer, seen from the emulator) and `127.0.0.1` on the iOS Simulator; the real iPhone run has a private USB cable address. A unique query makes each walk a fresh, unvisited URL |
 | `started` | ISO 8601, UTC | Start of the walk. UTC, so it can fall on the day after the folder's local date |
 | `ended` | string | Why the walk stopped. `end-marker`: it reached "Fixture end" (every saved walk here). Others: `end-of-page`, `stuck`, `max-steps` |
 | `caps.atName`, `caps.atVersion` | string | Screen reader and its version. TalkBack: its app version. VoiceOver: iOS has no separate VoiceOver version, so this is the iOS version |
 | `caps.platformName`, `caps["talkover:platformVersion"]` | string | `android` or `ios`, and the OS version |
 | `caps["talkover:browser"]` | string | e.g. `Chrome 145.0.7632.218`, `Chromium 162.0.8229.0`. Safari has no version of its own: it is part of iOS |
-| `caps["talkover:device"]`, `caps["talkover:deviceId"]` | string | Emulator serial or simulator; `deviceId` from 2026-12-10 on |
+| `caps["talkover:device"]`, `caps["talkover:deviceId"]` | string | Emulator serial, simulator or phone; `deviceId` from 2026-12-10 on, not in the real iPhone run |
 | `steps[]` | array | One entry per action, in order |
 | `steps[].action` | `open` or `next` | `open`: the page was loaded; `next`: one swipe right |
 | `steps[].ms` | number | Milliseconds since the walk started (from 2026-12-10 on) |

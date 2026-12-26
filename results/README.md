@@ -22,8 +22,9 @@ One folder per run. Everything here is made by the scripts, except the step rang
 | [2026-12-19-chromium162](2026-12-19-chromium162/) | TalkBack 17.0 + Chromium 162 | 25 | 75 | 25/25 | [README](2026-12-19-chromium162/README.md), [matrix.md](2026-12-19-chromium162/matrix.md) |
 | [2026-12-20-chromium159](2026-12-20-chromium159/) | TalkBack 17.0 + Chromium 159 (the stable Chrome branch) | 25 | 75 | 25/25 | [README](2026-12-20-chromium159/README.md), [matrix.md](2026-12-20-chromium159/matrix.md) |
 | [2026-12-20-combo-safer-fix](2026-12-20-combo-safer-fix/) | Same | combo box safer fix | 3 | 1/1 | [README](2026-12-20-combo-safer-fix/README.md), [matrix.md](2026-12-20-combo-safer-fix/matrix.md) |
+| [2026-12-25-iphone16e](2026-12-25-iphone16e/) | VoiceOver + Safari on a real iPhone 16e (iOS 27.2.1) | 3 | 9 | 3/3 | [README](2026-12-25-iphone16e/README.md), [matrix.md](2026-12-25-iphone16e/matrix.md) |
 
-All 306 walks reached the end marker. USWDS is 3.14.0 throughout.
+All 315 walks reached the end marker. USWDS is 3.14.0 throughout.
 
 Folder names are the local date (US Pacific) the run started; timestamps inside the JSON are UTC, so they can show the next day. A run can carry a label after the date (`-chromium162`), set with `--date` on `npm run matrix`.
 

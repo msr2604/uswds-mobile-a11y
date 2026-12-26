@@ -1,0 +1,81 @@
+{
+  "page": "combo-box",
+  "run": 1,
+  "url": "http://[fdd0:2611:1471::2]:55810/combo-box.html?talkover=1798261027222",
+  "started": "2026-12-26T04:57:07.222Z",
+  "caps": {
+    "atName": "VoiceOver",
+    "atVersion": "27.2.1",
+    "platformName": "ios",
+    "talkover:platformVersion": "27.2.1",
+    "talkover:browser": "Safari",
+    "talkover:device": "iPhone 16e (real phone)"
+  },
+  "ended": "end-marker",
+  "steps": [
+    {
+      "action": "open",
+      "ms": 0,
+      "said": [
+        {
+          "data": "Safari Fixture start: combo box Heading level 1 main, Landmark"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 14470,
+      "said": [
+        {
+          "data": "USWDS combo box Heading level 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15113,
+      "said": [
+        {
+          "data": "Select a fruit Text field Combo box List box pop up Collapsed Do",
+          "truncated": true
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 15644,
+      "said": [
+        {
+          "data": "Toggle the dropdown list Button"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 16174,
+      "said": [
+        {
+          "data": "Native HTML Heading level 2"
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 16704,
+      "said": [
+        {
+          "data": "Select a fruit Text field List box pop up Double tap to edit."
+        }
+      ]
+    },
+    {
+      "action": "next",
+      "ms": 17233,
+      "said": [
+        {
+          "data": "Fixture end end, main"
+        }
+      ]
+    }
+  ]
+}
