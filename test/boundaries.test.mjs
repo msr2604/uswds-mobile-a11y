@@ -54,3 +54,9 @@ test('every name run/ imports from mweb-talkover or a sibling exists', async () 
     }
   }
 });
+
+test('the installed mweb-talkover knows the setting the Chromium rerun uses', async () => {
+  // An older version ignores it without a word: Chrome is walked and saved as Chromium.
+  const backend = await fs.readFile(path.join(ROOT, 'node_modules/mweb-talkover/src/android/backend.js'), 'utf8');
+  assert.match(backend, /process\.env\.TALKOVER_BROWSER_PACKAGE/);
+});

@@ -21,6 +21,6 @@
     "test": "node --test \"test/*.test.mjs\""
   },
   "dependencies": {
-    "mweb-talkover": "github:msr2604/mweb-talkover#v0.3.0"
+    "mweb-talkover": "github:msr2604/mweb-talkover#v0.3.1"
   }
 }
