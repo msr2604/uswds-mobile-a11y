@@ -59,7 +59,7 @@ TALKOVER_BROWSER_PACKAGE=org.chromium.chrome npm run matrix -- android --date 20
 
 - Without the local network permission every page fails with `ERR_LOCAL_NETWORK_PERMISSION_MISSING`.
 - `--disable-fre` skips the welcome screens; Chromium reads that file only when it is the debug app. No terms are accepted and nothing is signed in.
-- `TALKOVER_BROWSER_PACKAGE` needs mweb-talkover after 0.3.0 (commit d63afb2).
+- `TALKOVER_BROWSER_PACKAGE` needs mweb-talkover 0.3.1, which `npm ci` installs. Check the first line of `npm run walk`: it names the browser. An older version ignores the setting and walks Chrome.
 - Chromium 159 ([2026-12-20-chromium159](../results/2026-12-20-chromium159/README.md), build `1739815`) also shows a notifications prompt on first use. Answer "No thanks" once, with TalkBack off, before the run.
 
 ## 4. If something goes wrong

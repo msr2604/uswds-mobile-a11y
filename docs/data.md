@@ -40,7 +40,7 @@ The 2026-12-06 VoiceOver walks were made before the tool flagged cut speech. `tr
 
 ## `run.json`
 
-Per reader: when the run finished, the mweb-talkover version and git commit, the USWDS version, the Node version, and the counts (pages, repeats, walks, failed, stopped early). Runs before 2026-12-20 have none; their versions are in [method](method.md#what-was-tested).
+Per reader: when the run finished, the mweb-talkover version and git commit, the USWDS version, the Node version, and the counts (pages, repeats, walks, failed, stopped early). Runs before 2026-12-20 have none; their versions are in [method](method.md#what-was-tested). `commit` is the one the lock file names, not a check of the code that ran: `2026-12-20-chromium159` says 0.3.0, but ran it with [one change added](../results/2026-12-20-chromium159/README.md#how-this-run-was-set-up).
 
 ## Terms
 

@@ -7,7 +7,7 @@
 | Component | Checkbox (and radio buttons on Chrome 145), USWDS 3.14.0 |
 | Readers | TalkBack 17.0: affected. VoiceOver (iOS 27.2): not affected |
 | Evidence | 3 repeats each on Chrome 145 (2026-12-06), Chromium 162 (2026-12-19) and Chromium 159 (2026-12-20). [Cause page](../fixtures/variants/checkbox-causes.html): TalkBack only |
-| WCAG | None failed directly. It doubles the swipes and the extra stop has no role or state |
+| Related WCAG criteria | None failed directly. It doubles the swipes and the extra stop has no role or state |
 | Severity | Low to medium: nothing is wrong, but a list of 4 options needs 8 swipes |
 | Upstream | Not reported |
 

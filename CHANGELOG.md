@@ -4,6 +4,10 @@ Changes to the results and findings, newest first. Code-only changes are in the 
 
 ## Unreleased
 
+- mweb-talkover is now 0.3.1, so the [Chromium rerun](docs/run-it-yourself.md#3-rerun-on-a-chromium-build) works after `npm ci`. With 0.3.0 the browser setting was ignored and Chrome was walked.
+- The script behind the real iPhone run is published as used: [`phone-walk.mjs`](results/2026-12-25-iphone16e/phone-walk.mjs).
+- 5: A fix is open in USWDS as [#7116](https://github.com/uswds/uswds/pull/7116).
+- 1 to 5: the WCAG row is now called "Related WCAG criteria", since nothing here is a conformance claim.
 - 1, 2, 5: Checked on a real iPhone 16e with VoiceOver: same words as the simulator on all three pages ([run](results/2026-12-25-iphone16e/README.md)).
 - 6: Corrected. The order comes from Chrome and TalkBack together: Chrome sends the description as a hint, and TalkBack says the hint before the name. It was described as the browser's order alone.
 - 5: Reported to USWDS as [#7113](https://github.com/uswds/uswds/issues/7113). 6: already reported to Chromium as [562276483](https://issues.chromium.org/issues/562276483).
