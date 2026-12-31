@@ -7,7 +7,7 @@
 | Component | Character count, USWDS 3.14.0 |
 | Readers | Not walked. Found in the source and seen in the page's DOM in the browser |
 | Evidence | Source line below. No recording: the stale text is only heard if the user moves onto it |
-| WCAG | 4.1.3 Status Messages |
+| Related WCAG criteria | 4.1.3 Status Messages |
 | Severity | Low: the visible text is right; only the hidden status goes stale |
 | Upstream | Already known to USWDS ([harness README line 77](https://github.com/uswds/accessibility-harness/blob/main/testing/components/usa-character-count/README.md)). No issue or fix yet |
 

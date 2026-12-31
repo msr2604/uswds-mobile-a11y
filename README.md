@@ -20,16 +20,16 @@ The official USWDS 3.14.0 examples were walked, swipe by swipe, with the real Ta
 
 ## Findings
 
-Five show in the transcripts; one (3) was found by reading the source. Findings 1 and 5 have a candidate fix that was walked; 2 has a stand-in for a source fix; 4 has a change that proves the cause but is not yet a fix. Finding 6 is browser behavior, not a USWDS bug.
+Five show in the transcripts; one (3) was found by reading the source. "Walked" means the fix was tried on a test page with the screen reader.
 
-| # | Component | What goes wrong | TalkBack | VoiceOver | Upstream |
-|---|---|---|:---:|:---:|---|
-| [1](findings/01-file-input-name.md) | File input | Named "Choose from folder" instead of its label | ❌ affected | ❌ affected | Known (harness) |
-| [2](findings/02-character-count-prefilled.md) | Character count | A prefilled field says "25 characters allowed" | ❌ affected | ❌ affected | Known (harness notes) |
-| [3](findings/03-character-count-shared-timer.md) | Character count | Two fields share one screen-reader timer | not walked | not walked | Known (harness notes) |
-| [4](findings/04-checkbox-radio-double-stop.md) | Checkbox | Each default option takes two stops | ❌ affected | ✅ not affected | New |
-| [5](findings/05-combo-box-silent-stops.md) | Combo box | A silent stop before the toggle | ❌ affected | ✅ not affected | New |
-| [6](findings/06-tooltip-order.md) | Tooltip | Tooltip heard before the name (Chrome and TalkBack's order) | observation | ✅ not affected | Not a USWDS bug |
+| # | Component | What goes wrong | TalkBack | VoiceOver | Fix | Upstream |
+|---|---|---|:---:|:---:|---|---|
+| [1](findings/01-file-input-name.md) | File input | Named "Choose from folder" instead of its label | ❌ affected | ❌ affected | Walked, start state only | USWDS already knew |
+| [2](findings/02-character-count-prefilled.md) | Character count | A prefilled field says "25 characters allowed" | ❌ affected | ❌ affected | Stand-in walked | USWDS already knew |
+| [3](findings/03-character-count-shared-timer.md) | Character count | Two fields share one screen-reader timer | not walked | not walked | Proposed | USWDS already knew |
+| [4](findings/04-checkbox-radio-double-stop.md) | Checkbox | Each default option takes two stops | ❌ affected | ✅ not affected | Cause proven, no fix yet | New |
+| [5](findings/05-combo-box-silent-stops.md) | Combo box | A silent stop before the toggle | ❌ affected | ✅ not affected | Walked | Reported [#7113](https://github.com/uswds/uswds/issues/7113), fix open [#7116](https://github.com/uswds/uswds/pull/7116) |
+| [6](findings/06-tooltip-order.md) | Tooltip | Tooltip heard before the name (Chrome and TalkBack's order) | observation | ✅ not affected | None needed | Not a USWDS bug |
 
 A rerun on Chromium 162 (2026-12-19) changed two results without any change to USWDS: radio buttons stopped doubling and the combo box lost one of its two silent stops. See [the rerun](results/2026-12-19-chromium162/README.md). A build from the stable Chrome 159 branch (2026-12-20) says the same words on 24 of 25 pages, so these changes reached stable Chrome ([run](results/2026-12-20-chromium159/README.md)). On a real iPhone 16e (2026-12-25), VoiceOver said the same words as the simulator on the three pages checked, for findings 1, 2 and 5 ([run](results/2026-12-25-iphone16e/README.md)). Details and charts: [findings/](findings/).
 
