@@ -23,7 +23,7 @@ Transcripts: [`matrix.md`](matrix.md). Step-by-step comparison: [`compare-with-e
 
 ## How it was run
 
-The same mweb-talkover server, walk and iOS helper app as on the simulator. The helper app was signed for the phone, and the pages were served over the USB cable, so the `url` in the raw files has a private cable address. mweb-talkover has no option for real phones yet: a short script pointed it at the phone, so `npm run matrix` cannot repeat this run. The script filled in the device name and iOS version; Xcode's test report shows the same.
+The same mweb-talkover server, walk and iOS helper app as on the simulator. The helper app was signed for the phone, and the pages were served over the USB cable, so the `url` in the raw files has a private cable address. mweb-talkover has no option for real phones yet, so `npm run matrix` cannot repeat this run. A short script pointed it at the phone: [`phone-walk.mjs`](phone-walk.mjs), kept as used and not supported (the private values are taken out). The script filled in the device name and iOS version; Xcode's test report shows the same.
 
 ## Limits
 
